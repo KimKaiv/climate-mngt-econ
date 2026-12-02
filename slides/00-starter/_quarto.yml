@@ -1,2 +1,0 @@
-project:
-  type: default   # the deck is its own project, so website renders (even with --to html) never touch it
