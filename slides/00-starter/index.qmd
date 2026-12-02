@@ -1,0 +1,119 @@
+---
+# Starter deck in deck look v1.0. To begin a lecture: copy this folder to slides/NN-short-name/,
+# delete index.html and index_files/ in the copy, edit the slides below, render this file, then
+# render the website. Leave theme/, img/, js/deck-chrome.js and _quarto.yml alone (see README.md).
+# Slide types: title (.title-hero), outline (.outline-slide), section start (.section-slide),
+# white content slides (no class) and a statement slide (.divider). Dark slides also need
+# .dark-slide and the background-gradient attribute, as below.
+pagetitle: "N.N — Lecture title"
+format:
+  revealjs:
+    theme: [default, theme/deck.scss]
+    width: 1280
+    height: 720
+    margin: 0
+    center: false
+    slide-number: c/t
+    show-slide-number: speaker
+    progress: true
+    transition: fade
+    transition-speed: fast
+    background-transition: none
+    hash: true
+    history: false
+    auto-stretch: false
+    fig-align: center
+    include-in-header: theme/fonts.html
+    include-after-body: js/include.html
+html-math-method: katex
+resources:
+  - js/*.js
+  - img/*.svg
+link-citations: false
+---
+
+## N.N — Lecture title as a short claim {#title .title-hero .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+::: {.hero-meta}
+[Climate Management Economics and Carbon Markets · 2027]{.hero-course}
+
+[Kim Kaivanto]{.hero-name}
+
+[Senior Lecturer in Economics]{.hero-post}
+
+[[]{.bi .bi-envelope-fill}[k.kaivanto@lancaster.ac.uk](mailto:k.kaivanto@lancaster.ac.uk)]{.hero-link}
+
+[[]{.bi .bi-github}[kimkaiv/climate-mngt-econ](https://github.com/kimkaiv/climate-mngt-econ)]{.hero-link}
+
+[[]{.bi .bi-globe-americas}[kimkaiv.github.io/climate-mngt-econ](https://kimkaiv.github.io/climate-mngt-econ/)]{.hero-link}
+:::
+
+::: {.hero-hex}
+![](img/course_hex_noborder.svg){fig-alt="Course hex logo"}
+:::
+
+::: {.notes}
+Speaker notes go in a block like this on every slide (press S to see them).
+:::
+
+## Outline {#outline .outline-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+- [First section](#sec-one)
+- [Second section](#sec-two)
+
+## First section {#sec-one .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## A content slide: the title states the slide's point
+
+Body text is 24 pt. Keep one idea per slide; if it doesn't fit, it is two slides.
+
+- A bullet point, with **bold** for the key term
+  - A sub-bullet, also 24 pt by default
+  - [A sub-bullet set to 20 pt with `{.small}`]{.small}
+
+[A line on its own set to 20 pt with `{.small}`.]{.small}
+
+$$\text{MAC}_i(q_i) = p$$
+
+## Two columns: text on the left, a quiet panel on the right
+
+::: {.split}
+::: {.prose}
+Inline maths such as $q_i = p / c_i$ sits in the text.
+
+A second paragraph.
+:::
+::: {.panel .quiet}
+[Panel heading]{.ph}
+
+$$C(q) = \tfrac12\,c\,q^2$$
+
+[A short note under the equation.]{.note}
+:::
+:::
+
+[Source: author, title, year.]{.source}
+
+[Fine print in about 11 pt, left-aligned, with `{.tiny}`.]{.tiny}
+
+## Second section {#sec-two .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## Three numbered claims
+
+::: {.claims}
+- **First claim.** One sentence of support.
+- **Second claim.** One sentence of support.
+- **Third claim.** One sentence of support.
+:::
+
+::: {.prose}
+[A question for the room.]{.q}
+:::
+
+## A single statement slide, for the turn in the argument {.divider}
+
+## Appendix {#appendix .section-slide .dark-slide visibility="uncounted" background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## Backup material goes after the appendix divider {#backup visibility="uncounted"}
+
+Appendix slides carry `visibility="uncounted"`, so the slide count ends before them. Link to one with `[text](#backup)`.
