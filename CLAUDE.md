@@ -30,7 +30,7 @@ quarto render file.qmd              # one page
 quarto publish gh-pages             # render + push _site to the gh-pages branch
 ```
 
-**Publishing:** render each deck first (decks are gitignored and `quarto publish` doesn't render them; without them the embedded iframes 404), then `quarto publish gh-pages`. Re-rendering is also what moves "Up next" (see Schedule), so after each session the update is: render, then publish.
+**Publishing:** render each deck first (decks are gitignored and `quarto publish` doesn't render them; without them the embedded iframes 404), then `quarto publish gh-pages`. Re-rendering is also what moves "Up next" (see Schedule), so after each session the update is: render, then publish. The site is live (first published 2 December 2026). **Pushing source does not update the live site; only `quarto publish gh-pages` does.** The user declined a GitHub Action that would deploy on push (2026-12-02); don't propose it again, but remind them to publish after changes they want live.
 
 GitHub Pages is **case-sensitive** and serves the site under `/climate-mngt-econ/`. Match image and file names exactly (Windows hides case mismatches), and never use root-relative paths in raw HTML (`href="/…"`). In `_quarto.yml` markdown (e.g. the footer) Quarto rewrites `/images/…` to relative paths, which is fine.
 
