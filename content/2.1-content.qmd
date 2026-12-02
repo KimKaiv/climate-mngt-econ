@@ -6,7 +6,7 @@ Part of [Session 2: Carbon markets](session-2.qmd) · Friday 22 January 2027
 
 ## Topics
 
-- Quantifies the problem; used in investment decisions and policy evaluation
+- **Quantifies the problem; used in investment decisions and policy evaluation**
     - Heterogeneity of SCC estimates
     - Heterogeneity of underlying ECS estimates
     - Is CS (and thus SCC) the same with and without tipping points?

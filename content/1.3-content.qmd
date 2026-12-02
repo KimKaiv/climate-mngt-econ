@@ -1,17 +1,22 @@
 ---
-title: "1.3 Corrective-policy *challenges*, *problems* for innovation"
+title: "1.3 Corrective-policy *challenges* & *problems* for innovation"
 ---
 
 Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
 
 ## Topics
 
-- public-good nature of knowledge (i.e. what R&D produces) and the incentives for innovation
+- public-good nature of knowledge (i.e. what R&D produces) and the incentives for innovation (the appropriability problem)
+- the particular challenges of "tough tech" and "deep tech"
+- asymmetric information and resulting 'financial frictions'
+- coordination and contracting --- costs and failures
 - time-inconsistency problem (e.g. EU ICE phase-out backtracking; surprise FIT phase-out)
 - Theorem of Second Best in presence of distortions (unintended consequences)
 - Ostrom & Social-Ecological Systems (SES)
 - Formal Sector/Informal Sector split in many countries
-- Tax compliance/avoidance behavior in many countries
+- tax compliance/avoidance behavior in many countries
+
+Climate-tech innovation is not simply a problem of knowledge creation and appropriation. It is a problem of intertemporal resource allocation, collective decision-making and coordination under deep uncertainty, in the presence of multiple interacting market and institutional failures. 
 
 ## Slides
 

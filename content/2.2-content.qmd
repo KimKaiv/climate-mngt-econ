@@ -6,9 +6,9 @@ Part of [Session 2: Carbon markets](session-2.qmd) · Friday 22 January 2027
 
 ## Topics
 
-- Foundation for understanding tradeable permits
+- **Foundation for understanding tradeable permits**
     - The equi-marginal rule for cost-effectiveness
-- But there are potential market failures *within* carbon-permit markets
+- **But there are potential market failures *within* carbon-permit markets**
     - Market power --- Strategic manipulation of permit prices and allocations
     - Transaction costs --- Incomplete exploitation of gains from trade
     - Information asymmetry --- Impaired price discovery

@@ -41,6 +41,14 @@ $headings-font-weight: 700;
 
 /*-- scss:rules --*/
 
+// Optical spacing correction for italicised text: the slant crowds the
+// following space. <i> only when unclassed, so icon <i class="bi …">
+// elements (callouts, navbar tools) keep their positions.
+em, i:not([class]) {
+  margin-inline-start: 0.02em;
+  margin-inline-end: 0.06em;
+}
+
 // Navbar: soft shadow, bold menu items, contents centred like Safner's
 .navbar { border-bottom: none; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
 .navbar .nav-link .menu-text { font-weight: 700; }

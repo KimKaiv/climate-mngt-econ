@@ -6,14 +6,14 @@ Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
 
 ## Topics
 
-- The fundamental justification for government intervention
+- **Externalities and market failure --- key justifications for government intervention**
     - Pigouvian CO2 taxes
     - Revenue-Neutral CO2 taxes
     - CBAM
-    - cap-and-trade systems (ETS)
-    - direct command-and-control regulations (COP Net Zero)
-    - renewable power FITs
-- Asymmetric information effects riddle VCM with challenges
+    - Cap-and-trade systems (ETS)
+    - Direct command-and-control regulations (COP Net Zero)
+    - Renewable power FITs
+- **Asymmetric information effects riddle VCM with challenges**
 
 ## Slides
 

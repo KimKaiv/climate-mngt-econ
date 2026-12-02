@@ -6,7 +6,7 @@ Part of [Session 2: Carbon markets](session-2.qmd) · Friday 22 January 2027
 
 ## Topics
 
-- Intended operation and how they work in practice
+- **Intended operation and how they work in practice**
     - EU ETS (with Market Stability Reserve)
     - China ETS (world's largest by coverage)
     - California cap-and-trade program

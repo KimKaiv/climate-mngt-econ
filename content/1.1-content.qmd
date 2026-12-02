@@ -7,8 +7,8 @@ Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
 ## Topics
 
 - **Trade-offs matter!**
-    - Derives from scarcity and constraints.
-    - This develops into considerations of opportunity cost, the 'marginal' method favored in economic optimization and analysis, comparative advantage, and permeates economic analysis.
+    - Derive from scarcity and constraints.
+    - Develops into considerations of opportunity cost, the 'marginal' method favored in economic optimization and analysis, comparative advantage, and permeates economic analysis.
 - **Productivity and productivity growth matters!**
     - Links with general betterment of human condition over time, to development economics, to sustainable economic growth, and importantly, is rooted in *investment* in the development and adoption of technological innovation --- which is center-stage in Climate-Tech.
 - **Incentives matter!**
