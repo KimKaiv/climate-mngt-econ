@@ -7,8 +7,11 @@ project:
     - "resources/*.qmd"
     - "assignments/*.qmd"
     - "!slides/"          # never render the decks as part of the website
-  resources:
-    - "slides/"           # copy the finished decks into _site as they are
+  resources:               # copy only what the finished decks need to run, not their sources or .quarto/
+    - "slides/*/index.html"
+    - "slides/*/index_files/"
+    - "slides/*/img/"
+    - "slides/*/js/"
 
 website:
   title: "Climate Management Economics & Carbon Markets"

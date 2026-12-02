@@ -222,7 +222,7 @@ Render the deck first, then the website.
 1. **Deck:** open the deck's `index.qmd` in RStudio and click **Render**, or run `quarto render index.qmd` in a terminal inside the deck folder. This writes `index.html` next to the `.qmd`, and you can open it in a browser to check.
 2. **Website:** open the website project (`climate-mngt-econ.Rproj`) and click **Render Website**. This copies the finished decks into `_site/slides/`.
 
-Why two steps? The website is set to skip the slide folders (`"!slides/"` in the website's `_quarto.yml`) and copy them as they are (`resources: slides/`). Without that, RStudio's website preview would force the decks into plain HTML pages and lose the gradients, layouts and hex logos. That's also why each deck has its own one-line `_quarto.yml`.
+Why two steps? The website is set to skip the slide folders (`"!slides/"` in the website's `_quarto.yml`) and copy in only what a finished deck needs to run: `index.html`, `index_files/`, `img/` and `js/` (the `resources:` list there). If a deck uses another folder at run time, such as `figs/` for images, add it to that list. Without that, RStudio's website preview would force the decks into plain HTML pages and lose the gradients, layouts and hex logos. That's also why each deck has its own one-line `_quarto.yml`.
 
 Don't run two renders at once, for example RStudio and a terminal, in the same project. They collide.
 
