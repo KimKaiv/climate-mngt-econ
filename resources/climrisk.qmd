@@ -1,0 +1,11 @@
+---
+title: "Climate Risk"
+---
+
+## Podcasts
+
+{{< video https://youtu.be/wfQd4zwdk6I title="Forecasting Climate Risk with Geospatial AI: Sarah Russell of X , the Moonshot Factory at Alphabet" >}}
+
+{{< video https://youtu.be/sFwP0Z3lWZI title="How Insurance Companies are Addressing Climate Risks" >}}
+
+<iframe title="Libsyn Player" style="border: none" src="//html5-player.libsyn.com/embed/episode/id/35811805/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/" height="90" width="100%" scrolling="no"  allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>

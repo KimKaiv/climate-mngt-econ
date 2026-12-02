@@ -1,0 +1,26 @@
+---
+title: "4.2 Technology Adoption, Innovation, and Regulatory Policy"
+---
+
+Part of [Session 4: Policy](session-4.qmd) · Friday 5 February 2027
+
+## Topics
+
+- Why carbon pricing alone may be insufficient
+- Renewable power support mechanisms -- how energy startups and project developers get paid
+- Innovation policy and green industrial policy
+- Behavioral economics and consumer adoption of clean tech
+- Direct command-and-control regulation
+- Policy mixes and investment strategy
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/4.2-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

@@ -1,0 +1,37 @@
+---
+title: "6.2 Integrating Carbon Markets and Creating Markets for Carbon Removal"
+---
+
+Part of [Session 6: Frontier](session-6.qmd) · Friday 19 February 2027
+
+**Central question:** how can carbon markets be extended to support emerging climate technologies efficiently and credibly?
+
+## Topics
+
+- **Carbon market integration**
+    - Linking national and regional ETSs; gains from trade and price convergence; implications for international ventures
+- **Challenges of integration**
+    - Regulatory heterogeneity, environmental integrity, transmission of policy shocks
+- **International carbon markets**
+    - Article 6 of the Paris Agreement, international transfers and corresponding adjustments
+- **Economics of carbon removal**
+    - Technology heterogeneity, costs, scalability and learning curves
+    - Direct air capture, enhanced weathering, biochar, ocean-based CDR
+- **Designing markets for carbon removal**
+    - Permanence; MRV (monitoring, reporting and verification)
+- **Commercial viability**
+    - Revenue models, financial constraints, offtake agreements
+- **Market creation**
+    - Coordination failures and advance market commitments; enter Stripe Climate (now Frontier)
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/6.2-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

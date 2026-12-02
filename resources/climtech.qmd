@@ -1,0 +1,25 @@
+---
+title: "Climate Tech"
+---
+
+{{< video https://youtu.be/FPnJOLh20Yo title="The Climate Tech Multiplier: Turning Innovation into Shared Prosperity | Stuart DeCew | TEDxNewHaven" >}}
+
+{{< video https://youtu.be/nkpUoNSllnU title="The Future of Climate-Tech Is Everything | Valerie Shen | TEDxBoston" >}}
+
+{{< video https://youtu.be/NdG92eT_rEA title="Key Drivers in Climate Tech Investments and How to Get Exposure to Those Themes" >}}
+
+{{< video https://youtu.be/cesWWN4rr7o title="What a venture capitalist does when climate tech loses its shine | Zero: The Climate Race" >}}
+
+{{< video https://youtu.be/FWyRqcOp5kg title="What makes climate tech startups successful | Ji Ke | TEDxSongshanLake" >}}
+
+{{< video https://youtu.be/N29xYqB5INU title="Climate Tech Founders on Scaling Growth" >}}
+
+{{< video https://youtu.be/lTc-2ZAexe4 title="“The fundamentals of climate tech haven't changed” | Jonas Hornung | CTech" >}}
+
+{{< video https://youtu.be/XRV4-w11_wE title="AI solutions for climate change | Jennifer Turliuk | TEDxBoston" >}}
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/31ODRDs3ISsPxKC0rn2aKY/video?utm_source=generator&si=deb8e3e0a3cc4d54" width="624" height="351" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/2Utsqs3leIqJ4EGd0rm1IE/video?utm_source=generator&si=c4f7462358bc4c65" width="624" height="351" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/04JaHPLXkWhUux7cY8PsSY/video?utm_source=generator&si=80c7eefe93d3493d" width="624" height="351" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>

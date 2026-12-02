@@ -1,0 +1,25 @@
+---
+title: "2.1 Social Cost of Carbon"
+---
+
+Part of [Session 2: Carbon markets](session-2.qmd) · Friday 22 January 2027
+
+## Topics
+
+- Quantifies the problem; used in investment decisions and policy evaluation
+    - Heterogeneity of SCC estimates
+    - Heterogeneity of underlying ECS estimates
+    - Is CS (and thus SCC) the same with and without tipping points?
+    - Circularity problem in policy making
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/2.1-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

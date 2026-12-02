@@ -1,0 +1,28 @@
+---
+title: "1.2 Externalities, market failure, and corrective economic policy"
+---
+
+Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
+
+## Topics
+
+- The fundamental justification for government intervention
+    - Pigouvian CO2 taxes
+    - Revenue-Neutral CO2 taxes
+    - CBAM
+    - cap-and-trade systems (ETS)
+    - direct command-and-control regulations (COP Net Zero)
+    - renewable power FITs
+- Asymmetric information effects riddle VCM with challenges
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/01.1-themes/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

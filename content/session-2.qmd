@@ -1,0 +1,81 @@
+---
+title: "Carbon Market Fundamentals"
+subtitle: "Session 2 · Friday 22 January 2027"
+---
+
+The session sets out the economics behind carbon markets. It starts with the social cost of carbon, which quantifies the damage from emissions and guides investment and policy evaluation, and asks why its estimates vary so widely. It then uses property rights and the Coase theorem to explain tradeable permits and the equi-marginal rule, and surveys the market failures that can arise within permit markets themselves, from market power and leakage to non-equivalent offsets. It closes with how emissions trading systems work in practice, centred on the EU, China and California schemes.
+
+## This session
+
+- [2.1 Social Cost of Carbon](2.1-content.qmd): what the SCC measures, and why its estimates vary so widely.
+- [2.2 Externalities, Property Rights, and the Coase Theorem](2.2-content.qmd): the case for tradeable permits, and the market failures within permit markets.
+- [2.3 Emissions permits and carbon markets](2.3-content.qmd): how emissions trading systems work in practice.
+
+## Readings
+
+::: {style="margin-left: 2em;"}
+Bayer, P., Aklin, M. (2020) The European Union Emissions Trading System reduced CO2 emissions despite low prices, *PNAS* 117 (16) 8804-8812, [https://doi.org/10.1073/pnas.1918128117](https://doi.org/10.1073/pnas.1918128117)
+:::
+
+::: {style="margin-left: 2em;"}
+Betz, R., Michaelowa, A., Castro, P., et al. (2022) *The Carbon Market Challenge: Preventing Abuse Through Effective Governance*. Cambridge University Press. Open Access: [DOWNLOAD HERE](https://doi.org/10.1017/9781009216500) &#11088;&#11088;&#11088;
+:::
+
+::: {style="margin-left: 2em;"}
+Borenstein, S., Bushnell, J., Wolak, F.A., et al. (2019) Expecting the Unexpected: Emissions Uncertainty and Environmental Market Design. *American Economic Review* 109(11): 3953–77. [https://doi.org/10.1257/aer.20161218](https://doi.org/10.1257/aer.20161218)
+:::
+
+::: {style="margin-left: 2em;"}
+Döbbeling-Hildebrandt, N., Miersch, K., Khanna, T.M. et al. (2024) Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing. *Nature Communications* 15: 4147. [https://doi.org/10.1038/s41467-024-48512-w](https://doi.org/10.1038/s41467-024-48512-w)
+:::
+
+::: {style="margin-left: 2em;"}
+ICAP (2026a) *Emissions Trading Worldwide: Status Report 2026*. Berlin: International Carbon Action Partnership. [https://tinyurl.com/ymmb5mbb](https://tinyurl.com/ymmb5mbb)
+:::
+
+::: {style="margin-left: 2em;"}
+ICAP (2026b) *Status Report Executive Summary*. Berlin: International Carbon Action Partnership. [https://tinyurl.com/mr2x8xme](https://tinyurl.com/mr2x8xme)
+:::
+
+::: {style="margin-left: 2em;"}
+Moore, F.C., Drupp, M.A., Rising, J. (2024) Synthesis of evidence yields high social cost of carbon due to structural model variation and uncertainties. *PNAS* 121(52):  e2410733121. [https://doi.org/10.1073/pnas.2410733121](https://doi.org/10.1073/pnas.2410733121)
+:::
+
+::: {style="margin-left: 2em;"}
+Probst, B.S., Toetzke, M., Kontoleon, A. et al. (2024) Systematic assessment of the achieved emission reductions of carbon crediting projects. *Nature Communications* 15: 9562. [https://doi.org/10.1038/s41467-024-53645-z](https://doi.org/10.1038/s41467-024-53645-z)
+:::
+
+::: {style="margin-left: 2em;"}
+Schmalensee, R., Stavins, R.N. (2017) Lessons learned from three decades of experience with cap and trade. *Review of Environmental Economics and Policy* 11(1), 59—79.  [https://doi.org/10.1093/reep/rew017](https://doi.org/10.1093/reep/rew017)
+:::
+
+::: {style="margin-left: 2em;"}
+Tietenberg, T.H. (2006) *Emissions Trading: Principles and Practice*. Resources for the Future. [https://dl.icdst.org/pdfs/files4/98fc2694b2cfc787beb19992c158ced5.pdf](https://dl.icdst.org/pdfs/files4/98fc2694b2cfc787beb19992c158ced5.pdf)
+:::
+
+::: {style="margin-left: 2em;"}
+Tol, R.S.J. (2026) Database for the meta-analysis of the social cost of carbon (v2026.1) [https://arxiv.org/abs/2402.09125](https://arxiv.org/abs/2402.09125)
+:::
+
+::: {style="margin-left: 2em;"}
+World Bank (2026) *State and Trends of Carbon Pricing 2026*. World Bank Group, Washington DC. [https://doi.org/10.1596/978-1-4648-2348-0](https://doi.org/10.1596/978-1-4648-2348-0)
+:::
+
+## Data
+
+- [Richard Tol's social cost of carbon database](../resources/data.qmd#social-cost-of-carbon-richard-tol)
+- [ICAP Emissions Allowance Price Explorer](../resources/data.qmd#icap-emissions-allowance-price-explorer): ETS schemes and prices
+
+## Assignment
+
+- Read ICAP Briefs #1--#9 (also listed on the [Data](../resources/data.qmd#icap-emissions-allowance-price-explorer) page):
+    - [Brief #1: What is emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_01.pdf)
+    - [Brief #2: 7 reasons for emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_02_0.pdf)
+    - [Brief #3: Emissions trading around the world](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_03.pdf)
+    - [Brief #4: Linking emissions trading systems](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_04.pdf)
+    - [Brief #5: How emissions allowances are distributed](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_05.pdf)
+    - [Brief #6: Use of revenues from emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_06.pdf)
+    - [Brief #7: Offset credits in emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_07.pdf)
+    - [Brief #8: Banking and borrowing](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_08.pdf)
+    - [Brief #9: Emissions trading and carbon tax: Two instruments, one goal](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_09.pdf)
+- Read ICAP (2026b) pp. 8--18.

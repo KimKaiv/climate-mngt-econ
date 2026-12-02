@@ -1,0 +1,49 @@
+---
+title: "Voluntary Carbon Markets Fundamentals"
+subtitle: "Session 3 · Friday 29 January 2027"
+---
+
+The session takes a close look at voluntary carbon markets: the standards and integrity initiatives that govern credits, the main project types, how credits are traded and priced, the quality problems of additionality, permanence and leakage, corporate demand and its links to compliance markets under Article 6, and advance market commitments such as Stripe's Frontier. It then turns to the UN's crediting schemes, from the Kyoto-era Clean Development Mechanism to the Paris Agreement Crediting Mechanism, and their record in developing countries. It closes with a guest lecture by Ori Loewenstein, Co-Founder and COO of ProSphera, which develops carbon-sequestration projects.
+
+## This session
+
+- [3.1 VCM deep dive](3.1-content.qmd): standards, project types, trading platforms, and credit quality.
+- [3.2 United Nations carbon credit scheme(s)](3.2-content.qmd): from the Clean Development Mechanism to the Paris Agreement Crediting Mechanism.
+- [3.3 Ori Loewenstein](3.3-content.qmd): guest lecture by the Co-Founder and COO of ProSphera.
+
+## Readings
+
+::: {style="margin-left: 2em;"}
+Calel, R., Colmer, J., Dechezleprêtre, A., et al. (2025) Do Carbon Offsets Offset Carbon? *American Economic Journal: Applied Economics* 17(1): 1–40. [https://doi.org/10.1257/app.20230052](https://doi.org/10.1257/app.20230052)
+:::
+
+::: {style="margin-left: 2em;"}
+Ecosystem Marketplace (2025) *State of the Voluntary Carbon Market (SOVCM)*. [https://tinyurl.com/464wwfsy](https://tinyurl.com/464wwfsy )
+:::
+
+::: {style="margin-left: 2em;"}
+Kremer, M., Levin, J.D., Snyder, C.M. (2020) Advance Market Commitments: Insights from Theory and Experience. NBER working paper no. 26775. [https://doi.org/10.3386/w26775](https://doi.org/10.3386/w26775)
+:::
+
+::: {style="margin-left: 2em;"}
+Steck, P.E., Lima-de-Oliveira, R., Vasudheven, T. (2025) The development of carbon markets in upper-middle-income countries. *Regulation & Governance* 19(2): 482—495. [https://doi.org/10.1111/rego.70010](https://doi.org/10.1111/rego.70010)
+:::
+
+::: {style="margin-left: 2em;"}
+Dufrasne, G., Crook, J. (2024) Carbon Markets 101 : The ultimate guide to market-based climate mechanisms. Carbon Market Watch, Brussels, Belgium. [https://carbonmarketwatch.org/publications/carbon-markets-101/](https://carbonmarketwatch.org/publications/carbon-markets-101/)
+:::
+
+## Data
+
+- [World Bank Carbon Pricing Dashboard](../resources/data.qmd#world-bank-carbon-pricing-dashboard)
+- [Climate Action Data Trust's dashboard](../resources/data.qmd#climate-action-data-trusts-dashboard-on-carbon-projects-credits-and-markets)
+- [Berkeley Voluntary Registry Offsets Database](../resources/data.qmd#berkeley-voluntary-registry-offsets-database)
+- [United Nations Carbon Offsets Platform](../resources/data.qmd#united-nations-carbon-offsets-platform)
+
+## Podcasts
+
+- See [Voluntary Carbon Markets](../resources/vcm.qmd) in Resources.
+
+## Assignment
+
+- Read the Introduction, Key Findings, and Market Overview (pp. 1--9) of Ecosystem Marketplace (2025).

@@ -1,0 +1,33 @@
+---
+title: "2.2 Externalities, Property Rights, and the Coase Theorem"
+---
+
+Part of [Session 2: Carbon markets](session-2.qmd) · Friday 22 January 2027
+
+## Topics
+
+- Foundation for understanding tradeable permits
+    - The equi-marginal rule for cost-effectiveness
+- But there are potential market failures *within* carbon-permit markets
+    - Market power --- Strategic manipulation of permit prices and allocations
+    - Transaction costs --- Incomplete exploitation of gains from trade
+    - Information asymmetry --- Impaired price discovery
+    - Policy uncertainty --- Distorted investment and abatement decisions
+    - Financial constraints --- Inability to finance cost-effective abatement
+    - Weak monitoring and enforcement --- Emissions exceeding regulatory entitlements
+    - Carbon leakage --- Displacement of emissions outside regulated jurisdictions
+    - Knowledge spillovers --- Underinvestment in low-carbon innovation
+    - Behavioural biases --- Departures from optimal trading and investment decisions
+    - Non-equivalent carbon offsets --- Failure to achieve intended environmental benefits
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/2.2-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

@@ -1,0 +1,32 @@
+---
+title: "5.2 Economics of Renewable Energy Generation"
+---
+
+Part of [Session 5: LCA & LCOE](session-5.qmd) · Friday 12 February 2027
+
+## Topics
+
+- **Economics of renewable electricity**
+    - Capital-intensive production with negligible fuel costs; installed capacity versus generation; capacity factors, variability and non-dispatchable generation
+- **Levelized Cost of Energy (LCOE)**
+    - Definition, derivation and interpretation; capex, opex, discount rates and economic lifetimes; capacity factors and sensitivity to assumptions
+- **Economics of solar energy**
+    - Cost curves and learning rates; utility-scale versus distributed generation; economies of scale and business models; LCOE applied to solar investment
+- **Economics of wind energy**
+    - Onshore versus offshore; capex versus capacity factors; financing costs and investment risk; solar and wind LCOEs compared
+- **From generation costs to economic value**
+    - Intermittency; capture prices and value factors; price cannibalization and curtailment; complementarity of solar and wind
+- **Comparative exercise and concluding discussion**
+    - Why the technology with the lowest LCOE isn't necessarily the most profitable or socially efficient, and the potential economic role of storage
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/5.2-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

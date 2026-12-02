@@ -1,0 +1,41 @@
+---
+title: "Frontier Topics & Case Study"
+subtitle: "Session 6 · Friday 19 February 2027"
+---
+
+The session closes the course with three frontier topics. It starts with long-term climate and investment decisions: present value and discounting, the Stern Review and the Stern–Nordhaus debate, Weitzman's declining discount rates and the Dismal Theorem, and what deep uncertainty means for managers' investment appraisal. It then asks how carbon markets can be extended to support emerging climate technologies: linking emissions trading schemes, Article 6 of the Paris Agreement, the economics of carbon removal, and how to design and create markets for it, including advance market commitments. It ends with a case study workshop on Stripe Frontier and its effort to create a market for carbon removal.
+
+## This session
+
+- [6.1 Long-term Climate and Investment Decision-Making](6.1-content.qmd): discounting, the Stern–Nordhaus debate, Weitzman's results, and deep uncertainty.
+- [6.2 Integrating Carbon Markets and Creating Markets for Carbon Removal](6.2-content.qmd): linking ETSs, Article 6, and the economics and market design of carbon removal.
+- [6.3 Case Study Workshop: Stripe Frontier](6.3-content.qmd): creating a market for carbon removal through advance market commitments.
+
+## Readings
+
+::: {style="margin-left: 2em;"}
+National Academies (2019) *Negative Emissions Technologies and Reliable Sequestration: A Research Agenda. The National Academies of Sciences, Engineering, and Medicine*. [https://cdrlaw.org/wp-content/uploads/2020/08/25259.pdf](https://cdrlaw.org/wp-content/uploads/2020/08/25259.pdf)
+:::
+
+::: {style="margin-left: 2em;"}
+Smith, P., Davis, S., Creutzig, F. et al. (2016) Biophysical and economic limits to negative CO2 emissions. *Nature Climate Change* 6, 42–50. [https://doi.org/10.1038/nclimate2870](https://doi.org/10.1038/nclimate2870)
+:::
+
+::: {style="margin-left: 2em;"}
+SoCDR (2026) *State of Carbon Dioxide Removal*, 3rd Edition, June 2026. Smith School, Oxford, UK. [https://www.stateofcdr.org/report/3rd-edition](https://www.stateofcdr.org/report/3rd-edition)
+:::
+
+::: {style="margin-left: 2em;"}
+Stern, N.H. (2025) *The Growth Story of the 21st Century: The Economics and Opportunity of Climate Action.* LSE Press. Open Access: [DOWNLOAD HERE](https://books.press.lse.ac.uk/10.31389/lsepress.tgs.pdf)
+:::
+
+## Data
+
+- [State of Carbon Dioxide Removal data portal](../resources/data.qmd#state-of-carbon-dioxide-removal-data-portal)
+
+## Assessed Assignment (25%) {#assignment .assessed}
+
+- Students remain in the same group as in Session 5, and work on the same region/country as in Session 5.
+- Analyze and answer the following in 500 words (max, total):
+    - What combination of policies and ready-to-scale technological innovations can enable the region/country to attain net-zero by 2050?
+    - What climate-tech innovation(s) has (have) the greatest potential in the region?

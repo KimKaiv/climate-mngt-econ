@@ -1,0 +1,62 @@
+# Course schedule: read by R/schedule-cards.R and shown as cards on schedule.qmd.
+#
+# One entry per session, each with a content and an assignment button:
+#   href:      link target. Use .qmd for site pages (converted to .html);
+#              the assignment is the #assignment section of the session page.
+#   released:  true  -> Climate Teal button that links to href
+#              false -> grey button, no link
+#   available: (optional) date shown on a grey button, e.g. "available Fri 22 Jan"
+#   due:       (assignment only, optional) due date shown on the button
+#   assessed:  (assignment only, optional) percentage of the final grade, e.g. 30.
+#              Gives an amber button "Assessed Assignment (30%)".
+#              Also give the session page heading: ## Assessed Assignment (30%) {#assignment .assessed}
+# Leave out content / assignment entirely and that button disappears.
+# Dates are YYYY-MM-DD. "Up next" marks the first session dated today or later
+# at the moment the site is rendered.
+#
+# Slides are not on the cards: they are reached from each part's content page.
+# Set released: false to hide a session's buttons until you want students to see it.
+
+sessions:
+
+  - session: 1
+    date: 2027-01-15
+    title: "Introduction to Economic Analysis and the Challenge of Climate-Tech Innovation Management"
+    teaser: "Economics' three big themes, carbon as an externality, and the pitfalls of corrective policy."
+    content:    { href: content/session-1.qmd, released: true }
+    assignment: { href: content/session-1.qmd#assignment, due: 2027-01-15, released: true }
+
+  - session: 2
+    date: 2027-01-22
+    title: "Carbon Market Fundamentals"
+    teaser: "Pricing carbon's damage, the economics of tradeable permits, and ETSs in practice."
+    content:    { href: content/session-2.qmd, released: true }
+    assignment: { href: content/session-2.qmd#assignment, due: 2027-01-22, released: true }
+
+  - session: 3
+    date: 2027-01-29
+    title: "Voluntary Carbon Markets Fundamentals"
+    teaser: "Inside voluntary carbon markets, the UN's crediting schemes, and a practitioner's view."
+    content:    { href: content/session-3.qmd, released: true }
+    assignment: { href: content/session-3.qmd#assignment, due: 2027-01-29, released: true }
+
+  - session: 4
+    date: 2027-02-05
+    title: "Policy Instruments & Policy Design"
+    teaser: "Carbon taxes vs. trading, policy beyond pricing, and carbon border adjustments."
+    content:    { href: content/session-4.qmd, released: true }
+    assignment: { href: content/session-4.qmd#assignment, due: 2027-02-05, assessed: 30, released: true }
+
+  - session: 5
+    date: 2027-02-12
+    title: "Life Cycle Analysis and the Economics of Renewable Electricity"
+    teaser: "Life-cycle analysis, the levelized cost of renewables, and the economics of storage."
+    content:    { href: content/session-5.qmd, released: true }
+    assignment: { href: content/session-5.qmd#assignment, due: 2027-02-12, assessed: 25, released: true }
+
+  - session: 6
+    date: 2027-02-19
+    title: "Frontier Topics & Case Study"
+    teaser: "Discounting the long-term future, markets for carbon removal, and the Stripe Frontier case."
+    content:    { href: content/session-6.qmd, released: true }
+    assignment: { href: content/session-6.qmd#assignment, due: 2027-02-19, assessed: 25, released: true }

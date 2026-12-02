@@ -1,0 +1,20 @@
+---
+title: "Carbon Offsets"
+---
+
+## UN Carbon Offset Platform
+
+Browse certified projects, buy or retire carbon credits [here](browse certified projects, buy or retire carbon credits). 
+
+Carbon offsents [explained](Carbon Offsets Explained). 
+
+How well has the UN carbon offset program perfomed? See analysis by [Calel et al. (2025)](https://doi.org/10.1257/app.20230052). 
+
+
+## Berkeley Voluntary Registry Offsets Database
+
+The [Berkeley Carbon Trading Project](https://gspp.berkeley.edu/berkeley-carbon-trading-project), is dedicated to ensuring that carbon markets, in their various forms, support deep and equitable decarbonization.  
+
+Its Voluntary Registry Offsets Database contains all carbon offset projects, credit issuances, and credit retirements listed globally by six major voluntary offset project registries—American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART), Climate Action Reserve (CAR), Gold Standard, Isometric (ISO), and Verra (VCS). These six registries generate almost all of the world's voluntary market offsets and also include credits eligible for use under the California / Quebec linked cap-and-trade programs and Washington's cap-and-invest program.
+
+Access the database [here](https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database). 

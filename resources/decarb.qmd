@@ -1,0 +1,37 @@
+---
+title: "Decarbonization"
+---
+
+## Podcasts
+
+{{< video https://youtu.be/Q9t3p7hfogU title="Scaling the carbon removal market, Nan Ransohoff, Head of Climate at Stripe" >}}
+
+{{< video https://youtu.be/z6sZaMBJ5ZM title="Frontier | An advance market commitment to accelerate carbon removal" >}}
+
+{{< video https://youtu.be/mwVYgtlfphM title="The Economics of Solving Climate Change, EDF Chief Economist Christopher Costello (First solution: Carbon pricing)" >}}
+
+{{< video https://youtu.be/ZfXbBxBK4kU title="Decarbonizing Aviation with Robin Riedel at McKinsey" >}}
+
+{{< video https://youtu.be/rrJ9nBPbE-E title="Who Buys Next? Governments Scaling the Carbon Removal Market - Negative Emissions Summit 2026" >}}
+
+{{< video https://youtu.be/At4Y1QFb1PI title="Compliance Markets - ETS and Sectoral Obligations - Negative Emissions Summit 2026" >}}
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/61FVXIwM1qG5uI2JiRkJWA?utm_source=generator&si=6a8dbf8e53234af3" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/5XTWTCFx5DIndghBsnSS1U?utm_source=generator&si=ea17910940a84cf4" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/5nYuxm0lh2QHJqrI2YH828?utm_source=generator&si=8485ef345d3f4429" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/3c3W2WaIkhqbHk4yCoQ1G6?utm_source=generator&si=73f7e9869ee4465f" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/1ZJvOHvvPVk6znKI0myped?utm_source=generator&si=d35cf0253550472d" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/44tXBXnIb16mCA3smLWUMc?utm_source=generator&si=8a083eba04324d34" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/671JItJLWAQLU7FsuCPdAI?utm_source=generator&si=2c203804ba7f4982" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/7x8NMLeQkwWcAjIM3YyK94?utm_source=generator&si=19c3b8c8ed374678" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/61amL38FIdULrQaOWoULE0?utm_source=generator&si=dfce83d9e0434d31" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/0lBLAuy69rucmYEDznwjc8?utm_source=generator&si=b1145325b6784787" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>

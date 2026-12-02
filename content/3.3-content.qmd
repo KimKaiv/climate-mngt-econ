@@ -1,0 +1,16 @@
+---
+title: "3.3 Ori Loewenstein"
+---
+
+Part of [Session 3: VCMs](session-3.qmd) · Friday 29 January 2027
+
+## Guest Lecture
+
+![](../images/ori_loewenstein.avif){fig-alt="Portrait of Ori Loewenstein" width="220px"}
+
+## Brief Bio
+
+- Ori is Co-Founder and COO at ProSphera
+- Former VP of New Business Ventures at Ratio Group
+- Former Director of Gas Marketing and Commercial Ops at Noble Energy
+- PROSPHERA ideates, develops and executes impactful carbon-sequestration projects, delivering traceable and trackable carbon credits by the joint effort of two powerhouses, LR Group and Ratio Energy Group

@@ -1,0 +1,21 @@
+---
+title: "Assignments"
+sidebar: false
+toc: false
+body-classes: content-page
+---
+
+Each session has an assignment to complete **before** class. Sessions 1–3 assign reading. Sessions 4–6 are **assessed**, and the amber tag gives each one's share of the final grade. The text below is the same as in the Assignment section of each session page, and **Session page** takes you to the readings and slides for that session.
+
+<!-- Cards are generated from data/schedule.yml (dates, assessed weights, released)
+     and from the "## ... Assignment" section of each content/session-N.qmd
+     by assignment_cards() in R/schedule-cards.R. Edit the assignment on the session page. -->
+
+```{r}
+#| echo: false
+#| output: asis
+#| warning: false
+#| message: false
+source("../R/schedule-cards.R")
+assignment_cards("../data/schedule.yml", root = "..")
+```

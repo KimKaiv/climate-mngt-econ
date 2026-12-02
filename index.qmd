@@ -1,0 +1,62 @@
+---
+pagetitle: "Climate Management Economics and Carbon Markets"
+page-layout: custom
+toc: false
+body-classes: landing
+sidebar: false
+---
+
+::: {.hero}
+::: {.hero-inner}
+::: {.hero-logo}
+![](images/course_hex_noborder.svg){fig-alt="Course hex logo: a globe with a rising line chart"}
+:::
+
+::: {.hero-text}
+# Climate Management Economics and Carbon Markets {.unnumbered .unlisted}
+
+[[MBA in Climate-Tech Management](https://www.runi.ac.il/en/schools/business/graduate/mba-in-climate-tech-management) · Reichman&nbsp;University&nbsp;·&nbsp;2027]{.hero-subtitle}
+
+::: {.hero-blurb}
+Every climate-tech venture operates within a web of economic forces, strategic interaction between state, non-state, and corporate actors, carbon pricing mechanisms, and policy instruments that can make or break its business model.
+
+This course aims to develop the economic conceptual underpinnings, reasoning, and market knowledge needed to understand, analyze, and navigate that landscape --- from understanding why clean-tech adoption faces barriers that go beyond rational calculation, to evaluating compliance and voluntary carbon markets where real revenue and risk reside.
+:::
+
+[Schedule](schedule.qmd){.btn .btn-light .btn-lg}
+[Syllabus](syllabus.qmd){.btn .btn-outline-light .btn-lg}
+:::
+:::
+:::
+
+::: {.landing-details}
+:::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+### Instructor
+
+- []{.bi .bi-person} &nbsp; [Dr. Kim Kaivanto](https://kimkaiv.github.io/) &nbsp; [<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/kimkaivanto/) [<i class="bi bi-bank"></i>](https://www.lancaster.ac.uk/lums/people/kim-kaivanto)
+- []{.bi .bi-building} &nbsp; Office: _TBC_
+- []{.bi .bi-envelope} &nbsp; [k.kaivanto@lancaster.ac.uk](mailto:k.kaivanto@lancaster.ac.uk)
+- []{.bi .bi-calendar-check} &nbsp; Office hours: flexible &nbsp; <i class="bi bi-people-fill"></i> <i class="bi bi-cup-hot"></i> <i class="bi bi-microsoft-teams"></i> <i class="bi bi-whatsapp"></i> 
+
+### Teaching Assistant
+
+- []{.bi .bi-person} &nbsp; Dr. Yaroslav Efimov &nbsp; [<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/efimovyo/) [![](images/planetech-outline-007F86.svg){width=22px fig-alt="PlaneTech"}](https://www.planetech.org/)
+- []{.bi .bi-envelope} &nbsp; [Yaroslave@israelinnovation.org.il](mailto:Yaroslave@israelinnovation.org.il)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Course details
+
+- []{.bi .bi-calendar3} &nbsp; January 10 – February 19, 2027
+- []{.bi .bi-diagram-3} &nbsp; 6-week module, weekly in-person sessions
+- []{.bi .bi-clock} &nbsp; Fridays, 8:00–10:50
+- []{.bi .bi-geo-alt} &nbsp; Location: _TBC_
+:::
+::::
+
+::: {style="height: 1.5rem;"}
+:::
+![](images/topics_hex.svg){width=80% fig-align="center"}
+
+:::

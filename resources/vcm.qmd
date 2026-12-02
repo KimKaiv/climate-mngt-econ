@@ -1,0 +1,18 @@
+---
+title: "Voluntary Carbon Markets"
+---
+
+## Podcasts
+
+
+{{< video https://youtu.be/Swfm7Vx1EUE title="Voluntary Carbon Markets Series Ep.1: On Integrity with Rubicon's Jennifer Jenkins" >}}
+
+{{< video https://youtu.be/T03N017RI7I title="Strengthening Carbon Claims via the Voluntary Carbon Markets Integrity Initiative: Mark Kenber" >}}
+
+{{< video https://youtu.be/zFDlIoD7UYo title="Enhancing Integrity Standards in Carbon Markets: A Conversation with Amy Merrill of ICVCM">}}
+
+{{< video https://youtu.be/b0cPgoN3rRw title="Investing in Carbon Markets: A Conversation with Luke Leslie of Key Carbon" >}}
+
+{{< video https://youtu.be/oYHsfKE9-3c title="Amazon, Verra on Carbon Credit Integrity" >}}
+
+

@@ -1,0 +1,244 @@
+---
+title: "Syllabus"
+sidebar: false
+body-classes: content-page
+---
+
+# Course Goals
+
+The program prepares students for roles in startups, infrastructure companies, financial institutions, multinational corporations, ESG consulting, the public sector, NGOs and non-profit organizations in climate and sustainability. The course serves the finance, economics, and policy pillar of the program, providing students with the economic concepts, results, and tools needed for analyzing problems and challenges in carbon management and carbon markets and from the perspective of innovative climate-tech firms. 
+
+**BY THE END OF THIS COURSE,** you will: 
+
+1. Be able to deploy fundamental concepts of economic analysis to business and regulatory problems arising in carbon management and carbon markets. 
+
+2. Be able to draw on a thorough understanding of voluntary and compliance carbon markets to analyze the potential for monetizing climate-tech innovations. 
+
+3. Be able to diagnose market failures pertinent to climate change and apply economic analysis to evaluate corrective policy. 
+
+4. Be able to draw on a thorough understanding of key regulatory and carbon-tax instruments, both current and proposed in different national markets, and analyze their impacts upon business and climate-tech innovations. 
+
+5. Be able to understand and engage in an informed way with debates surrounding the valuation of long-term climate outcomes under uncertainty. 
+
+6. Assess and analyze emerging markets, technologies, and business models for carbon removal. 
+
+
+# Course materials
+
+You can find course materials on the dedicated course website [KimKaiv.github.io/climate-mngt-econ](https://KimKaiv.github.io/climate-mngt-econ). Links to the website are posted on your Virtual Learning Environment course page. 
+
+My lecture slides are the primary resource for this course, but I also suggest that you familiarise yourself with the other materials associated with this course: book chapters, academic articles, youtube clips and podcasts, links to internet resources, and simulation tools. 
+
+## Books 
+
+There is not a single book that covers the aspirations of this course as it is integrative across disciplines, functional areas, and schools of thought. 
+
+However, there are now a range of books that sophisticated analysts, managers, and leaders will benefit from. 
+
+The Australian economist John Quiggin developed a nontechnical guide to microeconomic policy as a direct response to Henry Hazlitt's classic 1946 bestseller, *Economics in One Lesson.* This is a valuable general-audience introduction to both the potential and the limitations of markets. Still, it has chapters on market failure (externalities and polution) as well as environmental policy, which ties into this course directly. 
+
+::: {style="margin-left: 2em;"}
+Quiggin, J. (2019) *Economics in Two Lessons: Why Markets Work So Well, and Why They Can Fail So Badly.* Princeton University Press. &#11088;&#11088;&#11088;
+:::
+
+As part of its Earth Systems Governance series, *Cambridge Elements* has published a concise reader on carbon markets. It is selective; it does not attempt to cover all the markets and mechanisms in existence. Instead it adopts a "principle-based overview of the risks and abuses to environmental integrity and cost effectiveness that have emerged for carbon markets at all jurisdictional levels around the world, provides concrete examples, and offers effective policy and governance solutions to overcome such risks." The main body of the book ends at page 80 --- it fits within even an executive MBA student's time budget. Furthermore, it is available as an open-access text (i.e. free to download). This is the main 'carbon markets' text that I am recommending on this course. 
+
+::: {style="margin-left: 2em;"}
+Betz, R., Michaelowa, A., Castro, P., et al. (2022) *The Carbon Market Challenge: Preventing Abuse Through Effective Governance*. Cambridge University Press. Open Access: [DOWNLOAD HERE](https://doi.org/10.1017/9781009216500) &#11088;&#11088;&#11088;
+:::
+
+A modern classic, by none other than the influential US economist William Nordhaus, examines global warming through climate science, economics, and international politics, arguing that unchecked greenhouse gas emissions *gamble with human societies and ecosystems*. It frames climate change as a *massive market externality* that requires coordinated global policy --- primarily carbon pricing --- rather than fragmented national targets. Nordhaus covers Optimisation, cost–benefit analysis, integrated assessment models and carbon pricing (which is especially relevant for this course). 
+
+::: {style="margin-left: 2em;"}
+Nordhaus, W. (2013) *The Climate Casino: Risk, Uncertainty, and Economics for a Warming World*. Yale University Press. 
+:::
+
+The closest intellectual successor to Nordhaus' *Climate Casino* is by another US economist, Robert S. Pindyck. Robert is an accomplished economist. You may have come across 'real options' in your finance courses (and possibly also your strategic management courses). Robert Pindyck is one-half of the author team --- the other half being Avinash Dixit --- that brought real-options analysis into the mainstream with the 1994 book on *Investment Under Uncertainty*. His 2022 book addresses uncertainty surrounding climate projections, economic damage functions, catastrophic climate risk, the insurance value of mitigation, carbon taxation and economic incentives, investment in adaptation, carbon removal, nuclear power, and geoengineering. Pindyck is more sceptical than Nordhaus about the reliability of Integrated Assessment Models (IAMs, which Nordhaus was instrumental in developing) for determining optimal climate policy.
+
+::: {style="margin-left: 2em;"}
+Robert S. Pindyck, R.S. (2022) *Climate Future: Averting and Adapting to Climate Change*. Oxford University Press. &#11088;&#11088;&#11088;
+::: 
+
+The French economist Riccardo Rebonato has authored potentially the best accessible replacement for Nordhaus' now-dated book. Rebonato's book is written for intellectually curious non-specialists. Rebonato examines climate change through externalities and market failures, intertemporal choice, discounting (a topic of great controversy), decision-making under uncertainty, economic modelling, climate policy and international cooperation, and the justification for ambitious mitigation measures. Rebonato argues that more recent economic models can justify substantially stronger climate action than earlier models, without relying on extreme assumptions concerning intergenerational altruism. It provides a bridge between climate economics, financial economics and decision theory. 
+
+::: {style="margin-left: 2em;"}
+Rebonato, R. (2024) *How to Think About Climate Change: Insights from Economics for the Perplexed but Open-minded Citizen.* Cambridge University Press. &#11088; 
+:::
+
+The UK economist Nicholas Herbert Stern is the author of the influential 2006 *Stern Review: Report on the Economics of Climate Change*. Stern's latest book is one of the most important recent contributions to the broader economics of climate change. It moves beyond the traditional framing of climate policy as a trade-off between mitigation costs and avoided environmental damages. Instead it emphasizes [technological innovation]{.underline}, investment opportunities, sustainable economic growth, [structural economic transformation]{.underline}, climate finance, [entrepreneurship]{.underline}, international cooperation, and the economic risks of delayed action. [It positions the climate transition as a source of economic value creation rather than simply a costly response to an environmental externality.]{.underline} Also see interview of Nicholas Stern [here](https://www.lse.ac.uk/research/research-for-the-world/sustainability/climate-growth-story), where he gives a short-form presentation of the main themes of the book: "In the book, I challenge the view that climate action, both reducing emissions (mitigation) and building resilience (adaptation), should be seen as a cost. They constitute investments. Climate action will be the catalyst that will drive growth over the next decades. ... We have a huge opportunity as a world to find a very different form of growth in both developed and developing countries. And we have an intense urgency. That is what this book is about --- the opportunity and the imperative.”
+
+::: {style="margin-left: 2em;"}
+Stern, N.H. (2025) *The Growth Story of the 21st Century: The Economics and Opportunity of Climate Action.* LSE Press. Open Access: [DOWNLOAD HERE](https://books.press.lse.ac.uk/10.31389/lsepress.tgs.pdf)  &#11088;&#11088;&#11088;
+::: 
+
+Finally, the French economists working at UK universities, Jean-François Mercure and Hector Pollitt, also argue that climate change should be understood as a problem of [resource creation]{.underline} and [economic transformation.]{.underline} Their work emphasizes endogenous technological innovation, complex economic systems, economic resilience, structural transformation, the limitations of equilibrium-based economic analysis, and the design of effective climate policy.
+
+::: {style="margin-left: 2em;"}
+Mercure, J.F. and Pollitt, H. (2026) *Rethinking Climate Policy: Innovation and the Economics of Resource Creation.* Cambridge University Press. 
+::: 
+
+::: {.callout-tip appearance="simple" icon=false}
+## 'Accessible' books
+
+Above I have indicated with three golden stars &#11088;&#11088;&#11088; those books that are particularly accessible. 
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Climate-tech is moving to center-stage
+
+Notice that climate-related technology and innovation is increasingly recognized as being central to humanity's response to climate change --- out of necessity as much as out of optimism.  
+:::
+
+
+## Articles 
+
+Throughout the course, I will be sign-posting both required and supplementary readings from scientific articles and reports to enrich and anchor your understanding. If you have trouble accessing the articles via their Digital Object Identifiers (DOIs are persistent links, but some papers may be paywalled), let me know and I will try to solve the problem for you. I am very keen to help those who want to learn! 
+
+::: {style="margin-left: 2em;"}
+Bayer, P., Aklin, M. (2020) The European Union Emissions Trading System reduced CO2 emissions despite low prices, *PNAS* 117 (16) 8804-8812, [https://doi.org/10.1073/pnas.1918128117](https://doi.org/10.1073/pnas.1918128117)
+:::
+
+::: {style="margin-left: 2em;"}
+Borenstein, S., Bushnell, J., Wolak, F.A., et al. (2019) Expecting the Unexpected: Emissions Uncertainty and Environmental Market Design. *American Economic Review* 109(11): 3953–77. [https://doi.org/10.1257/aer.20161218](https://doi.org/10.1257/aer.20161218) 
+:::
+
+::: {style="margin-left: 2em;"}
+Calel, R., Colmer, J., Dechezleprêtre, A., et al. (2025) Do Carbon Offsets Offset Carbon? *American Economic Journal: Applied Economics* 17(1): 1–40. [https://doi.org/10.1257/app.20230052](https://doi.org/10.1257/app.20230052)
+:::
+
+::: {style="margin-left: 2em;"}
+Dufrasne, G., Crook, J. (2024) Carbon Markets 101 : The ultimate guide to market-based climate mechanisms. Carbon Market Watch, Brussels, Belgium. [https://carbonmarketwatch.org/publications/carbon-markets-101/](https://carbonmarketwatch.org/publications/carbon-markets-101/)
+:::
+
+::: {style="margin-left: 2em;"}
+Dugoua, E., Moscona, J. (2025) The economics of climate innovation: Technology, climate policy, and the clean energy transition. CESifo working papers no. 12267. (forthcoming,  *Handbook of Climate Change Economics*, Vol. 2.) [https://www.ifo.de/DocDL/cesifo1_wp12267.pdf](https://www.ifo.de/DocDL/cesifo1_wp12267.pdf)
+:::
+
+::: {style="margin-left: 2em;"}
+Döbbeling-Hildebrandt, N., Miersch, K., Khanna, T.M. et al. (2024) Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing. *Nature Communications* 15: 4147. [https://doi.org/10.1038/s41467-024-48512-w](https://doi.org/10.1038/s41467-024-48512-w) 
+:::
+
+::: {style="margin-left: 2em;"}
+Ecosystem Marketplace (2025) *State of the Voluntary Carbon Market (SOVCM)*. [https://tinyurl.com/464wwfsy](https://tinyurl.com/464wwfsy ) 
+:::
+
+::: {style="margin-left: 2em;"}
+Friedl, G., Reichelstein, S., Bach, A. et al. (2023) Applications of the levelized cost concept. *Journal of Business Economics* 93(6): 1125–1148. [https://doi.org/10.1007/s11573-023-01171-7](https://doi.org/10.1007/s11573-023-01171-7)
+:::
+
+::: {style="margin-left: 2em;"}
+Goulder, L.H., Parry, I.W.H. (2008) Instrument choice in environmental policy. *Review of Environmental Economics and Policy*, 2(2): 152–174. [https://doi.org/10.1093/reep/ren005](https://doi.org/10.1093/reep/ren005) [https://tinyurl.com/5ycynfbk](https://tinyurl.com/5ycynfbk)  
+:::
+
+::: {style="margin-left: 2em;"}
+ICAP (2026a) *Emissions Trading Worldwide: Status Report 2026*. Berlin: International Carbon Action Partnership. [https://tinyurl.com/ymmb5mbb](https://tinyurl.com/ymmb5mbb) 
+:::
+
+::: {style="margin-left: 2em;"}
+ICAP (2026b) *Status Report Executive Summary*. Berlin: International Carbon Action Partnership. [https://tinyurl.com/mr2x8xme](https://tinyurl.com/mr2x8xme)
+:::
+
+::: {style="margin-left: 2em;"}
+IISD (2026) The State of Border Carbon Adjustments 2026. International Institute for Sustainable Development, Winnipeg, MB, Canada. [https://www.iisd.org/publications/report/state-of-border-carbon-adjustments-2026](https://www.iisd.org/publications/report/state-of-border-carbon-adjustments-2026)
+:::
+
+::: {style="margin-left: 2em;"}
+Kremer, M., Levin, J.D., Snyder, C.M. (2020) Advance Market Commitments: Insights from Theory and Experience. NBER working paper no. 26775. [https://doi.org/10.3386/w26775](https://doi.org/10.3386/w26775)
+:::
+
+::: {style="margin-left: 2em;"}
+Lazard (2026) Levelized Cost of Energy Report (version 19.0). July 13, 2026. [https://tinyurl.com/5dhtaru8](https://tinyurl.com/5dhtaru8)
+:::
+
+::: {style="margin-left: 2em;"}
+Lund, H., Thellufsen, J.Z., Ostergaard, P.A., et al. (2026) SLCOE – system-based LCOE for comparing energy technologies in different systems. *Energy* 353: 140880. [https://doi.org/10.1016/j.energy.2026.140880](https://doi.org/10.1016/j.energy.2026.140880)
+:::
+
+::: {style="margin-left: 2em;"}
+Martinez, R. (2023) The world needs carbon markets. Here's how to make them work better. *Deloitte Insights*, 22 September 2023. [https://www.deloitte.com/global/en/insights/industry/financial-services/future-of-carbon-market.html](https://www.deloitte.com/global/en/insights/industry/financial-services/future-of-carbon-market.html)
+:::
+
+::: {style="margin-left: 2em;"}
+Moore, F.C., Drupp, M.A., Rising, J. (2024) Synthesis of evidence yields high social cost of carbon due to structural model variation and uncertainties. *PNAS* 121(52):  e2410733121. [https://doi.org/10.1073/pnas.2410733121](https://doi.org/10.1073/pnas.2410733121)
+:::
+
+::: {style="margin-left: 2em;"}
+National Academies (2019) *Negative Emissions Technologies and Reliable Sequestration: A Research Agenda. The National Academies of Sciences, Engineering, and Medicine*. [https://cdrlaw.org/wp-content/uploads/2020/08/25259.pdf](https://cdrlaw.org/wp-content/uploads/2020/08/25259.pdf)
+::: 
+
+::: {style="margin-left: 2em;"}
+Probst, B.S., Toetzke, M., Kontoleon, A. et al. (2024) Systematic assessment of the achieved emission reductions of carbon crediting projects. *Nature Communications* 15: 9562. [https://doi.org/10.1038/s41467-024-53645-z](https://doi.org/10.1038/s41467-024-53645-z)
+:::
+
+::: {style="margin-left: 2em;"}
+Schmalensee, R., Stavins, R.N. (2017) Lessons learned from three decades of experience with cap and trade. *Review of Environmental Economics and Policy* 11(1), 59—79.  [https://doi.org/10.1093/reep/rew017](https://doi.org/10.1093/reep/rew017)
+:::
+
+::: {style="margin-left: 2em;"}
+Smith, P., Davis, S., Creutzig, F. et al. (2016) Biophysical and economic limits to negative CO2 emissions. *Nature Climate Change* 6, 42–50. [https://doi.org/10.1038/nclimate2870](https://doi.org/10.1038/nclimate2870 )
+:::
+
+::: {style="margin-left: 2em;"}
+SoCDR (2026) *State of Carbon Dioxide Removal*, 3rd Edition, June 2026. Smith School, Oxford, UK. [https://www.stateofcdr.org/report/3rd-edition](https://www.stateofcdr.org/report/3rd-edition) 
+:::
+
+::: {style="margin-left: 2em;"}
+Stavins, R.N. (2020) The Future of US Carbon-Pricing Policy. *Environmental and Energy Policy and the Economy* 1(1): 8--64. [https://doi.org/10.1086/706792](https://doi.org/10.1086/706792)
+:::
+
+::: {style="margin-left: 2em;"}
+Steck, P.E., Lima-de-Oliveira, R., Vasudheven, T. (2025) The development of carbon markets in upper-middle-income countries. *Regulation & Governance* 19(2): 482—495. [https://doi.org/10.1111/rego.70010](https://doi.org/10.1111/rego.70010) 
+:::
+
+::: {style="margin-left: 2em;"}
+Tietenberg, T.H. (2006) *Emissions Trading: Principles and Practice*. Resources for the Future. [https://dl.icdst.org/pdfs/files4/98fc2694b2cfc787beb19992c158ced5.pdf](https://dl.icdst.org/pdfs/files4/98fc2694b2cfc787beb19992c158ced5.pdf)
+:::
+
+::: {style="margin-left: 2em;"}
+Tol, R.S.J. (2026) Database for the meta-analysis of the social cost of carbon (v2026.1) [https://arxiv.org/abs/2402.09125](https://arxiv.org/abs/2402.09125)
+:::
+
+::: {style="margin-left: 2em;"}
+Valeri, L.M. (2019) Not All Electricity Is Equal—Uses and Misuses of Levelized Cost of Electricity (LCOE). World Resources Institute. [https://tinyurl.com/muyffvb2](https://tinyurl.com/muyffvb2)
+::: 
+
+::: {style="margin-left: 2em;"}
+World Bank (2026) *State and Trends of Carbon Pricing 2026*. World Bank Group, Washington DC. [https://doi.org/10.1596/978-1-4648-2348-0](https://doi.org/10.1596/978-1-4648-2348-0)
+::: 
+
+# Policies and expectations
+
+## Academic Regulations
+
+The course follows Reichman University's [Academic Regulations for MBA Programs](https://www.runi.ac.il/media/fijgocod/academic-regulations-mba.pdf).  
+
+## Attendance 
+
+In-person attendance is mandatory, and linked with progression on the course.   
+
+## Grading
+
+1. Attendance
+- One absence is permitted without prior approval. 
+- A second absence requires prior [written approval]{.underline} from the course instructor or TA. 
+- A third absence will result in failure to meet the course attendance requirements and the student will not be eligible to pass the course. 
+
+2. Class participation --- 20%
+
+3. Assessed written assignment due 05 February --- 30%
+
+4. Final project due 19 February --- 50%
+
+
+
+
+
+
+
+
+
+
+
+
+
+

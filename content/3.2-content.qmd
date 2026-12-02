@@ -1,0 +1,24 @@
+---
+title: "3.2 United Nations carbon credit scheme(s)"
+---
+
+Part of [Session 3: VCMs](session-3.qmd) · Friday 29 January 2027
+
+## Topics
+
+- Clean Development Mechanism --- established under 1997 Kyoto protocol, being phased out
+- Paris Agreement Crediting Mechanism (PACM) --- the current UN carbon credit market
+- [UN Carbon Offset Platform](https://unfccc.int/climate-action/united-nations-carbon-offset-platform) --- browse certified projects, buy or retire carbon credits
+- Track record and potential in projects implemented in developing countries
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/3.2-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

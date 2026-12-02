@@ -1,0 +1,40 @@
+---
+title: "3.1 VCM deep dive"
+---
+
+Part of [Session 3: VCMs](session-3.qmd) · Friday 29 January 2027
+
+## Topics
+
+- **Market fundamentals and institutional architecture**
+- **Standards, certification and governance**
+    - Verra VCS, Gold Standard, American Carbon Registry (ACR), Climate Action Reserve (CAR); specialist programmes and labels (ART TREES, Puro.earth, Isometric, ABACUS)
+    - Integrity initiatives: ICVCM and its Core Carbon Principles (supply side), VCMI (demand side)
+- **Project types and mitigation technologies**
+    - Nature-based solutions, emissions reductions, and engineered carbon removal (DACCS, BECCS, biochar, enhanced rock weathering)
+    - Wide differences in cost, scalability, durability and environmental integrity
+- **Market size, structure and price formation**
+    - Growth and subsequent contraction; trading via Xpansiv CBL, AirCarbon Exchange, Climate Impact X, and OTC intermediaries
+    - Spot, forward and long-term offtake contracts; wide price dispersion, limited liquidity and standardisation
+- **Credit quality and environmental integrity**
+    - Additionality, permanence and leakage; baselines, over-crediting and double counting; MRV
+    - Controversies (REDD+, renewables, cookstoves); buffer pools and insurance; ratings agencies (BeZero, Sylvera, Calyx Global, MSCI)
+    - Asymmetric information permeates the VCM, with implications for efficiency, credibility and viability
+- **Corporate demand and the interaction with compliance markets**
+    - Net-zero commitments; offsetting versus abatement; compensation versus contribution claims; greenwashing
+    - Article 6 of the Paris Agreement and corresponding adjustments; compliance demand (e.g. CORSIA)
+- **Advance Market Commitments (AMCs), investment and innovation**
+    - Frontier (Stripe-led); LEAF Coalition, NextGen CDR Facility, Symbiosis Coalition; long-term offtakes (e.g. Microsoft)
+    - Demand commitments reduce investment uncertainty and help scale up emerging carbon removal technologies
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/3.1-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

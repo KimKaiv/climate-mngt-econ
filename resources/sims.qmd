@@ -1,0 +1,86 @@
+---
+title: "Simulators"
+---
+
+## **En‑ROADS** Climate Solutions Simulator 
+
+Mainpage [here](https://www.climateinteractive.org/en-roads/). 
+
+[Data Centers and Artificial Intelligence in En-ROADS](https://support.climateinteractive.org/support/solutions/articles/47001301880-data-centers-and-artificial-intelligence-in-en-roads). 
+
+User guide [here](https://docs.climateinteractive.org/projects/en-roads/en/latest/). 
+
+
+## Rhodium Group **ClimateDeck** 
+
+ClimateDeck provides global and US 50-state greenhouse gas (GHG) emissions inventory data and projections, energy market outlooks, and analysis of energy and climate policy developments. 
+
+ClimateDeck is the interactive explorer associated with the annual [Rhodium Climate Outlook](https://climateoutlook.rhg.com/). 
+
+Mainpage [here](https://rhg.com/energy-climate/data-and-tools/climatedeck/). 
+
+
+## IEA Climate Pledges Explorer
+
+This interactive database provides (i) country and (ii) regional outlooks on climate commitments and net zero pledges. 
+
+Contrasts estimates for mid-term energy-related GHG emissions with long-term pledges to reach Net Zero. 
+
+Access the explorer [here](https://www.iea.org/data-and-statistics/data-tools/climate-pledges-explorer). 
+
+
+
+## Replication capsule for emissions forecasting and scenario identification 
+
+Code Ocean hosts 'replication capsules' for articles published in an array of *Nature*-family journals. These capsules can be run online on the Code Ocean platform, or they can be downloaded and run locally. 
+
+Code Ocean explicitly intends published Compute Capsules to be used not only for reproducing published results but also for modifying code, experimenting with parameters and extending the original research. 
+
+Its [guidance for submitters](https://www.cambridge.org/core/services/aop-file-manager/file/660c1721dc03e1cb851e833a/4343-Ele-guide-Code-Ocean.pdf) explicitly states that other users can duplicate published capsules and: "re-run or modify all code, as well as add new data or scripts to test extensions". 
+
+Click [here](https://codeocean.com/capsule/7854872/tree/v1) to explore a coupled climate--social system model that incorporates social and political feedback effects. 
+
+Publication associated with this capsule: 
+
+::: {style="margin-left: 2em;"}
+Moore, F.C., Lacasse, K., Mach, K.J. et al. (2022) Determinants of emissions pathways in the coupled climate–social system. *Nature* 603, 103–111. [https://doi.org/10.1038/s41586-022-04423-8](https://doi.org/10.1038/s41586-022-04423-8)
+:::
+
+
+## IEA's Levelised Cost of Electricity Calculator
+
+Interactive table of LCOE estimates from Projected Costs of Generating Electricity 2020. 
+
+The sliders allow adjusting the assumptions, such as discount rate and fuel costs, and all data can be downloaded in CSV format.
+
+Access the calculator [here](https://www.iea.org/data-and-statistics/data-tools/levelised-cost-of-electricity-calculator). 
+
+
+## National Laboratory of the Rockies' LCOE Calculator
+
+Simpler than IEA's. Access the calculator [here](https://www.nlr.gov/analysis/tech-lcoe). 
+
+
+## UT Austin's Map of LCOE by County (US)
+
+Access map-calculator [here](https://calculators.energy.utexas.edu/lcoe_map/#/county/tech). 
+
+Has data download option. 
+
+
+## Project Drawdown 'Carbon in Context' equivalence calculator
+
+The Carbon in Context tool converts greenhouse gas emissions quantities into familiar terms.
+
+Access the calculator [here](https://drawdown.org/carbon-in-context). 
+
+
+
+
+
+
+
+
+
+
+

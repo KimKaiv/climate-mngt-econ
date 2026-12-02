@@ -1,0 +1,30 @@
+---
+title: "1.1 Three concurrent 'themes' of economic analysis"
+---
+
+Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
+
+## Topics
+
+- **Trade-offs matter!**
+    - Derives from scarcity and constraints.
+    - This develops into considerations of opportunity cost, the 'marginal' method favored in economic optimization and analysis, comparative advantage, and permeates economic analysis.
+- **Productivity and productivity growth matters!**
+    - Links with general betterment of human condition over time, to development economics, to sustainable economic growth, and importantly, is rooted in *investment* in the development and adoption of technological innovation --- which is center-stage in Climate-Tech.
+- **Incentives matter!**
+    - Essential for understanding the behavior and decisions of economic agents (consumers, firms, managers, regulatory bodies, nation states, even multi-lateral organizations).
+    - The central component of game theory and strategic interaction between firms in different market structures.
+    - Complicated by asymmetric information
+    - Recognition of human psychology introduces additional twists and complications to the way in which individuals (consumers and managers) perceive and respond to incentives (i.e. behavioral economics, behavioral finance).
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/01.1-themes/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

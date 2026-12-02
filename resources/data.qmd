@@ -1,0 +1,112 @@
+---
+title: "Data"
+---
+
+## Climate-Tech Patent Explorer 
+
+Available online [here](https://patent-green-trends.streamlit.app/).
+
+Publication associated with this tool: 
+
+::: {style="margin-left: 2em;"}
+Dugoua, E., Moscona, J. (2025) The economics of climate innovation: Technology, climate policy, and the clean energy transition. CESifo working papers no. 12267. (forthcoming,  *Handbook of Climate Change Economics*, Vol. 2.) [https://www.ifo.de/DocDL/cesifo1_wp12267.pdf](https://www.ifo.de/DocDL/cesifo1_wp12267.pdf)
+:::
+
+## Rhodium Climate Outlook. 
+
+Annually updated probabilistic forecast of CO2e emissions (decomposed into individual GHG shares), energy use, and global temperature anomaly. 
+
+Available [here](https://climateoutlook.rhg.com/).
+
+Methodology document [here](https://climateoutlook.rhg.com/methodology). 
+
+
+## Social Cost of Carbon: Richard Tol
+
+Richard Tol maintains a continually updated database of SCC esitmates at [https://github.com/rtol/metascc/tree/master](https://github.com/rtol/metascc/tree/master). 
+
+The latest version of the data is always `socialcostcarbon.xlsx`. 
+
+::: {style="margin-left: 2em;"}
+Tol, R.S.J. (2026) Database for the meta-analysis of the social cost of carbon (v2026.1) [https://arxiv.org/abs/2402.09125](https://arxiv.org/abs/2402.09125)
+:::
+
+## ICAP Emissions Allowance Price Explorer 
+
+Berlin-based International Carbon Action Partnership (ICAP) publishes annually the "Emissions Trading Worldwide: Status Report", and makes the associated data available via interactive *explorer* tools. 
+
+ICAP's ETS price explorer tool is available [here](https://icapcarbonaction.com/en/ets-prices) and its ETS Map that visualizes up-to-date information on ETSs around the world is available [here](https://icapcarbonaction.com/en/ets). 
+
+ICAP has an active publishing program, putting out a range of knowledge products on various ETS topics, including the flagship annual ICAP Status Report, short papers, and studies on selected ETS design or operation issues, as well as practical guidebooks and ETS briefs. ICAP publications are available [here](https://icapcarbonaction.com/en/publications). 
+
+Its special series of briefs on emissions trading is particularly relevant to this course. 
+
+- [Brief #1: What is emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_01.pdf)
+- [Brief #2: 7 reasons for emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_02_0.pdf)
+- [Brief #3: Emissions trading around the world](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_03.pdf)
+- [Brief #4: Linking emissions trading systems](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_04.pdf)
+- [Brief #5: How emissions allowances are distributed](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_05.pdf)
+- [Brief #6: Use of revenues from emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_06.pdf)
+- [Brief #7: Offset credits in emissions trading](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_07.pdf)
+- [Brief #8: Banking and borrowing](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_08.pdf)
+- [Brief #9: Emissions trading and carbon tax: Two instruments, one goal](https://icapcarbonaction.com/system/files/document/ICAP_Briefs_09.pdf)
+
+
+## World Bank Carbon Pricing Dashboard
+
+Compare carbon taxes, prices, emissions trading systems and their coverage across the globe. 
+
+An interactive online tool aimed at policymakers, businesses, and researchers. It provides the latest information on existing and emerging direct carbon pricing initiatives around the world.
+
+Access the WB carbon pricing dashboard [here](https://carbonpricingdashboard.worldbank.org/). It has separate dashboards for compliance mechanisms and for carbon credit markets. 
+
+## Climate Action Data Trust's dashboard on carbon projects, credits, and markets
+
+[CADT](https://climateactiondata.org/): Building the neutral infrastructure that connects the world's carbon credit data systems; connecting carbon markets through open data. 
+
+Access the CADT open data dashboard [here](https://data.climateactiondata.org/)
+
+## Berkeley Voluntary Registry Offsets Database
+
+The [Berkeley Carbon Trading Project](https://gspp.berkeley.edu/berkeley-carbon-trading-project), is dedicated to ensuring that carbon markets, in their various forms, support deep and equitable decarbonization.  
+
+Its Voluntary Registry Offsets Database contains all carbon offset projects, credit issuances, and credit retirements listed globally by six major voluntary offset project registries—American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART), Climate Action Reserve (CAR), Gold Standard, Isometric (ISO), and Verra (VCS). These six registries generate almost all of the world's voluntary market offsets and also include credits eligible for use under the California / Quebec linked cap-and-trade programs and Washington's cap-and-invest program.
+
+Access the database [here](https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database).
+
+## United Nations Carbon Offsets Platform
+
+Narrowly conceived the UNCOP is an e-commerce platform where a company, an organization or a regular citizen can purchase units (carbon credits) to compensate greenhouse gas emissions or to simply support action on climate.
+
+The main feature of this platform is to display UNFCCC-certified climate friendly projects that reduce, avoid or remove greenhouse gas emissions from the atmosphere. These projects are implemented in developing countries around the world and are rewarded with Certified Emission Reductions (CERs) for each tonne of greenhouse gas they help reduce, avoid or remove.
+
+Access the platform [here](https://unfccc.int/climate-action/united-nations-carbon-offset-platform). 
+
+
+## State of Carbon Dioxide Removal: Data Portal
+
+[State of Carbon Dioxide Removal](https://www.stateofcdr.org/) periodically issues a scientific assessment of carbon dioxide removal (CDR) and how the landscape has evolved.
+
+SoCDR's data can be accessed through its data portal [here](https://www.stateofcdr.org/data-portal/3rd-edition). 
+
+
+## BloombergNEF's New Energy Outlook 
+
+Bloomberg New Energy Finance (BNEF) releases energy and climate scenarios 'that connect the dots'. 
+
+Access BloombergNEO [here](https://about.bnef.com/insights/clean-energy/new-energy-outlook/). 
+
+
+## Climate TRACE
+
+**Independent emissions data built for action**
+
+Climate TRACE is an open coalition that traces greenhouse gas emissions and air pollutants around the world to their sources: revealing where they come from, how they’re changing, and what specific actions can reduce them.
+
+Explore [here](https://climatetrace.org/). Download data [here](https://climatetrace.org/data). 
+
+
+
+
+
+

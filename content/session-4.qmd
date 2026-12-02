@@ -1,0 +1,36 @@
+---
+title: "Policy Instruments & Policy Design"
+subtitle: "Session 4 · Friday 5 February 2027"
+---
+
+The session compares the main instruments of climate policy and what they mean for business. It starts with carbon pricing: the economic rationale, Pigouvian taxes versus cap-and-trade, revenue recycling and political economy, applied to a decision on investing in industrial decarbonisation. It then asks why carbon pricing alone may be insufficient, covering renewable power support, innovation and green industrial policy, behavioural economics, direct regulation and policy mixes. It closes with carbon border adjustments: leakage and competitiveness, the design and spread of CBAMs, and how exporting countries and firms respond, including climate clubs and the opportunities for climate-tech.
+
+## This session
+
+- [4.1 Carbon Pricing: Instrument Choice and Business Strategy](4.1-content.qmd): taxes versus cap-and-trade, revenue recycling, and an industrial decarbonisation decision.
+- [4.2 Technology Adoption, Innovation, and Regulatory Policy](4.2-content.qmd): why carbon pricing alone may be insufficient, and the policies that fill the gap.
+- [4.3 Carbon Border Adjustments and International Business Strategy](4.3-content.qmd): leakage, CBAM design and implementation, and strategic responses.
+
+## Readings
+
+::: {style="margin-left: 2em;"}
+Goulder, L.H., Parry, I.W.H. (2008) Instrument choice in environmental policy. *Review of Environmental Economics and Policy*, 2(2): 152–174. [https://doi.org/10.1093/reep/ren005](https://doi.org/10.1093/reep/ren005) [https://tinyurl.com/5ycynfbk](https://tinyurl.com/5ycynfbk)
+:::
+
+::: {style="margin-left: 2em;"}
+IISD (2026) The State of Border Carbon Adjustments 2026. International Institute for Sustainable Development, Winnipeg, MB, Canada. [https://www.iisd.org/publications/report/state-of-border-carbon-adjustments-2026](https://www.iisd.org/publications/report/state-of-border-carbon-adjustments-2026)
+:::
+
+::: {style="margin-left: 2em;"}
+Martinez, R. (2023) The world needs carbon markets. Here's how to make them work better. *Deloitte Insights*, 22 September 2023. [https://www.deloitte.com/global/en/insights/industry/financial-services/future-of-carbon-market.html](https://www.deloitte.com/global/en/insights/industry/financial-services/future-of-carbon-market.html)
+:::
+
+::: {style="margin-left: 2em;"}
+Stavins, R.N. (2020) The Future of US Carbon-Pricing Policy. *Environmental and Energy Policy and the Economy* 1(1): 8--64. [https://doi.org/10.1086/706792](https://doi.org/10.1086/706792)
+:::
+
+## Assessed Assignment (30%) {#assignment .assessed}
+
+- Read and analyze the Climate Leadership Council's [*Economists' Statement on Carbon Dividends*](https://clcouncil.org/economists-statement/)
+- Write 500 words (max) justifying *your* support/opposition to the statement from the perspective of Israel.
+- In doing so, draw on concepts and tools from the previous sessions.

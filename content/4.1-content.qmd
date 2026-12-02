@@ -1,0 +1,26 @@
+---
+title: "4.1 Carbon Pricing: Instrument Choice and Business Strategy"
+---
+
+Part of [Session 4: Policy](session-4.qmd) · Friday 5 February 2027
+
+## Topics
+
+- Economic rationale for carbon pricing
+- Pigouvian CO₂ taxes
+- Cap-and-trade systems (ETS)
+- Comparative analysis: taxes vs. cap-and-trade
+- Revenue-neutral CO₂ taxes, revenue recycling, and political economy
+- Applied managerial decision: investing in industrial decarbonization
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/4.1-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

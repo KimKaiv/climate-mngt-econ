@@ -1,0 +1,13 @@
+<script>
+// Move Quarto's site footer from a full-width strip into the main content
+// column, so it sits at the bottom of the page text (Safner-style).
+document.addEventListener("DOMContentLoaded", function () {
+  var footer = document.querySelector("footer.footer");
+  var target = document.querySelector("main.content") ||       // normal pages
+               document.querySelector("#quarto-content");       // custom-layout homepage
+  if (footer && target) {
+    target.appendChild(footer);
+    footer.classList.add("footer-in-main");
+  }
+});
+</script>

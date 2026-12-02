@@ -1,0 +1,213 @@
+---
+pagetitle: "1.1 — A carbon price lets every firm cut where cutting is cheapest"
+format:
+  revealjs:
+    theme: [default, theme/deck.scss]
+    width: 1280
+    height: 720
+    margin: 0
+    center: false
+    slide-number: c/t
+    show-slide-number: speaker
+    progress: true
+    transition: fade
+    transition-speed: fast
+    background-transition: none
+    hash: true
+    history: false
+    auto-stretch: false
+    fig-align: center
+    include-in-header: theme/fonts.html
+    include-after-body: js/include.html
+html-math-method: katex
+resources:
+  - js/*.js
+  - img/*.svg
+link-citations: false
+---
+
+## 1.1 — A carbon price lets every firm cut where cutting is cheapest {#title .title-hero .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+::: {.hero-meta}
+[Climate Management Economics and Carbon Markets · 2027]{.hero-course}
+
+[Kim Kaivanto]{.hero-name}
+
+[Senior Lecturer in Economics]{.hero-post}
+
+[[]{.bi .bi-envelope-fill}[k.kaivanto@lancaster.ac.uk](mailto:k.kaivanto@lancaster.ac.uk)]{.hero-link}
+
+[[]{.bi .bi-github}[kimkaiv/climate-mngt-econ](https://github.com/kimkaiv/climate-mngt-econ)]{.hero-link}
+
+[[]{.bi .bi-globe-americas}[kimkaiv.github.io/climate-mngt-econ](https://kimkaiv.github.io/climate-mngt-econ/)]{.hero-link}
+:::
+
+::: {.hero-hex}
+![](img/course_hex_noborder.svg){fig-alt="Course hex logo"}
+:::
+
+::: {.notes}
+Title slide. The links are the course's GitHub repository and website (set up when the site is published).
+:::
+
+## Outline {#outline .outline-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+- [The cheapest way to cut 100 tonnes](#sec-cheapest)
+- [What a price saves, and why](#sec-saves)
+- [When real firms don't behave like this](#sec-real)
+
+::: {.notes}
+Three sections. Each link jumps to its section; use them to navigate during questions.
+:::
+
+## The cheapest way to cut 100 tonnes {#sec-cheapest .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## Two firms must cut 100 tonnes between them. Who should do the cutting? {#hook}
+
+```{=html}
+<div class="two-up">
+  <figure class="case actor-a">
+    <svg viewBox="0 0 120 120" width="150" height="150" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="var(--actor-a-soft)"/>
+      <path d="M66 14 L34 66 H56 L50 106 L86 50 H63 Z" fill="var(--utility)"/>
+    </svg>
+    <b>Power utility</b>
+    <small>can switch some coal to gas cheaply</small>
+  </figure>
+  <figure class="case actor-b">
+    <svg viewBox="0 0 120 120" width="150" height="150" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="var(--actor-b-soft)"/>
+      <path d="M22 92 V58 L42 68 V58 L62 68 V58 L82 68 V34 H94 V92 Z" fill="var(--steel)"/>
+      <rect x="28" y="76" width="10" height="8" fill="var(--paper)"/><rect x="48" y="76" width="10" height="8" fill="var(--paper)"/><rect x="68" y="76" width="10" height="8" fill="var(--paper)"/>
+    </svg>
+    <b>Steel mill</b>
+    <small>every tonne cut needs new kit</small>
+  </figure>
+</div>
+```
+
+::: {.prose}
+[A regulator could simply tell each firm to cut 50. Is that the cheapest way to get 100?]{.q}
+:::
+
+::: {.notes}
+The hook. Ask for a show of hands: who thinks 50/50 is the cheapest split? Most rooms say yes, or "it depends". Don't answer yet. The next two slides give the rule, and the stage shows the split a price produces.
+:::
+
+## Each firm keeps cutting until the next tonne costs more than the price
+
+::: {.split .even .center-v}
+::: {.prose}
+A firm facing a price of $p$ per tonne cuts emissions as long as cutting is cheaper than paying.
+
+It stops where its **marginal abatement cost** (the cost of the last tonne cut) equals the price:
+
+$$\text{MAC}_i(q_i) = p$$
+
+Both firms face the same $p$, so at the margin they cut at the same cost.
+:::
+::: {.panel .quiet}
+[With straight-line costs]{.ph}
+
+$$\text{MAC}_i = c_i\,q_i \;\Rightarrow\; q_i = \frac{p}{c_i}$$
+
+Utility: $c = 0.6$ · Steel: $c = 1.8$
+
+[The utility's tonnes are three times cheaper at every step, so at any price it cuts three times as much.]{.note}
+:::
+:::
+
+::: {.notes}
+The rule, in one equation. Stress "at the margin": the firms' total costs differ; the cost of their last tonne is equalised. The right-hand panel gives the numbers the stage uses.
+:::
+
+## Raise the price until the two cuts add up to 100 tonnes {#stage}
+
+::: {.split}
+::: {.prose}
+At €20 a tonne the firms cut 44 tonnes, short of the target.
+
+Raise the price and both cut more, the utility three times as fast.
+
+At [€45]{.primary-t} the utility cuts [75]{.actor-a-t} and the steel mill [25]{.actor-b-t}: exactly 100.
+:::
+```{=html}
+<div class="stage" data-chart="mac-price"></div>
+```
+:::
+
+::: {.notes}
+The one move: drag the blue price line (or the slider) slowly up from €20 to €45. Let the room watch the two dots slide out along the cost lines and the card count up. Stop when it says "Target met". If the drag fails, use the slider; if both fail, the printed state already shows €45.
+:::
+
+## What a price saves, and why {#sec-saves .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## The same 100 tonnes cost a quarter less under a price {#saving}
+
+::: {.stats}
+::: {.stat}
+[€3,000]{.k .c}
+[50 + 50 tonnes by order: each firm cuts the same amount]{.l}
+:::
+::: {.stat}
+[€2,250]{.k}
+[75 + 25 tonnes at a €45 carbon price]{.l}
+:::
+::: {.stat}
+[−25%]{.k .f}
+[same emissions cut, lower total cost]{.l}
+:::
+:::
+
+[Total cost is the area under each firm's cost line up to the tonnes it cuts. [How the numbers are worked out](#costs).]{.source}
+
+::: {.notes}
+The payoff of the hook's bet. The 50/50 order makes the steel mill buy expensive tonnes while the utility leaves cheap ones on the table. The price moves cutting to where it is cheapest. If asked "where does €2,250 come from", follow the link to the appendix.
+:::
+
+## The regulator never needed to know either firm's costs {.divider}
+
+::: {.notes}
+The turn. To pick the cheapest split by order, the regulator would need each firm's cost curve, which firms have every reason to misreport. A price (a tax, or a cap with tradable permits) lets each firm use what only it knows. This is the core argument for carbon pricing, and the starting point for the compliance and voluntary markets later in the module.
+:::
+
+## When real firms don't behave like this {#sec-real .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## So why do real firms not behave like this?
+
+::: {.claims}
+- **They may not know their own costs.** Abatement options are uncertain and hard to price.
+- **Adoption has barriers beyond cost.** Habits, financing limits, split incentives.
+- **The price may not be credible.** A price expected to fall changes today's investment.
+:::
+
+::: {.prose}
+[Bring one example from a climate-tech venture to the next session.]{.q}
+:::
+
+::: {.notes}
+Close with the room's question, not the answer. Each bullet maps to a later session: uncertainty and option value, behavioural barriers to clean-tech adoption, and policy credibility in carbon markets.
+:::
+
+## Appendix {#appendix .section-slide .dark-slide visibility="uncounted" background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## Where €2,250 and €3,000 come from {#costs visibility="uncounted"}
+
+::: {.split .even .cols}
+::: {.prose}
+[Total cost of cutting $q$ tonnes]{.colhead}
+
+With $\text{MAC} = c\,q$, the cost of the first $q$ tonnes is the triangle under the line:
+
+$$C(q) = \tfrac12\,c\,q^2$$
+:::
+::: {.prose}
+[The two policies]{.colhead}
+
+**Order, 50 + 50:** $\tfrac12(0.6)(50^2) + \tfrac12(1.8)(50^2) = 750 + 2{,}250$, so **€3,000**
+
+**Price €45, 75 + 25:** $\tfrac12(0.6)(75^2) + \tfrac12(1.8)(25^2) = 1{,}687.5 + 562.5$, so **€2,250**
+:::
+:::
+
+[Stylised numbers chosen to be round. [Back to the talk](#saving).]{.figcap}

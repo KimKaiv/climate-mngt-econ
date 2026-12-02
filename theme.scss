@@ -1,0 +1,340 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,400;0,700;1,400;1,700&family=Fira+Mono:wght@400;700&display=swap');
+
+// Course palette (see color_palette.md)
+$reichman-blue:    #0F2D96;
+$climate-teal:     #007F86;
+$transition-green: #67B578;
+$carbon-black:     #263238;
+
+// Landing-page gradient: change these two to try other transitions
+$hero-top:    $reichman-blue !default;
+$hero-bottom: $climate-teal  !default;
+
+$primary:    $reichman-blue !default;
+$secondary:  $climate-teal !default;
+$success:    $transition-green !default;
+$body-bg:    #FFFFFF !default;
+$body-color: $carbon-black !default;
+$link-color: $climate-teal !default;
+
+$navbar-bg: #FFFFFF !default;
+$navbar-fg: $reichman-blue !default;
+$navbar-hl: $climate-teal !default;
+
+// Schedule cards (schedule.qmd); theme-dark.scss overrides these
+$card-border:   rgba(38, 50, 56, 0.14) !default;
+$card-title:    $reichman-blue !default;
+$card-meta:     $climate-teal !default;
+$card-pending:  #7A868C !default;
+$card-next-bg:  rgba(0, 127, 134, 0.05) !default;
+// Assessed assignments: amber accent (outside the brand palette on purpose, so it stands out)
+$assessed:      #B45309 !default;   // button fill; white text on it passes WCAG AA
+$assessed-text: #B45309 !default;   // headings and hover text
+
+$font-family-sans-serif: "Fira Sans Condensed", sans-serif;
+$font-family-monospace:  "Fira Mono", monospace;
+$headings-font-family:   "Fira Sans Condensed", sans-serif;
+$font-size-root: 18px;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+
+// Navbar: soft shadow, bold menu items, contents centred like Safner's
+.navbar { border-bottom: none; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
+.navbar .nav-link .menu-text { font-weight: 700; }
+@media (min-width: 992px) {
+  .navbar .navbar-container { max-width: 1200px; margin-left: auto; margin-right: auto; }
+}
+.navbar-title { font-weight: 700; }
+@media (min-width: 992px) {
+  .navbar .quarto-navbar-tools { margin-left: 1rem; }
+}
+
+// Footer licence line: Creative Commons icons sized to the text
+.nav-footer .cc-icon {
+  height: 1.1em;
+  width: auto;
+  vertical-align: -0.2em;
+  margin: 0 0.1em;
+}
+.nav-footer .cc-link { white-space: nowrap; }
+
+// ---- Footer inside the main column (see footer-in-main.html) -------------
+.footer.footer-in-main { margin-top: 3rem; }
+footer.footer.footer-in-main .nav-footer {
+  border-top: none;
+  background: transparent;
+  padding: 1rem 0 1.5rem 0;                 // flush with the page text
+  min-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+}
+footer.footer.footer-in-main .nav-footer > div { padding: 0; margin: 0; }
+footer.footer.footer-in-main .nav-footer-center { display: none; }   // empty middle column
+footer.footer.footer-in-main .nav-footer-left  { flex: 1 1 auto; text-align: left; }
+footer.footer.footer-in-main .nav-footer-right { flex: 0 0 auto; text-align: right; }
+footer.footer.footer-in-main p { margin: 0; }
+.landing .footer.footer-in-main {          // homepage: align with the details block
+  max-width: 1100px;
+  margin: 2rem auto 0 auto;
+  padding: 0 1.5rem;
+}
+
+// ---- Embedded slide decks on content pages ---------------------------------
+.slide-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;          // the decks are 1280x720
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin: 1rem 0 2rem 0;
+}
+.slide-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+// ---- Sidebar (Content and Resources pages) --------------------------------
+.sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text,
+.sidebar .sidebar-item-section > .sidebar-item-container a {
+  font-weight: 700;
+  color: $reichman-blue;
+}
+.sidebar .sidebar-item .active { font-weight: 700; }
+
+// Sidebar sizes and spacing as on Safner's content page (18px root)
+.sidebar.sidebar-navigation .sidebar-menu-container {
+  padding: 2rem 0.5rem 1rem 0.5rem;              // heading ~80px below navbar, text ~29px from edge
+  border-top: 1px solid rgba(0, 0, 0, 0.1);      // thin rule ~40px below navbar
+  margin-top: 1rem;
+}
+.sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text,
+.sidebar .sidebar-item-section > .sidebar-item-container .menu-text {
+  font-size: 1.1111rem;                           // 20px (15pt) heading
+  font-weight: 600;
+}
+.sidebar .sidebar-item-section > .sidebar-item-container { margin-bottom: 0.6rem; }
+.sidebar .sidebar-section.depth1 { padding-left: 0; }   // links aligned with heading, no indent
+.sidebar .sidebar-section .sidebar-item { margin-bottom: 0.55rem; }
+// A section heading that follows a plain link (e.g. Resources "Overview" -> "Guides") gets breathing room
+.sidebar li.sidebar-item:not(.sidebar-item-section) + li.sidebar-item-section { margin-top: 1.2rem; }
+.sidebar .sidebar-section .sidebar-link,
+.sidebar .sidebar-section .menu-text,
+.sidebar .sidebar-menu-container > ul > li.sidebar-item:not(.sidebar-item-section) .menu-text {
+  font-size: 0.8889rem;                           // 16px (12pt) links
+  line-height: 1.6;
+}
+
+// Inner pages: content/ and resources/_metadata.yml, plus syllabus, schedule and assignments/index.qmd, set body-classes: content-page
+.content-page #title-block-header { margin-top: 0.8rem; }
+.content-page #title-block-header h1.title { font-size: 2.5rem; font-weight: 700; }   // 45px: matches Safner's rendered heading width
+.content-page main.content { font-size: 1.1111rem; }                   // 20px (15pt) body text
+
+// ---- Pages without a sidebar (Syllabus, Schedule, Assignments) -------------
+// Quarto caps their text column at ~731px; widen it to 881px, the column width
+// on Content/Resources pages, so line length matches across the site.
+@media (min-width: 1200px) {
+  body:not(.nav-sidebar) #quarto-content.page-columns.page-layout-article {
+    grid-template-columns:
+      [screen-start] 1.5em [screen-start-inset] 1fr [page-start page-start-inset] 35px
+      [body-start-outset] 35px [body-start] 1.5em [body-content-start] minmax(500px, 881px)
+      [body-content-end] 1.5em [body-end] 35px [body-end-outset] minmax(75px, 145px)
+      [page-end-inset] 35px [page-end] 1fr [screen-end-inset] 1.5em [screen-end];
+  }
+}
+
+// ---- Schedule cards (schedule.qmd, built by R/schedule-cards.R) -----------
+.session-cards { display: flex; flex-direction: column; gap: 1.25rem; margin: 2rem 0; }
+.session-card {
+  border: 1px solid $card-border;
+  border-left: 5px solid $card-border;
+  padding: 1.1rem 1.4rem 1.25rem 1.4rem;
+}
+.session-card.is-next { border-left-color: $climate-teal; background: $card-next-bg; }
+.session-meta {
+  font-size: 0.8889rem;                      // 16px
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $card-meta;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem;
+}
+.session-next {
+  background: $climate-teal;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  margin-left: 0.25rem;
+}
+.session-card h2.session-title {
+  color: $card-title;
+  font-size: 1.4444rem;                      // 26px
+  line-height: 1.25;
+  margin: 0.35rem 0 0.4rem 0;
+  border: none;
+  padding: 0;
+}
+.session-teaser { margin: 0 0 0.9rem 0; }
+.session-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.session-link {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  font-size: 0.8889rem;                      // 16px
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border: 2px solid $climate-teal;
+  background: $climate-teal;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+a.session-link:hover, a.session-link:focus {
+  background: transparent;
+  color: $climate-teal;
+}
+.session-link.is-pending {
+  background: transparent;
+  border: 2px dashed $card-pending;
+  color: $card-pending;
+  cursor: default;
+}
+.session-link.is-assessed { background: $assessed; border-color: $assessed; }
+a.session-link.is-assessed:hover, a.session-link.is-assessed:focus { background: transparent; color: $assessed-text; border-color: $assessed-text; }
+.session-link.is-pending.is-assessed { background: transparent; border-color: $assessed; color: $card-pending; }
+// The matching heading on the session page: ## Assessed Assignment (30%) {#assignment .assessed}
+h2.assessed { color: $assessed-text; }
+// Assignments page (assignments/index.qmd): same cards, with the assignment text inside
+.assessed-badge {
+  background: $assessed;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  margin-left: 0.25rem;
+}
+.assignment-card .assignment-body { margin: 0.2rem 0 0.9rem 0; }
+.assignment-card .assignment-body > :last-child { margin-bottom: 0; }
+.session-link-note { font-weight: 400; opacity: 0.9; }
+.session-link-note::before { content: "\00B7"; margin-right: 0.45rem; }
+
+// ---- Landing page --------------------------------------------------------
+// index.qmd sets `body-classes: landing`, so these rules touch only the homepage.
+
+// Let the hero sit flush under the navbar and hide the empty title block.
+.landing #quarto-content,
+.landing main.content,
+.landing #quarto-document-content { padding-top: 0; margin-top: 0; }
+.landing .hero-text h1 { margin-top: 0; }
+.landing #title-block-header { display: none; }
+
+.hero {
+  background: linear-gradient(180deg, $hero-top 0%, $hero-bottom 100%);
+  color: #FFFFFF;
+  // Height follows the content; adjust padding to make the band taller/shorter.
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;   // vertical padding lives on .hero-inner (Quarto zeroes first-child padding)
+  margin-bottom: 3rem;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: flex-start;   // top of logo lines up with top of title
+  justify-content: center;
+  gap: 3.5rem;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 0;
+}
+
+.hero-logo { flex: 0 0 auto; }
+.hero-logo p { margin: 0; }
+.hero-logo img {
+  display: block;
+  width: clamp(220px, 28vw, 360px);
+  height: auto;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.3));
+}
+
+.hero-text h1 {
+  color: #FFFFFF;
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  line-height: 1.1;
+  margin: 0 0 0.75rem 0;
+  border: none;
+}
+.hero-text .hero-subtitle {
+  font-size: 1.4444rem;   // = 26px (19.5pt) at the 18px root; max that stays on one line beside the logo on desktop
+  line-height: 1.25;
+  opacity: 0.95;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+.hero-text .hero-subtitle a {
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+.hero-text .hero-subtitle a:hover { text-decoration-thickness: 2px; }
+
+.hero-blurb {
+  font-size: 1.1111rem;   // = 20px (15pt) at the 18px root
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  max-width: 46rem;
+}
+.hero-blurb p { margin-bottom: 0.6rem; }
+// Blurb paragraphs: same size/weight as the .btn-lg Schedule/Syllabus buttons
+.hero-blurb > p {
+  font-size: $btn-font-size-lg;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 1rem;
+}
+.hero-blurb ul { margin: 0; padding-left: 1.2rem; }
+.hero-blurb li { margin-bottom: 0.3rem; }
+.hero-blurb li::marker { color: $transition-green; }
+.hero-text > p:last-child { margin-bottom: 0; }
+.hero-text .btn { margin-right: 0.6rem; font-weight: 700; }
+// Hero buttons: explicit white in both light and dark mode
+// (darkly's .btn-light is grey). Text colour follows the gradient's top colour.
+.hero-text .btn-light {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: $hero-top;
+}
+.hero-text .btn-light:hover,
+.hero-text .btn-light:focus {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-color: rgba(255, 255, 255, 0.85);
+  color: $hero-top;
+}
+.hero-text .btn-outline-light {
+  background-color: transparent;
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+}
+.hero-text .btn-outline-light:hover,
+.hero-text .btn-outline-light:focus {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: $hero-top;
+}
+
+@media (max-width: 767.98px) {
+  .hero-inner { flex-direction: column; align-items: center; text-align: center; gap: 1.5rem; }
+  .hero-blurb { text-align: left; }
+}
+
+// Instructor / course details below the hero
+.landing-details {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.landing-details h3 { color: $reichman-blue; }
+.landing-details ul { list-style: none; padding-left: 0; }
+.landing-details li { margin-bottom: 0.35rem; font-size: 1.1111rem; }   // = 20px (15pt)
+.landing-details .bi { color: $climate-teal; margin-right: 0.4rem; }
+// Custom SVG icons beside the Bootstrap ones (e.g. the TA's institution): images/icons/*.svg
+.landing-details .inline-icon { height: 1em; width: auto; vertical-align: -0.125em; margin: 0 0.4rem 0 0; display: inline; }

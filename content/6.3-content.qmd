@@ -1,0 +1,24 @@
+---
+title: "6.3 Case Study Workshop: Stripe Frontier"
+subtitle: "Creating a Market for Carbon Removal"
+---
+
+Part of [Session 6: Frontier](session-6.qmd) · Friday 19 February 2027
+
+## The case
+
+How can payments company Stripe move forward the carbon removal sustainability effort through advance market commitments, and what are its next steps on its climate initiative?
+
+Case: [*Stripe Climate: Creating a Market for Carbon Removal*](https://caseworks.business.columbia.edu/caseworks/stripe-climate-creating-market-carbon-removal) (Columbia Business School CaseWorks)
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/6.3-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

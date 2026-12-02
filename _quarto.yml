@@ -1,0 +1,142 @@
+project:
+  type: website
+  output-dir: _site
+  render:                 # every page except the slide decks, which render on their own
+    - "*.qmd"
+    - "content/*.qmd"
+    - "resources/*.qmd"
+    - "assignments/*.qmd"
+    - "!slides/"          # never render the decks as part of the website
+  resources:
+    - "slides/"           # copy the finished decks into _site as they are
+
+website:
+  title: "Climate Management Economics & Carbon Markets"
+  site-url: https://kimkaiv.github.io/climate-mngt-econ/
+  search: true
+  navbar:
+    logo:
+      light: images/course-mark.svg
+      dark: images/course-mark-dark.svg   # interior #C9D3FF, the dark navbar's text colour
+    right:
+      - text: Syllabus
+        href: syllabus.qmd
+      - text: Schedule
+        href: schedule.qmd
+      - text: Content
+        href: content/index.qmd
+      - text: Assignments
+        href: assignments/index.qmd
+      - text: Resources
+        href: resources/index.qmd
+  sidebar:
+    - id: content
+      title: "Course content"
+      style: docked
+      contents:
+        - section: "Course content"
+          href: content/index.qmd
+          contents:
+            - text: "Overview"
+              href: content/index.qmd
+            # One section per session: the heading links to the session page,
+            # the items are its 50-minute parts (short labels; pages carry full titles)
+            - section: "Intro"
+              href: content/session-1.qmd
+              contents:
+                - text: "1.1 Three themes"
+                  href: content/1.1-content.qmd
+                - text: "1.2 Externalities & policy"
+                  href: content/1.2-content.qmd
+                - text: "1.3 Policy & innovation"
+                  href: content/1.3-content.qmd
+            - section: "Carbon markets"
+              href: content/session-2.qmd
+              contents:
+                - text: "2.1 Social cost of carbon"
+                  href: content/2.1-content.qmd
+                - text: "2.2 Coase & permits"
+                  href: content/2.2-content.qmd
+                - text: "2.3 ETSs in practice"
+                  href: content/2.3-content.qmd
+            - section: "VCMs"
+              href: content/session-3.qmd
+              contents:
+                - text: "3.1 VCM deep dive"
+                  href: content/3.1-content.qmd
+                - text: "3.2 UN crediting schemes"
+                  href: content/3.2-content.qmd
+                - text: "3.3 Ori Loewenstein"
+                  href: content/3.3-content.qmd
+            - section: "Policy"
+              href: content/session-4.qmd
+              contents:
+                - text: "4.1 Carbon pricing"
+                  href: content/4.1-content.qmd
+                - text: "4.2 Technology & regulation"
+                  href: content/4.2-content.qmd
+                - text: "4.3 Border adjustments"
+                  href: content/4.3-content.qmd
+            - section: "LCA & LCOE"
+              href: content/session-5.qmd
+              contents:
+                - text: "5.1 Life-cycle analysis"
+                  href: content/5.1-content.qmd
+                - text: "5.2 Renewable generation"
+                  href: content/5.2-content.qmd
+                - text: "5.3 Storage & integration"
+                  href: content/5.3-content.qmd
+            - section: "Frontier"
+              href: content/session-6.qmd
+              contents:
+                - text: "6.1 Long-term decisions"
+                  href: content/6.1-content.qmd
+                - text: "6.2 Carbon removal markets"
+                  href: content/6.2-content.qmd
+                - text: "6.3 Stripe Frontier case"
+                  href: content/6.3-content.qmd
+    - id: resources
+      title: "Resources"
+      style: docked
+      contents:
+        - text: "Overview"
+          href: resources/index.qmd
+        - section: "Podcast topics"
+          contents:
+            - resources/climtech.qmd
+            - resources/climfin.qmd
+            - resources/climrisk.qmd
+            - resources/decarb.qmd
+            - resources/vcm.qmd
+        - section: "Simulators"
+          contents:
+            - resources/sims.qmd
+        - section: "Offsets"
+          contents:
+            - resources/co2offs.qmd
+        - section: "Data"
+          contents:
+            - resources/data.qmd
+        - section: "Links"
+          contents:
+            - resources/links.qmd
+  page-footer:
+    left: >-
+      Content © 2027 Kim&nbsp;Kaivanto ·
+      [CC BY-NC-SA 4.0 ![](/images/cc/cc.svg){.cc-icon fig-alt="Creative Commons"}![](/images/cc/by.svg){.cc-icon fig-alt="Attribution"}![](/images/cc/nc.svg){.cc-icon fig-alt="NonCommercial"}![](/images/cc/sa.svg){.cc-icon fig-alt="ShareAlike"}](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en){.cc-link}
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [darkly, theme.scss, theme-dark.scss]
+    toc: true
+    toc-depth: 2
+    grid:                       # Safner-like proportions on sidebar pages
+      sidebar-width: 232px
+      body-width: 800px
+      gutter-width: 3.3rem      # ~60px gap between sidebar and text
+    html-math-method: mathjax
+    link-external-newwindow: true
+    include-after-body: footer-in-main.html   # moves the footer into the main column

@@ -1,0 +1,29 @@
+---
+title: "4.3 Carbon Border Adjustments and International Business Strategy"
+---
+
+Part of [Session 4: Policy](session-4.qmd) · Friday 5 February 2027
+
+## Topics
+
+- International climate policy and 'embodied' carbon
+- Carbon leakage and international competitiveness
+- CBAMs --- economic rationale and policy design
+- CBAMs --- international implementation
+    - EU CBAM +NO, IS, RS, UK CBAM; Under development in US, JP, TR, TH
+    - Other countries' responses, incl introducing domestic Carbon pricing: CN, IN, KR, ID, VN, ZA
+- Strategic responses by exporting countries and firms
+- International coordination, political economy, and climate clubs
+- Climate-Tech opportunities and managerial decisions
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/4.3-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

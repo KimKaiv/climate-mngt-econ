@@ -1,0 +1,31 @@
+---
+title: "6.1 Long-term Climate and Investment Decision-Making"
+---
+
+Part of [Session 6: Frontier](session-6.qmd) · Friday 19 February 2027
+
+## Topics
+
+- **Foundations of climate decision-making**
+    - Present value, benefit-cost analysis, social versus private discount rates
+- **The Stern Review**
+    - Ramsey equation, pure time preference, inequality aversion, the Stern–Nordhaus debate
+- **Martin Weitzman's discounting results**
+    - Uncertainty over discount rates, gamma discounting, declining discount rates
+- **Fat tails and the Dismal Theorem**
+    - Catastrophic climate risks, expected utility, limits of conventional benefit-cost analysis
+- **Managerial implications: discussion**
+    - Investment appraisal under deep uncertainty; corporate valuation horizons
+    - Behavioral effects (hyperbolic and quasi-hyperbolic discounting); the "opportunity cost of risk capital"
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/6.1-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

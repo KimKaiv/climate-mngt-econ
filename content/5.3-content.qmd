@@ -1,0 +1,33 @@
+---
+title: "5.3 Economics of Energy Storage and System Integration"
+---
+
+Part of [Session 5: LCA & LCOE](session-5.qmd) · Friday 12 February 2027
+
+## Topics
+
+- **The (economic) problem of intermittency**
+    - Recap of LCOE and capture prices; mismatch between renewable generation and demand; residual demand and the need for flexibility
+    - Storage, interconnection and demand-side response as alternative solutions
+- **Economics of energy storage technologies**
+    - Batteries, pumped hydro and hydrogen; power versus energy capacity; round-trip efficiency, duration and cycling; Levelized Cost of Storage (LCOS)
+- **Storage business models and revenue optimization**
+    - Price arbitrage, opportunity costs and energy losses; capacity payments and ancillary services; value stacking; combined generation-and-storage LCOE
+- **From LCOE to Value-Adjusted LCOE**
+    - Limitations of conventional LCOE; energy, capacity and flexibility value; VALCOE; storage's contribution to renewable value
+- **System LCOE and integration costs**
+    - Profile, balancing and grid costs; interactions between technologies; storage as a way to reduce integration costs; technology-level versus system-level efficiency
+- **Concluding discussion**
+    - Solar, wind, and renewables with storage compared; how rankings change under different metrics; private profitability versus system-wide efficiency
+
+## Slides
+
+<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/5.3-name/ -->
+
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+
+```{=html}
+<div class="slide-embed">
+  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+</div>
+```

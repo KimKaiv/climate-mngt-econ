@@ -1,0 +1,46 @@
+---
+title: "Life Cycle Analysis and the Economics of Renewable Electricity"
+subtitle: "Session 5 · Friday 12 February 2027"
+---
+
+The session turns to the economics of low-carbon electricity. It opens with a guest lecture on life-cycle analysis. It then covers the economics of renewable generation: capital-intensive plants with negligible fuel costs, capacity factors, and the levelized cost of energy (LCOE) and its sensitivity to assumptions, applied to solar and wind. It shows why value matters as much as cost, through capture prices, price cannibalization and curtailment. It closes with storage and system integration: batteries, pumped hydro and hydrogen, the levelized cost of storage, storage business models, value-adjusted and system LCOE, and the gap between private profitability and system-wide efficiency.
+
+## This session
+
+- [5.1 Guest Lecture: Life-Cycle Analysis](5.1-content.qmd): speaker to be announced.
+- [5.2 Economics of Renewable Energy Generation](5.2-content.qmd): capacity factors, LCOE, solar and wind, and why the cheapest technology isn't always the most valuable.
+- [5.3 Economics of Energy Storage and System Integration](5.3-content.qmd): intermittency, the economics of storage, and value-adjusted and system LCOE.
+
+## Readings
+
+::: {style="margin-left: 2em;"}
+Friedl, G., Reichelstein, S., Bach, A. et al. (2023) Applications of the levelized cost concept. *Journal of Business Economics* 93(6): 1125–1148. [https://doi.org/10.1007/s11573-023-01171-7](https://doi.org/10.1007/s11573-023-01171-7)
+:::
+
+::: {style="margin-left: 2em;"}
+Lazard (2026) Levelized Cost of Energy Report (version 19.0). July 13, 2026. [https://tinyurl.com/5dhtaru8](https://tinyurl.com/5dhtaru8)
+:::
+
+::: {style="margin-left: 2em;"}
+Lund, H., Thellufsen, J.Z., Ostergaard, P.A., et al. (2026) SLCOE – system-based LCOE for comparing energy technologies in different systems. *Energy* 353: 140880. [https://doi.org/10.1016/j.energy.2026.140880](https://doi.org/10.1016/j.energy.2026.140880)
+:::
+
+::: {style="margin-left: 2em;"}
+Valeri, L.M. (2019) Not All Electricity Is Equal—Uses and Misuses of Levelized Cost of Electricity (LCOE). World Resources Institute. [https://tinyurl.com/muyffvb2](https://tinyurl.com/muyffvb2)
+:::
+
+## Tools
+
+- LCOE calculators: [IEA](../resources/sims.qmd#ieas-levelised-cost-of-electricity-calculator), [National Laboratory of the Rockies](../resources/sims.qmd#national-laboratory-of-the-rockies-lcoe-calculator), and [UT Austin's map of LCOE by US county](../resources/sims.qmd#ut-austins-map-of-lcoe-by-county-us)
+
+## Assessed Assignment (25%) {#assignment .assessed}
+
+- Students organize into 5 groups.
+- Each group selects a region/country from: US, Europe, Africa, India, Mexico & S. America.
+- Groups use the tools below to work out 2050 CO₂ emissions forecasts/projections for their selected region/country.
+    - Are they on track to reach net-zero by 2050?
+    - How far off are they?
+- Document your group's approach, reasoning, and conclusion in 500 words (max). Tools:
+    - [Rhodium Group ClimateDeck](../resources/sims.qmd#rhodium-group-climatedeck)
+    - [IEA Climate Pledges Explorer](../resources/sims.qmd#iea-climate-pledges-explorer)
+    - other resources that the group brings to bear

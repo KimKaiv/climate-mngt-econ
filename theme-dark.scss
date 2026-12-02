@@ -1,0 +1,43 @@
+/*-- scss:defaults --*/
+
+// Dark mode: same palette, lightened so text and links stay readable.
+
+// Square corners, as in light mode (cosmo disables rounding; darkly enables it)
+$enable-rounded: false;
+// Navbar height as in light mode (darkly pads the navbar 1rem; cosmo 0.5rem)
+$navbar-padding-y: 0.5rem;
+$body-bg:    #1B2328;
+$body-color: #E6EAEC;
+$link-color: #4FC3C9;
+$navbar-bg:  #1B2328;
+$navbar-fg:  #C9D3FF;
+$navbar-hl:  #4FC3C9;
+
+// Schedule cards
+$card-border:  rgba(255, 255, 255, 0.14);
+$card-title:   #C9D3FF;
+$card-meta:    #4FC3C9;
+$card-pending: #8C989E;
+$card-next-bg: rgba(79, 195, 201, 0.07);
+$assessed-text: #F2A65A;   // lighter amber for text on #1B2328 (the button fill stays #B45309)
+
+// Slightly deeper gradient so the hero doesn't glare against a dark page
+$hero-top:    #0B2170;
+$hero-bottom: #00656B;
+
+/*-- scss:rules --*/
+
+.landing-details h3 { color: #C9D3FF; }
+
+.sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text,
+.sidebar .sidebar-item-section > .sidebar-item-container a { color: #C9D3FF; }
+
+.navbar { box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5); }
+.sidebar.sidebar-navigation .sidebar-menu-container { border-top-color: rgba(255, 255, 255, 0.12); }
+
+// Schedule cards: hover outline in light teal (Climate Teal is too dark on #1B2328)
+a.session-link:hover, a.session-link:focus { color: #4FC3C9; border-color: #4FC3C9; }
+a.session-link.is-assessed:hover, a.session-link.is-assessed:focus { color: #F2A65A; border-color: #F2A65A; }
+
+// Breadcrumbs above page titles: no grey bar (darkly gives .breadcrumb a background; cosmo doesn't)
+.quarto-page-breadcrumbs .breadcrumb { background-color: transparent; padding: 0; }

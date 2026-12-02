@@ -1,0 +1,31 @@
+---
+title: "Introduction to Economic Analysis and the Challenge of Climate-Tech Innovation Management"
+subtitle: "Session 1 · Friday 15 January 2027"
+---
+
+The session introduces three themes that run through economic analysis: trade-offs, productivity growth driven by investment in innovation, and incentives. It then treats climate change as an externality that justifies corrective policy, from carbon taxes, CBAM and emissions trading to regulation and feed-in tariffs. It closes with why such policy is hard to get right for innovation: knowledge spillovers, time inconsistency, second-best distortions, and the institutional realities of many countries.
+
+## This session
+
+- [1.1 Three concurrent 'themes' of economic analysis](1.1-content.qmd): trade-offs, productivity growth and incentives.
+- [1.2 Externalities, market failure, and corrective economic policy](1.2-content.qmd): why governments intervene, and the instruments they use.
+- [1.3 Corrective-policy *challenges*, *problems* for innovation](1.3-content.qmd): why corrective policy is hard to get right for innovation.
+
+## Readings
+
+::: {style="margin-left: 2em;"}
+Quiggin, J. (2019) *Economics in Two Lessons: Why Markets Work So Well, and Why They Can Fail So Badly.* Princeton University Press. &#11088;&#11088;&#11088;
+:::
+
+::: {style="margin-left: 2em;"}
+Dugoua, E., Moscona, J. (2025) The economics of climate innovation: Technology, climate policy, and the clean energy transition. CESifo working papers no. 12267. (forthcoming,  *Handbook of Climate Change Economics*, Vol. 2.) [https://www.ifo.de/DocDL/cesifo1_wp12267.pdf](https://www.ifo.de/DocDL/cesifo1_wp12267.pdf)
+:::
+
+::: {style="margin-left: 2em;"}
+Betz, R., Michaelowa, A., Castro, P., et al. (2022) *The Carbon Market Challenge: Preventing Abuse Through Effective Governance*. Cambridge University Press. Open Access: [DOWNLOAD HERE](https://doi.org/10.1017/9781009216500) &#11088;&#11088;&#11088;
+:::
+
+## Assignment
+
+- Read Introduction (pp. 1--9) in Quiggin (2019), viewable paywall-free at [Princeton University Press](https://press.princeton.edu/books/ebook/9780691186108/economics-in-two-lessons-pdf)
+- Read Chapter 1 *An introduction to carbon markets* (pp. 1--9) in Betz et al. (2022) Open Access: [DOWNLOAD HERE](https://doi.org/10.1017/9781009216500)
