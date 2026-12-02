@@ -599,7 +599,7 @@
     "href": "content/1.2-content.html#topics",
     "title": "1.2 Externalities, market failure, and corrective economic policy",
     "section": "Topics",
-    "text": "Topics\n\nThe fundamental justification for government intervention\n\nPigouvian CO2 taxes\nRevenue-Neutral CO2 taxes\nCBAM\ncap-and-trade systems (ETS)\ndirect command-and-control regulations (COP Net Zero)\nrenewable power FITs\n\nAsymmetric information effects riddle VCM with challenges",
+    "text": "Topics\n\nExternalities and market failure — key justifications for government intervention\n\nPigouvian CO2 taxes\nRevenue-Neutral CO2 taxes\nCBAM\nCap-and-trade systems (ETS)\nDirect command-and-control regulations (COP Net Zero)\nRenewable power FITs\n\nAsymmetric information effects riddle VCM with challenges",
     "crumbs": [
       "Content",
       "Course content",
@@ -645,7 +645,7 @@
     "href": "content/1.1-content.html#topics",
     "title": "1.1 Three concurrent ‘themes’ of economic analysis",
     "section": "Topics",
-    "text": "Topics\n\nTrade-offs matter!\n\nDerives from scarcity and constraints.\nThis develops into considerations of opportunity cost, the ‘marginal’ method favored in economic optimization and analysis, comparative advantage, and permeates economic analysis.\n\nProductivity and productivity growth matters!\n\nLinks with general betterment of human condition over time, to development economics, to sustainable economic growth, and importantly, is rooted in investment in the development and adoption of technological innovation — which is center-stage in Climate-Tech.\n\nIncentives matter!\n\nEssential for understanding the behavior and decisions of economic agents (consumers, firms, managers, regulatory bodies, nation states, even multi-lateral organizations).\nThe central component of game theory and strategic interaction between firms in different market structures.\nComplicated by asymmetric information\nRecognition of human psychology introduces additional twists and complications to the way in which individuals (consumers and managers) perceive and respond to incentives (i.e. behavioral economics, behavioral finance).",
+    "text": "Topics\n\nTrade-offs matter!\n\nDerive from scarcity and constraints.\nDevelops into considerations of opportunity cost, the ‘marginal’ method favored in economic optimization and analysis, comparative advantage, and permeates economic analysis.\n\nProductivity and productivity growth matters!\n\nLinks with general betterment of human condition over time, to development economics, to sustainable economic growth, and importantly, is rooted in investment in the development and adoption of technological innovation — which is center-stage in Climate-Tech.\n\nIncentives matter!\n\nEssential for understanding the behavior and decisions of economic agents (consumers, firms, managers, regulatory bodies, nation states, even multi-lateral organizations).\nThe central component of game theory and strategic interaction between firms in different market structures.\nComplicated by asymmetric information\nRecognition of human psychology introduces additional twists and complications to the way in which individuals (consumers and managers) perceive and respond to incentives (i.e. behavioral economics, behavioral finance).",
     "crumbs": [
       "Content",
       "Course content",
@@ -669,7 +669,7 @@
   {
     "objectID": "content/1.3-content.html",
     "href": "content/1.3-content.html",
-    "title": "1.3 Corrective-policy challenges, problems for innovation",
+    "title": "1.3 Corrective-policy challenges & problems for innovation",
     "section": "",
     "text": "Part of Session 1: Intro · Friday 15 January 2027",
     "crumbs": [
@@ -682,9 +682,9 @@
   {
     "objectID": "content/1.3-content.html#topics",
     "href": "content/1.3-content.html#topics",
-    "title": "1.3 Corrective-policy challenges, problems for innovation",
+    "title": "1.3 Corrective-policy challenges & problems for innovation",
     "section": "Topics",
-    "text": "Topics\n\npublic-good nature of knowledge (i.e. what R&D produces) and the incentives for innovation\ntime-inconsistency problem (e.g. EU ICE phase-out backtracking; surprise FIT phase-out)\nTheorem of Second Best in presence of distortions (unintended consequences)\nOstrom & Social-Ecological Systems (SES)\nFormal Sector/Informal Sector split in many countries\nTax compliance/avoidance behavior in many countries",
+    "text": "Topics\n\npublic-good nature of knowledge (i.e. what R&D produces) and the incentives for innovation (the appropriability problem)\nthe particular challenges of “tough tech” and “deep tech”\nasymmetric information and resulting ‘financial frictions’\ncoordination and contracting — costs and failures\ntime-inconsistency problem (e.g. EU ICE phase-out backtracking; surprise FIT phase-out)\nTheorem of Second Best in presence of distortions (unintended consequences)\nOstrom & Social-Ecological Systems (SES)\nFormal Sector/Informal Sector split in many countries\ntax compliance/avoidance behavior in many countries\n\nClimate-tech innovation is not simply a problem of knowledge creation and appropriation. It is a problem of intertemporal resource allocation, collective decision-making and coordination under deep uncertainty, in the presence of multiple interacting market and institutional failures.",
     "crumbs": [
       "Content",
       "Course content",
@@ -695,7 +695,7 @@
   {
     "objectID": "content/1.3-content.html#slides",
     "href": "content/1.3-content.html#slides",
-    "title": "1.3 Corrective-policy challenges, problems for innovation",
+    "title": "1.3 Corrective-policy challenges & problems for innovation",
     "section": "Slides",
     "text": "Slides\n\nOpen the slides in a new tab. In the slides, press F for full screen, S for speaker notes, and E for the print view (then print to PDF).",
     "crumbs": [
