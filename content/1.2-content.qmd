@@ -19,7 +19,7 @@ Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
 
 <!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/01.1-themes/ -->
 
-[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, and **S** for speaker notes. See download button below for PDF.
 
 ```{=html}
 <div class="slide-embed">

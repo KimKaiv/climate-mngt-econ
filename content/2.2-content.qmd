@@ -24,7 +24,7 @@ Part of [Session 2: Carbon markets](session-2.qmd) · Friday 22 January 2027
 
 <!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/2.2-name/ -->
 
-[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, and **S** for speaker notes. See download button below for PDF.
 
 ```{=html}
 <div class="slide-embed">

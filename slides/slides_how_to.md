@@ -301,7 +301,7 @@ On the lecture's content page (e.g. `content/1.1-content.qmd`):
 ````markdown
 ## Slides
 
-[Open the slides in a new tab](../slides/01-carbon-pricing/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+[Open the slides in a new tab](../slides/01-carbon-pricing/index.html){target="_blank"}. In the slides, press **F** for full screen, and **S** for speaker notes. See download button below for PDF.
 
 ```{=html}
 <div class="slide-embed">

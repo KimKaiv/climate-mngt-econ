@@ -51,7 +51,7 @@ This course aims to develop the economic conceptual underpinnings, reasoning, an
 - []{.bi .bi-calendar3} &nbsp; January 10 – February 19, 2027
 - []{.bi .bi-diagram-3} &nbsp; 6-week module, weekly in-person sessions
 - []{.bi .bi-clock} &nbsp; Fridays, 8:00–10:50
-- []{.bi .bi-geo-alt} &nbsp; Location: _TBC_
+- []{.bi .bi-geo-alt} &nbsp; Location: PE103
 :::
 ::::
 

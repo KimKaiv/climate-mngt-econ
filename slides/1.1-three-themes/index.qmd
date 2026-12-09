@@ -1427,7 +1427,7 @@ Both hit the Kaya pathways: raising $Y/E$ and lowering $C/E$.
 
 
 ::: statement
-Climate-Tech needs incentives.\
+Climate-Tech needs incentives\
 --- for funding, for adoption.\
 What are they? Can you innovate on this? 
 :::
