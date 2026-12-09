@@ -26,4 +26,5 @@ Part of [Session 4: Policy](session-4.qmd) · Friday 5 February 2027
 <div class="slide-embed">
   <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
 </div>
+<p><a class="slide-download" href="../slides/00-reference/index.pdf" download><i class="bi bi-file-earmark-pdf"></i> Download as PDF</a></p>
 ```

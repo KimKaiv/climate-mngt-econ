@@ -1,0 +1,1446 @@
+---
+# Lecture 1.1, deck look v1.0 (copied from slides/00-starter). Leave theme/, img/course_hex*.svg,
+# js/deck-chrome.js and _quarto.yml alone. Slide ids say where each slide came from:
+#   aNN = 01_intro_and_theme_1 slide NN, bNN = 02_theme_2 slide NN (pptx-to-quarto); see plan.md.
+# The <style> block in include-in-header is local to this deck (larger tables, diagram size); it is
+# not part of deck look v1.0.
+pagetitle: "1.1 — Three concurrent 'themes' of economic analysis"
+format:
+  revealjs:
+    theme: [default, theme/deck.scss]
+    width: 1280
+    height: 720
+    margin: 0
+    center: false
+    slide-number: c/t
+    show-slide-number: speaker
+    progress: true
+    transition: fade
+    transition-speed: fast
+    background-transition: none
+    hash: true
+    history: false
+    auto-stretch: false
+    fig-align: center
+    include-in-header:
+      - theme/fonts.html
+      - text: |
+          <style>
+          /* deck-local: tables that are the content of their slide, at 20 pt */
+          .reveal .tbl table { font-size: 26.667px; margin: 0.2em 0 0.6em; }
+          .reveal .tbl th { text-transform: none; letter-spacing: 0; font-size: 1em; font-weight: 700; color: #263238; padding: 0.35em 1.1em 0.35em 0; vertical-align: bottom; }
+          .reveal .tbl td { padding: 0.35em 1.1em 0.35em 0; }
+          .reveal .tbl tr:last-child td { border-bottom: 1px solid #C9CEC6; }
+          .reveal .tbl .sub { display: block; font-weight: 400; font-size: 0.8em; color: #667074; }
+          /* deck-local: ::: {.tbl .big} = a table at body size (24 pt), columns as wide as their text */
+          .reveal .tbl.big table { font-size: 32px; }
+          .reveal .tbl.big col { width: auto !important; }
+          .reveal .tbl.big td:first-child { white-space: nowrap; }
+          /* deck-local: the theme sets strong to weight 500, which fonts.html doesn't load, so bold showed as regular */
+          .reveal strong { font-weight: 700; }
+          /* deck-local: a fragment that moves instead of fading in (slide a10's tangent line) */
+          .reveal .fragment.move-down { opacity: 1; visibility: inherit; transform: none; transition: transform 2s ease-in-out; }
+          .reveal .fragment.move-down.visible { transform: translate(2.25px, 121.35px); }
+          /* deck-local: a fragment that enlarges the figure to the full slide height (slide b03) */
+          .reveal .fragment.zoom-fill { opacity: 1; visibility: inherit; position: relative; z-index: 20; transform-origin: 50% 50%; transition: transform 0.6s ease-in-out; }
+          .reveal .fragment.zoom-fill.visible { transform: translateY(-15px) scale(1.457); }
+          .reveal .slides > section > h2 { transition: opacity 0.4s; }
+          .reveal .slides > section:has(.hide-title.visible) > h2 { opacity: 0; }
+          .reveal .slides > section > img.corner-hex { transition: opacity 0.4s; }
+          .reveal .slides > section:has(.hide-hex.visible) > img.corner-hex { opacity: 0; }
+          /* deck-local: slide b04, the enlarged section fades in at full height, centred, over the first image */
+          .reveal .full-centre { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: max-content; margin: 0; z-index: 30; }
+          .reveal .full-centre p { margin: 0; }
+          .reveal .full-centre img { height: 720px; width: auto; max-width: none; max-height: none; display: block; background: #FFFFFF; }
+          /* deck-local: a source line pinned to the bottom margin of the slide (slide gdp-pc) */
+          .reveal .foot-source { position: absolute; left: 48px; right: 48px; bottom: 18px; margin: 0; font-size: 16px; line-height: 1.3; }
+          /* deck-local: a units note pinned to the bottom margin, right-aligned, opposite the source line (slide uk-lighting) */
+          .reveal .foot-note { position: absolute; right: 48px; bottom: 18px; margin: 0; font-size: 16px; line-height: 1.3; text-align: right; }
+          /* deck-local: redrawn diagrams */
+          .reveal svg.diagram { display: block; margin: 0 auto; height: 470px; width: auto; max-width: 100%; font-family: "Fira Sans Condensed", "Arial Narrow", Arial, sans-serif; }
+          /* deck-local: slide macc-01, the MACC chart (js/deck-charts.js 'macc') at sizes readable in the room */
+          .reveal :is(#macc-01, #c01) .stage { height: 540px; gap: 6px; }
+          .reveal :is(#macc-01, #c01) .chart text { font-size: 16px; }
+          .reveal :is(#macc-01, #c01) .chart .axis-label { font-size: 16px; text-transform: none; letter-spacing: 0; }
+          .reveal :is(#macc-01, #c01) .chart .bar-lbl { font: 600 17px var(--display); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; }
+          .reveal :is(#macc-01, #c01) .chart .bar-lbl.inside { stroke: none; }
+          .reveal :is(#macc-01, #c01) .chart .bar-lbl.inside.on { fill: var(--paper); }
+          .reveal :is(#macc-01, #c01) .chart .note-lbl { font: italic 400 16px var(--display); fill: var(--ink-2); }
+          .reveal :is(#macc-01, #c01) .chart .card-big { font: 700 24px var(--display); fill: var(--price); }
+          .reveal :is(#macc-01, #c01) .chart .card-sm { font: 400 20px var(--display); fill: var(--ink-2); }
+          .reveal :is(#macc-01, #c01) .macc-ctl { display: flex; align-items: center; gap: 36px; padding: 0 14px 0 64px; }
+          .reveal :is(#macc-01, #c01) .macc-ctl .slider { flex: 1 1 auto; font-size: 18px; }
+          .reveal :is(#macc-01, #c01) .macc-ctl .slider output { font-size: 18px; min-width: 9ch; }
+          .reveal :is(#macc-01, #c01) .macc-ctl .legend { font-size: 16px; flex: none; }
+          /* deck-local: a single centred statement or question (slide macc-climate-tech) */
+          .reveal .statement p { font-size: 56px; font-weight: 700; line-height: 1.2; color: #007F86; text-align: center; text-wrap: balance; max-width: 960px; margin: 0 auto; }
+          /* deck-local: slide c11, the abatement game (js/deck-charts.js 'abatement-game') */
+          .reveal #c11 .stage { height: 540px; gap: 10px; }
+          .reveal #c11 .chart text { font: 400 24px var(--display); }
+          .reveal #c11 .chart .hdr { font-weight: 700; font-size: 26px; }
+          .reveal #c11 .chart .pay { font-weight: 700; font-size: 44px; }
+          .reveal #c11 .chart .eq-lbl { font-style: italic; font-size: 20px; fill: var(--ink-2); }
+          .reveal #c11 .game-status { font: 400 22px/1.35 var(--display); color: var(--ink); text-align: center; min-height: 2.7em; margin: 0 auto; max-width: 980px; }
+          .reveal #c11 .game-ctl { display: flex; align-items: center; gap: 28px; padding: 0 40px; }
+          .reveal #c11 .game-ctl .slider { flex: 1 1 auto; font-size: 18px; }
+          .reveal #c11 .game-ctl .slider output { font-size: 18px; min-width: 12ch; }
+          .reveal #c11 .chips { display: flex; gap: 8px; flex: none; }
+          .reveal #c11 .chip { font-size: 17px; }
+          .reveal #c11 .caption { font-size: 16px; text-align: center; }
+          /* deck-local: slide mckinsey-macc-figure. Click: the figure grows to full height, title and source fade out */
+          .reveal #mckinsey-macc-figure .mk-fig { position: absolute; top: 170px; left: 50%; height: 480px; margin: 0; opacity: 1; visibility: inherit; z-index: 20; transform: translateX(-50%); transform-origin: 50% 0; transition: transform 0.6s ease-in-out, opacity 0.5s; }
+          .reveal #mckinsey-macc-figure .mk-fig p { margin: 0; }
+          .reveal #mckinsey-macc-figure .mk-fig img { height: 480px; width: auto; max-width: none; max-height: none; display: block; margin: 0; }
+          .reveal #mckinsey-macc-figure .mk-fig.visible { transform: translateX(-50%) translateY(-170px) scale(1.5); }
+          .reveal #mckinsey-macc-figure .foot-source { transition: opacity 0.4s; }
+          .reveal #mckinsey-macc-figure:has(.mk-fig.visible) > h2,
+          .reveal #mckinsey-macc-figure:has(.mk-fig.visible) .foot-source { opacity: 0; }
+          </style>
+    include-after-body: js/include.html
+html-math-method: katex
+resources:
+  - js/*.js
+  - img/*
+link-citations: false
+---
+
+## 1.1 — Three concurrent 'themes' of economic analysis {#title .title-hero .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+::: hero-meta
+[Climate Management Economics and Carbon Markets · 2027]{.hero-course}
+
+[Kim Kaivanto]{.hero-name}
+
+[Senior Lecturer in Economics]{.hero-post}
+
+[k.kaivanto\@lancaster.ac.uk](mailto:k.kaivanto@lancaster.ac.uk)
+
+[kimkaiv/climate-mngt-econ](https://github.com/kimkaiv/climate-mngt-econ)
+
+[kimkaiv.github.io/climate-mngt-econ](https://kimkaiv.github.io/climate-mngt-econ/)
+:::
+
+::: hero-hex
+![](img/course_hex_noborder.svg){fig-alt="Course hex logo"}
+:::
+
+## Outline {#outline .outline-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+- [What is (business) economics?](#a01)
+- [Theme 1: Trade-offs matter!](#sec-theme1)
+- [Theme 2: Relative (productive) efficiency matters!](#sec-theme2)
+- [Theme 3: Incentives matter!](#sec-theme3)
+
+## What is (*Business*) *Economics*? {#a01}
+
+::: fragment
+**It's demand and supply, innit?**
+:::
+
+::: fragment
+Yes, but only part!
+:::
+
+:::: fragment
+Modern economics consists primarily of the application of *econometrics* to observational data, where the *structure* and *identification* of the statistical model typically makes use of a formal mathematical model.
+
+::: small
+- BUT: many fields: theory, micro/macro, market/individual, behavioural, etc.
+- AND: the *credibility revolution* in empirical economics
+:::
+::::
+
+:::: fragment
+Modern (***business***) ***economics*** therefore overlaps with data analytics and data science!
+
+::: small
+- share most of the same statistical/econometric machinery, including ML etc.
+:::
+::::
+
+## Modern microeconomics is predominantly empirical, focussed on causal inference {#a02}
+
+:::: fragment
+**Experimental and quasi-experimental methods for solving for the *counterfactual***
+
+::: small
+- Randomised Controlled Trials (RCTs) – in the lab, in the field, in public-policy implementation design
+- Difference-in-Differences (DiD)
+- Instrumental Variables (IV)
+- Regression Discontinuity Design (RDD)
+- Matching Methods
+- Synthetic Control Methods (SCM)
+- Double Machine Learning (DML) – a.k.a. 'debiased' or 'orthogonal' ML
+:::
+::::
+
+## What is (*Business*) *Economics*? {#a03}
+
+Here we introduce business economics through three central themes:
+
+::: {.claims .incremental}
+- **Trade-offs matter!**
+- **Relative (productive) efficiency matters!**
+- **Incentives matter!**
+:::
+
+::: {.fragment .small}
+n.b. At all levels! My ethos here: widely applicable concepts, minimal mathematical abstraction
+:::
+
+## Theme 1: Trade-offs matter! {#sec-theme1 .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## From dilemmas to trade-offs; examples {#a05}
+
+::: fragment
+When having more of something entails having less of something else.
+:::
+
+::: fragment
+Dilemma trade-offs:
+:::
+
+::: fragment
+Trilemma trade-offs:
+:::
+
+::: fragment
+From fundamental resource constraints, or from economic processes, i.e. absolute vs. *induced* *scarcity*. [example!]{.actor-a-t}
+:::
+
+::: notes
+Dilemma trade-offs:\
+-encryption dilemma – whether to maintain privacy or tackle crime facilitated online\
+-truth vs. loyalty to a friend; short-term vs. long-term; justice vs. mercy\
+-profit vs. customers' interests -cost vs. low-carbon performance
+
+Trilemma trade-offs:\
+-The triple bottom line: Profit-Planet-People\
+-In project management: Fast-Cheap-Quality
+
+example!:\
+1. The trade-off between risk and return is induced by arbitrageurs' activity on financial markets.\
+2. The illustration of how selection removes highly attractive and highly nice people from the mating/dating pool, thereby inducing a negative correlation among those left on the market. "When dating, it seems that all the guys are either hot and nasty, or ugly and nice!"
+:::
+
+## Economic approach to trade-offs {#a06}
+
+<style>
+.spaced-list > ol > li:not(:last-child) {
+  margin-bottom: 0.65em;
+}
+</style>
+
+::: {.spaced-list}
+
+1. Express outcomes in monetary equivalents
+   - benefits, costs
+   
+2. The net benefit forgone by choosing $X$ is its ***opportunity cost***
+
+3. The ***cost-benefit principle***: take an action iff its incremental benefit is at least its incremental (opportunity) cost.
+   - e.g. hire a factor of production iff using that factor earns an incremental reward at least as large as its opportunity cost 
+   
+4. The ***marginal principle***: If possible to formulate mathematically, identify the 'sweet spot' that optimizes an *objective function* such as profit or utility.
+   - at an interior optimum $MB=MC$
+
+:::
+
+## Example of abatement-decision *trade-off* {#a07}
+
+Suppose a firm initially produces $\bar{E}$ tonnes of carbon emissions.
+
+Let $A$ denote the amount of carbon abatement undertaken, such that: $0\leq A\leq \bar{E}$
+
+::: {style="width: 60%; margin: auto; position: relative; left: 120px; margin-top: -30px; margin-bottom: -15px;"}
+| **Abatement activity**  | **Abatement cost (\$ / [$\text{tCO}_2$)]{style="text-transform: none;"}** |
+|---------------------------------------|--------------------:|
+| Optimizing existing equipment         | \$10                |
+| Improving energy retention            | \$40                |
+| Installing energy-efficient equipment | \$70                |
+| Electrifying machinery/processes      | \$100               |
+| Switching to low-carbon hydrogen      | \$130               |
+| Installing carbon-capture tech        | \$160               |
+
+: *Illustrative costs* 
+:::
+
+Firm initially exploits the least expensive abatement opportunities. 
+
+[$TC(0)=0$, &nbsp; &nbsp; $TC^\prime(A) >0$, &nbsp; &nbsp; $TC^{\prime\prime}(A)>0$]{style="display: block; text-align: center;"}
+
+
+## Idealized abatement-decision *trade-off* {#a08}
+
+Formalization. Define
+
+::: small
+- $A$ is 'how much' abatement undertaken $(A > 0)$
+- $P$ is a constant that captures the private benefits (in \$) per tonne of abatement
+  - e.g. $P_{\text{tCO}_2}$ price of emissions certificate that does not have to be purchased
+  - the price at which an unused emissions certificate can be sold to another firm
+- $P \times A$ is the monetary benefit from the implemented abatement $A$
+- $c \times A$ is the baseline cost of abatement
+- $k \times A^2$ the abatement difficulty cost, the escalating cost of abatement
+- $(cA) + (kA^2)$ are the total costs of implementing abatement up to $A$
+:::
+
+## Idealized abatement-decision *trade-off* {#a09}
+
+Net benefit = Benefits – Costs $= PA - (cA + kA^2)$
+
+Objective: to maximize net benefit $\;\Leftrightarrow\;$ $MB(A^*) = MC(A^*)$
+
+[Q. How do we solve this? A. Graphically, or with calculus.]{.q}
+
+##  Idealized abatement-decision *trade-off* {#a10}
+
+```{=html}
+<svg class="diagram" viewBox="330 100 720 545" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Total costs and benefits against abatement A; the optimum A* is where a line parallel to benefits is tangent to the cost curve, so MB(A*) = MC(A*)">
+  <defs>
+    <marker id="arr-a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#263238"/>
+    </marker>
+  </defs>
+  <!-- axes -->
+  <line x1="415.5" y1="552.7" x2="415.5" y2="152.7" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-a10)"/>
+  <line x1="415.5" y1="552.7" x2="949.2" y2="552.7" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-a10)"/>
+  <!-- benefits: straight line B x D (Reichman Blue) -->
+  <line x1="415.5" y1="552.7" x2="893.8" y2="127.2" stroke="#0F2D96" stroke-width="3"/>
+  <!-- costs: the source's arc, convex (Climate Teal) -->
+  <path d="M 813.1 136.5 A 454.9 396.4 90 0 1 418.2 551.6" fill="none" stroke="#007F86" stroke-width="3"/>
+  <!-- D* drop line -->
+  <line x1="663.2" y1="332.3" x2="663.2" y2="552.7" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- labels -->
+  <text x="962" y="560" font-size="26" fill="#263238">D</text>
+  <text x="682" y="618" font-size="25" fill="#4B5457" text-anchor="middle">Abatement</text>
+  <text x="408" y="140" font-size="26" fill="#263238">$</text>
+  <text x="378" y="352" font-size="25" fill="#4B5457" text-anchor="middle" transform="rotate(-90 378 352)">Total costs, benefits</text>
+  <text x="904" y="140" font-size="26" font-weight="700" fill="#0F2D96">Benefits</text>
+  <text x="740" y="128" font-size="26" font-weight="700" fill="#007F86">Costs</text>
+  <text x="663" y="582" font-size="26" fill="#263238" text-anchor="middle">A*</text>
+  <!-- click 1: a segment appears on the Benefits line; click 2: it slides down (2 s, as in the source's
+       motion path) until it is tangent to Costs at A*; click 3: the label -->
+  <g class="fragment move-down" data-fragment-index="2">
+    <line class="fragment" data-fragment-index="1" x1="606.1" y1="382.3" x2="713.5" y2="287.1" stroke="#67B578" stroke-width="5"/>
+  </g>
+  <text class="fragment" data-fragment-index="3" x="730" y="462" font-size="24" font-weight="700" fill="#3E8A50">MB(A*) = MC(A*)</text>
+</svg>
+```
+
+## Opportunity cost {#a12}
+
+Using a limited resource for one purpose *precludes* its use for something else.
+
+"The *opportunity cost* of using a resource for a particular purpose is its (net) value in its **best alternative use**."
+
+e.g. *your* opportunity cost of spending 3h at the beach with friends is the (net) value of using *those* 3h in *your* next-best alternative use.
+
+[n.b. the way this is formulated directly informs the 'resource-based view' of strategic mngt!]{.small}
+
+## Opportunity cost example {#a13}
+
+
+Suppose you won a free ticket to see a Taylor Swift concert tonight. You can't resell it. The Stones are also performing tonight, and their concert is the only other activity you are considering. A Stones ticket costs £400, and on any day you would be willing to pay as much as £500 to see them perform (i.e. if Stones tickets sold for more than £500, you would pass on the opportunity to see them even if you had nothing else to do.) There is no other cost of seeing either act. What is your opportunity cost of attending the Taylor Swift concert?
+
+
+[**A.** £0    **B.** £100    **C.** £400    **D.** £500]{.q}
+
+
+## Using opportunity cost to decide whether to hire a manager {#a14}
+
+Alternate-universe Sylvester Stallone starts a pizza joint: *Sly's Slice*.
+
+Sly can hire a manager for £30,000 p.a.
+
+Alternatively, Sly could avoid paying £30k by managing *Sly's Slice* by himself.
+
+Should he do so?
+
+[The answer depends on Sly's opportunity cost of time.]{.q}
+
+## Using opportunity cost to decide whether to hire a manager {#a15}
+
+Suppose *Sly's Slice* makes a gross profit (before paying the manager) of £35k p.a.
+
+Sly could use his time to work as a boxing trainer, earning £45k p.a.
+
+
+If he hires a manager, his net pre-tax profit is £35k - £30k = £5k.\
+However, he is also able to work as a boxing trainer, earning £45k (again pre-tax).\
+Before tax, his total benefit is £5k + £45k = £50k.
+
+If he manages *Sly's Slice* by himself, his profit (incl. manager's fee) is £35k (abstracting from tax).\
+The opportunity cost of managing *Sly's Slice* is the £50k given up by doing so.
+
+
+## Opportunity Cost of Capital as a return threshold for investment {#a16}
+
+For an investment that is riskless, the OCC is the risk-free rate $r_f$
+
+For a risky investment with payoff $\tilde{X}$ the OCC is $r_f + r_{mrp}(\tilde{X})$
+
+We apply the Opportunity Cost Principle here too!
+
+## A nation-level application of opportunity cost: Comparative Advantage {#a17}
+
+
+Different countries have different endowments of inputs (labor, physical capital, social & intellectual capital, natural resources…).
+
+Different outputs require different mixes of inputs in their production.
+
+So it is efficient for countries to specialize in producting different goods/services, and for trade to take place.
+
+Specialization should follow the principle of ***comparative advantage***.
+
+
+## Illustration of comparative advantage {#a18}
+
+Suppose there are two goods: phones and vaccines. In Japan, one worker day can produce 5 phones or 10 (boxes of) vaccines. In the UK, one worker day can produce 3 phones or 8 vaccines.
+
+Under autarky (no trade), both countries must produce both goods. The 'price' of a phone in Japan is 2 vaccines; the 'price' of a phone in the UK is $2\,{}^{2}/_{3}$ vaccines. Put another way, the price of a vaccine in Japan is ${}^{1}/_{2}$ a phone; in the UK it is ${}^{3}/_{8}$ of a phone.
+
+
+With trade, Japan specialises in producing cheap phones and the UK specialises in producing cheap vaccines. Both countries gain from specialisation and trade (even though the UK is absolutely less productive in the manufacture of both goods).
+
+
+::: notes
+Suppose there are 8 workers in each country, 5 specialising in iPods and 3 in pills. Then under autarky Japan would produce 25 ipods and 30 pills, UK would produce 15 ipods and 24 pills. Compare this with trade: Japan would produce 40 ipods and the UK would produce 64 pills. In this example, the number of ipods produced is identical under the two regimes, but 10 more pills can be produced under trade than under autarky.
+:::
+
+## Example of calculating comparative advantage {#a19}
+
+::: tbl
+|   | Wheat [(bushels)]{.sub} | Cloth [(yards)]{.sub} | [Relative labor cost of wheat (Pw/Pc)]{.sub} | [Relative labor cost of cloth (Pc/Pw)]{.sub} |
+|---------------|---------------|---------------|---------------|---------------|
+| USA | 8 h/bushel | 9 h/yard | 8/9 | 9/8 |
+| UK | 4 h/bushel | 3 h/yard | 4/3 = 12/9 | 3/4 = 6/8 |
+:::
+
+UK has an absolute advantage in both wheat (4 \< 8) and cloth (3 \< 9).
+
+*Yet!* USA has a comparative advantage in wheat production (8/9 \< 12/9)
+
+UK has a comparative advantage in cloth production (6/8 \< 9/8).
+
+::: notes
+Suppose there are 8 workers in each country, 5 specialising in iPods and 3 in pills. Then under autarky Japan would produce 25 ipods and 30 pills, UK would produce 15 ipods and 24 pills. Compare this with trade: Japan would produce 40 ipods and the UK would produce 64 pills. In this example, the number of ipods produced is identical under the two regimes, but 10 more pills can be produced under trade than under autarky.
+:::
+
+## UNCTAD RCA 'radar plots' {#a20}
+
+Country A is said to have *Revealed Comparative Advantage* in product $i$ when its ratio of exports of product $i$ to its total exports of all products exceeds the same ratio for the world as a whole
+
+::::: {.split .even .center-v}
+::: small
+$$RCA_{Ai} = \frac{\dfrac{X_{Ai}}{\sum_{j\in P} X_{Aj}}}{\dfrac{X_{Wi}}{\sum_{j\in P} X_{Wj}}}$$
+
+$RCA_i > 1$ is above-average export intensity in product $i$
+:::
+
+::: small
+$P$ is the set of all products\
+$X_{Ai}$ is country $A$'s exports of product $i$\
+$X_{Wi}$ is the world's exports of product $i$\
+$\Sigma_{j\in P} X_{Aj}$ is country $A$'s total exports of all products\
+$\Sigma_{j\in P} X_{Wj}$ is the world's total exports of all products
+:::
+:::::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## UNCTAD RCA 'radar plots': United Kingdom {#a21}
+
+::: {.figwrap .raster .tall}
+![](img/rca-radar-uk.png){fig-alt="UNCTADstat RCA radar plot, United Kingdom, 2024"}
+:::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## UNCTAD RCA 'radar plots': Bolivia {#a22}
+
+::: {.figwrap .raster .tall}
+![](img/rca-radar-bolivia.png){fig-alt="UNCTADstat RCA radar plot, Bolivia (Plurinational State of), 2024"}
+:::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## UNCTAD RCA 'radar plots': Burkina Faso {#a23}
+
+::: {.figwrap .raster .tall}
+![](img/rca-radar-burkina-faso.png){fig-alt="UNCTADstat RCA radar plot, Burkina Faso, 2024"}
+:::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## UNCTAD RCA 'radar plots': China {#a24}
+
+::: {.figwrap .raster .tall}
+![](img/rca-radar-china.png){fig-alt="UNCTADstat RCA radar plot, China, 2024"}
+:::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## UNCTAD RCA 'radar plots': India {#a25}
+
+::: {.figwrap .raster .tall}
+![](img/rca-radar-india.png){fig-alt="UNCTADstat RCA radar plot, India, 2024"}
+:::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## UNCTAD RCA 'radar plots': United States {#a26}
+
+::: {.figwrap .raster .tall}
+![](img/rca-radar-us.png){fig-alt="UNCTADstat RCA radar plot, United States, 2024"}
+:::
+
+[Source: UNCTADstat, <https://unctadstat.unctad.org/EN/RcaRadar.html>]{.source}
+
+## Gains to international trade are huge {#a27}
+
+Gains to international trade are ***huge*** — e.g. trade sanctions 1991-99 reduced Iraq's per capita GDP by 75%.
+
+
+If it is possible to capture and internalize the benefits of specialization according to comparative advantage, then it is definitely a good idea to do so!
+
+
+## Free trade: good for the economy overall? {#a28}
+
+::::: {.split .wide-left}
+::: small
+"Economists are nearly unanimous that free trade is good for the world economy. That is, it is win-win benefiting both trading partners… Outsourcing is simply the latest manifestation of free trade… This can be difficult for workers who are displaced and need to find jobs in new growing industries. But the economy overall benefits." (Greg Mankiw, Chairman of the US Council of Economic Advisers)
+
+note 1: 'a dollar is a dollar' &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; note 2: Hicks-Kaldor criterion \
+note 3: [embodied emissions]{style="color: #3E8A50; font-weight: bold;"} &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; note 4: [Heavy Fuel Oil (HFO)]{style="color: #3E8A50; font-weight: bold;"}  
+:::
+
+::: {.figwrap .raster}
+![](img/mankiw.jpg){fig-alt="Photograph of Greg Mankiw" style="height:240px"}
+:::
+:::::
+
+::: fragment
+[**Discussion question:**]{.actor-a-t} Are the gains from trade (the proceeds of globalization) benefitting the population as a whole?
+:::
+
+::: fragment
+[Google boss struggles to persuade MPs no sales made in UK: <https://www.youtube.com/watch?v=QBwsjfWIxrA>]{.source}
+:::
+
+::: notes
+HFO (bunker fuel) has Well-to-Wake total life cycle GHG emissions of 3.7--3.94 tonnes of CO₂e per tonne of fuel
+:::
+
+## Wicked trade-offs {#a29}
+
+The economic method is to formalize and quantify trade-offs and to value and 'price' costs and benefits.
+
+But there are some types of problems for which valuation/pricing either cannot be done using market information, or stakeholder groups question the credibility thereof.
+
+e.g. not cost-benefit analysis, but cost-*effectiveness analysis* (a.k.a. value for money) in healthcare/medicine, in nuclear industry, in defense and security --- and in climate policy decision making!
+
+In critical, high-consequence-of-failure sectors, cost-effectiveness analysis may strike boards as being more fit-for-purpose than cost-benefit analysis.
+
+
+## Cost-Effectiveness Analysis in climate policy {#a30}
+
+In climate policy, 'effectiveness' is often gauged by the $\:\text{tCO}_{2}e\:$ abated. 
+
+Policy option \#1: **home insulation program** (subsidized loft and cavity-wall insulation)\
+Policy option \#2: **electric vehicle (EV) purchase grant** (e.g. \$2,500 off a new EV)
+
+::: small
+For each: how much does it cost to abate 1  $\:\text{tCO}_{2}e\,$?\
+Choose the policy that has the lower cost per tonne abated.\
+Also possible to look at the cost of a range of 'tonnes abated', and decide based on this \
+(e.g. a marginal abatement cost curve).
+:::
+
+If policies deliver different amounts of abatement, then choose
+
+- Option \#1 if $E_1/C_1 > E_2/C_2$
+- Option \#2 if $E_2/C_2 > E_1/C_1$
+
+## CEA in climate policy example, cont. {#cea-example-01}
+
+::: small
+With illustrative numbers, lifetime abatement, costs discounted, and a \$10m budget. 
+:::
+
+
+:::: {.columns style="display: flex; align-items: center;"}
+
+::: {.column width="65%"}
+::: small
+$\frac{E_1}{C_1} = \frac{100{,}000}{10{,}000{,}000} = 0.01 \;>\; \frac{E_2}{C_2} = \frac{25{,}000}{10{,}000{,}000} = 0.0025$
+:::
+:::
+
+::: {.column width="35%"}
+|                         | Insulation | EV grant |
+|-------------------------|-----------:|---------:|
+| Cost, $C$               | \$10m       | \$10m     |
+| Abatement, $E$ (tCO₂e)  | 100,000    | 25,000   |
+| Cost per tonne, $C/E$   | \$100       | \$400     |
+| Tonnes per \$1,000, $E/C$ | 10        | 2.5      |
+:::
+::::
+
+→ Choose **Policy 1 (insulation)**
+
+::: small
+Why the EV grant does worse: many buyers would have bought an EV anyway (low *additionality*), and each car avoids only some emissions because the electricity grid is not yet fully decarbonized.\
+Caveat: the insulation potential is limited. Once the cheap homes are done, the cost per tonne rises, which is why the marginal abatement cost curve matters.
+:::
+
+## Marginal Abatement Cost Curve (MACC) {#macc-01}
+
+```{=html}
+<div class="stage" data-chart="macc"></div>
+```
+
+[Stylized numbers for teaching, not estimates: each cost is a round figure in the range published MACCs report (e.g. McKinsey 2009; IEA Global Methane Tracker). Costs are resource costs, net of energy savings.]{.source .foot-source}
+
+::: {.notes}
+Each bar is one way of cutting emissions. Its width is how many tonnes a year it can cut; its height is what each of those tonnes costs. Sorted cheapest first, the bars trace the cost of the next tonne as abatement rises.
+
+The move: start at a zero carbon price. The four bars below zero are already teal: LED lighting, appliances, easy insulation, methane leaks save money even without a price. Ask why they aren't all done already (hidden costs, split incentives between landlord and tenant, lack of information or finance). A price does nothing for them; they need other policies.
+
+Then drag the price up slowly. Every measure whose cost per tonne is at or below the price is worth doing, because it is cheaper than paying the price; everything to the right is cheaper to pay for. The dashed drop marks the abatement the price buys. The card adds the tonnes and the net cost, the teal area.
+
+Link back to the last slide: easy loft and cavity insulation is cheap, solid-wall insulation costs far more. Same technology, rising cost per tonne once the easy homes are done.
+
+Caveats: a MACC is a snapshot. Costs depend on the baseline, the discount rate and energy prices; measures interact (clean electricity changes what heat pumps save); and it counts only the measures someone thought to list. The printed version shows a $100 price: 800 Mt a year, 80% of the potential.
+:::
+
+
+## McKinsey prepared the first MACC for a Swedish utility in 2007 {#mckinsey-macc-figure}
+
+::: {.mk-fig .fragment}
+![](img/mckinsey-macc.png){fig-alt="McKinsey's global cost curve of greenhouse gas abatement opportunities beyond business as usual: cost of abatement in euros per ton of CO2 equivalent (from -160 to +40) against abatement in gigatons of CO2 equivalent per year (0 to about 27). Insulation improvements, fuel-efficient vehicles, lighting and air-conditioning have negative costs; nuclear, forestation, solar, carbon capture and avoided deforestation have positive costs up to about 40 euros."}
+:::
+
+[Source: Helmcke et al (2025) Understanding the price of decarbonization. McKinsey Quarterly, June.]{.source .foot-source}
+
+::: {.notes}
+- The cost curve that made MACCs famous: McKinsey's global greenhouse gas abatement cost curve. The first one was built in 2007 for Vattenfall, a Swedish utility.
+- Click: the curve fills the slide. Read it like our own MACC: bars below zero on the left pay for themselves (insulation, fuel-efficient vehicles, lighting); bars rise to the right through nuclear, forestation, solar and carbon capture.
+:::
+
+## McKinsey prepared the first MACC for a Swedish utility in 2007 {#mckinsey-macc-quote}
+
+::: {.mk-text}
+"The latest versions of the MACC make use of AI and automation. Incorporating more than 300,000 emission factors from across sectors, today's MACCs use extensive data sets to rapidly create automated, dynamic MACCs for companies. This automation allows rapid testing of the effectiveness of potential decarbonization strategies. In one case, AI-driven MACCs were able to identify a set of levers that could reduce the cost of achieving the company's decarbonization target by 10 percent relative to its plan without this tool. This analysis also required 90 percent less time and expense than traditional MACC generation."
+:::
+
+[Source: Helmcke et al (2025) Understanding the price of decarbonization. McKinsey Quarterly, June.]{.source .foot-source}
+
+::: {.notes}
+- The curve is no longer drawn by hand. Today's MACCs are generated automatically from large emission-factor data sets; in one case this cut the cost of meeting a company's target by 10% and took 90% less time and expense.
+:::
+
+## Behavioral anomalies {#behavioral-anomalies}
+
+::: {.panel .actor-a style="margin-bottom: 0.8em;"}
+[The Energy Efficiency Paradox --- persistence of the 'adoption gap']{.ph}
+
+Why do consumers ignore *negative-cost* energy-efficient abatement opportunities? 
+
+:::
+Candidates: (i) behavioral failures, (ii) organizational, market, and incentive failures. 
+
+- Present bias, hyperbolic discounting
+- Heuristic DM, habit persistence, satisficing, status-quo bias
+- Ambiguity aversion
+- Exponential growth bias
+- Others...
+
+
+## MACC and Climate-Tech {#macc-climate-tech}
+
+::: statement
+Where is your [climate-tech]{style="white-space: nowrap;"} on the MACC?
+:::
+
+## Next up
+
+TBL discussion. Or [skip to Theme 2.](#sec-theme2)
+
+
+## Triple Bottom Line – trilemma! – trade-off problem {#a31}
+
+
+Your petro-chemicals firm currently trades as a publicly listed corporation (plc).
+
+Executive management is actively investigating whether to de-list from the stock market and become a private limited corporation (Ltd).
+
+At the same time, the firm is investigating four different reorganization plans.
+
+- **Plan A:** Prioritise financial profit
+- **Plan B:** Prioritise the planetary environment
+- **Plan C:** Prioritise people/society currently working, consuming, and voting
+- **Plan D:** Aim for balance between profit, planet, and people
+
+
+## Triple Bottom Line – trilemma! – trade-off problem {#a32}
+
+::: tbl
+|   | Profit [(2024 \$)]{.sub} | Planet [(2024 tCO2e)]{.sub} | People [(2024 employed)]{.sub} |
+|---------------------|:---------------:|:---------------:|:---------------:|
+| Plan A (profit) | 100 bn | 30 million | 450,000 |
+| Plan B (planet) | 10 bn | 15 million | 455,000 |
+| Plan C (people) | 90 bn | 30 million | 490,000 |
+| Plan D (balance) | 78 bn | 24 million | 460,000 |
+:::
+
+::: {.fragment .panel .actor-a}
+[Task]{.ph}
+
+How would you analyse this trade-off problem, justifying your recommendation to the board under the plc scenario as well as under the Ltd scenario?
+:::
+
+## Multi-Criteria Decision Making (MCDM) methods classification {#a33}
+
+```{=html}
+<svg class="diagram" viewBox="138 100 1034 486" style="height:500px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Classification of multi-criteria decision-making methods into elementary, unique synthesis criterion and outranking methods (Zardari et al. 2015)">
+  <g transform="translate(147.5 108.2) scale(0.6249)" font-size="33" fill="#263238">
+    <g fill="none" stroke="#263238" stroke-width="2.4">
+      <rect x="442" y="12"  width="721" height="77" fill="#D5DBF0" stroke="#0F2D96"/>
+      <rect x="120" y="155" width="220" height="58" fill="#CCE5E7" stroke="#007F86"/>
+      <rect x="573" y="131" width="487" height="64" fill="#CCE5E7" stroke="#007F86"/>
+      <rect x="1319" y="150" width="221" height="57" fill="#CCE5E7" stroke="#007F86"/>
+      <rect x="23"  y="253" width="415" height="447" stroke="#C9CEC6"/>
+      <rect x="485" y="250" width="672" height="502" stroke="#C9CEC6"/>
+      <rect x="1255" y="247" width="342" height="274" stroke="#C9CEC6"/>
+      <polyline points="442,47 225,47 225,155"/>
+      <polyline points="1163,47 1440,47 1440,150"/>
+      <line x1="808" y1="89"  x2="808" y2="131"/>
+      <line x1="225" y1="213" x2="225" y2="253"/>
+      <line x1="808" y1="195" x2="808" y2="250"/>
+      <line x1="1438" y1="207" x2="1438" y2="247"/>
+    </g>
+    <g font-weight="700">
+      <text x="802" y="61" text-anchor="middle" fill="#0F2D96">Multi-criteria Decision-Making Methods</text>
+      <text x="230" y="195" text-anchor="middle">Elementary</text>
+      <text x="816" y="174" text-anchor="middle">Unique Synthesis Criterion</text>
+      <text x="1430" y="189" text-anchor="middle">Outranking</text>
+    </g>
+    <g>
+      <text x="40" y="302">- Dominance</text>
+      <text x="40" y="347">- Maximin</text>
+      <text x="40" y="393">- Lexicographic</text>
+      <text x="40" y="438">- Conjunctive</text>
+      <text x="40" y="483">- Disjunctive</text>
+      <text x="40" y="529">- Elimination by aspects</text>
+      <text x="40" y="574">- Linear assignment</text>
+      <text x="40" y="619">- Additive weighting</text>
+      <text x="40" y="665">- Weighted product</text>
+    </g>
+    <g>
+      <text x="500" y="296">- Multi-attribute value theory (MAVT)</text>
+      <text x="500" y="341">- Multi-attribute utility theory (MAUT)</text>
+      <text x="500" y="387">- Utility theory additive</text>
+      <text x="500" y="432">- AHP</text>
+      <text x="500" y="477">- SMART</text>
+      <text x="500" y="523">- TOPSIS</text>
+      <text x="500" y="568">- FUZZY Weighted System</text>
+      <text x="500" y="613">- Fuzzy Maximum</text>
+      <text x="500" y="659">- Grey relational analysis</text>
+      <text x="500" y="704">- Data envelopment analysis</text>
+    </g>
+    <g>
+      <text x="1270" y="290">- ELECTRE I, IS</text>
+      <text x="1270" y="335">- ELECTRE II</text>
+      <text x="1270" y="381">- ELECTRE III, IV, TRI</text>
+      <text x="1270" y="426">- PROMETHEE I, II</text>
+      <text x="1270" y="471">- ORESTE</text>
+    </g>
+  </g>
+</svg>
+```
+
+[Source: Zardari et al. (2015)]{.source}
+
+## Triple Bottom Line – trilemma! – trade-off problem {#a34}
+
+::: tbl
+|   | Profit [(2027 \$)]{.sub} | Planet [(2027 tCO2e)]{.sub} | People [(2027 employed)]{.sub} |
+|---------------------|:---------------:|:---------------:|:---------------:|
+| Plan A (profit) | 100 bn | 30 million | 450,000 |
+| Plan B (planet) | 10 bn | 15 million | 455,000 |
+| Plan C (people) | 90 bn | 30 million | 490,000 |
+| Plan D (balance) | 78 bn | 24 million | 460,000 |
+:::
+
+::: {.fragment .panel .actor-a}
+[Task]{.ph}
+
+What would you recommend using (a) dominance, (b) maximin, (c) lexicographic criteria?
+:::
+
+
+## Theme 2: Relative (productive) efficiency matters! {#sec-theme2 .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## Why is productivity (and its growth) so important? {#b02}
+
+```{=html}
+<style>
+.reveal .quotation { margin: 0 96px; }
+.reveal .quotation p { font-size: 40px; font-weight: 700; margin-bottom: 1.2em; }
+.reveal .quotation .attrib p { font-weight: 400; text-align: right; margin-bottom: 0; }
+</style>
+```
+
+:::: quotation
+"Productivity isn't everything, but in the long run, it's almost everything.
+
+A country's ability to improve its standard of living over time depends almost entirely on its ability to raise its output per worker."
+
+::: attrib
+--- Paul Krugman
+:::
+::::
+
+## The march of productivity growth {#b03}
+
+::: {.figwrap .raster .fragment .zoom-fill .hide-title}
+![](img/nordhaus-light-cost.jpg){fig-alt="How long you had to work for an hour of light: 400 hours in 1750 BC, 50 hours around 1800, 3 hours around 1880, 1 second today (Der Spiegel, after Nordhaus 1996 and Fouquet and Pearson 2012)" style="height:520px"}
+:::
+
+## UK lighting-energy and lighting prices, 1300–2000 {#uk-lighting}
+
+::: figwrap
+![](img/uk-lighting-1300-2000.svg){fig-alt="Prices of energy for lighting (solid line, left axis, pounds per tonne of oil equivalent) and of lighting (dashed line, right axis, pounds per million lumen-hours) in the United Kingdom, 1300 to 2000, five-year averages in 2000 pounds, both on log scales. Both fall from 1300 to 1500 and are roughly flat from 1500 to 1800. After 1800 the price of lighting falls about 3,500-fold, from about 9,700 to 2.8 pounds, while the price of energy for lighting falls only about sixfold, from about 3,800 to 610 pounds." style="height:530px"}
+:::
+
+[Source: Fouquet (2011), Fig. 5; data digitized from the published chart.]{.source .foot-source}
+
+[Units: 1 million lumen-hours ≈ a 100-watt bulb burning for 100 hours; toe = tonne of oil equivalent.]{.source .foot-note}
+
+::: notes
+- From 1500 to 1800 both prices were roughly flat.
+- From 1800 to 2000 the price of lighting fell about 3,500-fold, but the price of energy for lighting only about sixfold. The gap between them is the gain in lighting efficiency: candles → gas → kerosene → electric.
+- Lighting fell below £1,000 (per million lumen-hours) in 1864, below £100 in 1924 and below £10 in 1954.
+- Energy for lighting had a trough around 1921 and an interwar peak of about £1,640 per toe in 1934.
+- Caution: the two axes have different scales (right = left\^1.25), so where the lines cross or meet means nothing.
+:::
+
+## UK energy and energy services prices, 1700–2008 {#uk-energy}
+
+::: figwrap
+![](img/uk-energy-1700-2008.svg){fig-alt="Average prices of energy (solid line) and of energy services (dashed line) in the United Kingdom, 1700 to 2008, as price indices with 1900 = 100. Energy services start around 750, three to four times the energy index of about 190, and fall to about 23 by 2008. Energy falls more slowly, to about 120 in 1913 and 23 in 1950, then rises to about 41 by 2008, above energy services since the 1970s." style="height:530px"}
+:::
+
+[Source: Fouquet (2011), Figure 8; data digitized from the published chart.]{.source .foot-source}
+
+[Both series: 5-year average price indices (1900=100).]{.source .foot-note}
+
+::: notes
+- Differences in the trends in the prices of energy and energy services are particularly apparent since the Industrial Revolution, and when the transport and lighting series are included.
+- From 1760 to 1913, the average price of energy services fell much faster than the price of energy (energy services −87%, energy −37%).
+- Between 1913 and 1950, the trends were reversed and the price of energy fell faster (energy −81%, energy services −42%).
+- From the 1950s, the price of energy services dropped considerably (it halved by 2008), while average energy prices increased (about 1.8-fold, from 23 to 41), as consumers shifted to more expensive energy sources and faced the oil shocks.
+:::
+
+## The long-term timeline of technology {#b04}
+
+::: {.figwrap .raster}
+![](img/technology-timeline.jpg){fig-alt="Long-term timeline of technology (Our World in Data)" style="height:540px"}
+:::
+
+::: {.full-centre .fragment .hide-title}
+![](img/technology-timeline-zoom.jpg){fig-alt="Long-term timeline of technology, enlarged section from 1800 to 2200 (Our World in Data)"}
+:::
+
+## GDP per capita, 1760–2021 {#gdp-pc}
+
+::: figwrap
+![](img/gdp-per-capita-1760-2021.svg){fig-alt="GDP per capita in 2011 international dollars, 1760 to 2021, for the United States, United Kingdom, Israel, China, India and the World. All are below about 3,000 dollars until 1820; the US rises to about 57,500 dollars by 2021, the UK to about 37,000, Israel to about 35,000, China to about 18,700, the World to about 16,300 and India to about 7,300." style="height:530px"}
+:::
+
+[Source: Bolt and van Zanden, Maddison Project Database 2023, via Our World in Data (updated 2024-04-26); data via Data Mechanics (data-mechanics.com), fetched 30 Nov 2026.]{.source .foot-source}
+
+## Productivity measures {#productivity-meas-01}
+
+
+::: {.tbl .big}
+
+| | |
+|:---|:---|
+| Labor Productivity (gross) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | $GDP/\text{h}$, &nbsp; $GV\!\!A/\text{h}$  |
+| Labor Productivity (net)   | $NDP/\text{h}$, &nbsp; $NV\!\!A/\text{h}$ |
+| TFP growth                 | $\Delta$ in volume of outputs / $\Delta$ in volume of inputs |
+| [Energy Productivity]{style="color: #3E8A50;"}        | $\eta = Y/E$ |
+
+:::
+
+::: {.fragment}
+[Kaya identity:]{style="color: #3E8A50; font-weight: bold;"} &nbsp;&nbsp;&nbsp;$C\; =\; P \times \frac{Y}{P}\times \frac{E}{Y}\times \frac{C}{E}\; =\; \frac{Py\kappa}{\eta}$
+
+::: small
+$C$ &nbsp;:&nbsp;&nbsp; $\text{CO}_2$ emissions; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; $Y$ &nbsp;:&nbsp;&nbsp; Real GDP; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $\kappa=C/E$ &nbsp;:&nbsp;&nbsp; $\text{CO}_2$ intensity of energy \
+$E$ &nbsp;:&nbsp;&nbsp; Energy consumption; &nbsp;&nbsp;&nbsp;&nbsp; $y= Y/P$ &nbsp;:&nbsp;&nbsp; GDP per capita; &nbsp;&nbsp;&nbsp; $\!\frac{1}{\eta}=E/Y$ &nbsp;:&nbsp;&nbsp; Energy intensity \
+$P$ &nbsp;:&nbsp;&nbsp; Population
+:::
+
+:::
+
+[$GDP = GV\!\!A + \text{Net taxes}$, &nbsp;&nbsp; $\text{NDP}=\text{GDP}-\text{Depreciation}$, &nbsp;&nbsp; $\text{NV\!A}=\text{GV\!A}-\text{Depreciation}$]{.source .foot-note}
+
+## Labor productivity vs. GDP per capita, 2023 {#productivity-gdp-pcap}
+
+::: figwrap
+![](img/productivity-vs-gdp-per-capita-2023.svg){fig-alt="Scatter plot of output per hour worked against GDP per capita for 129 countries in 2023, both in 2021 international dollars on logarithmic scales, with dot area growing with population. The dots lie close to a rising straight line, from about 2 dollars an hour and 1,000 dollars per person (DR Congo, Madagascar) to about 158 dollars an hour and 133,000 dollars per person (Ireland). Highlighted: India at 8 dollars an hour and 8,900 dollars per person, China at 18 and 21,700, Israel at 46 and 44,100, the United Kingdom at 68 and 50,700, and the United States at 84 and 72,900." style="height:530px"}
+:::
+
+[Source: Feenstra et al., Penn World Table 11.0 (2025), via Our World in Data, fetched 7 Dec 2026.]{.source .foot-source}
+
+[2021 international $; log scales; dot area grows with population.]{.source .foot-note}
+
+::: notes
+- Both axes are logarithmic: equal distances are equal ratios. Dot size shows population, which is why China and India are so large.
+- The countries lie close to one line (R² = 0.94): richer countries are the ones where an hour of work produces more. 10% higher GDP per capita goes with about 9% higher output per hour.
+- Output per hour varies 95-fold across countries (Madagascar $1.66, Ireland $158), but hours worked per person only about 6-fold (Yemen 272 a year, Qatar 1,683). Income differences are mostly productivity differences, not effort.
+- An hour of work in the US produces 10.4 times what it does in India and 4.7 times what it does in China.
+- China and India sit about a third below the trend: people there work more hours (about 1,230 and 1,110 a year per person, against 870 in the US and 745 in the UK).
+- Israel is close to the line at $46 an hour, about 55% of the US level; its dot is small and partly hidden among the European dots.
+- Caution on Ireland: its GDP is inflated by multinationals booking profits there, so its point overstates residents' income and productivity.
+:::
+
+## Hourly labor productivity, 1800–2025 {#productivity}
+
+::: figwrap
+![](img/productivity-1800-2025.svg){fig-alt="Hourly labour productivity, net domestic product per paid labour hour in 2025 PPP euros, 1800 to 2025, on a logarithmic scale, for the United States, United Kingdom, China, India and the World (dashed). In 1800 values range from about 0.5 euros (China) to 2.5 euros (UK). By 2025 the US is at about 56 euros, the UK about 50, the World and China about 16, and India about 7." style="height:530px"}
+:::
+
+[Source: Andreescu, Loubes, Piketty & Robilliard (2025), World Inequality Lab.]{.source .foot-source}
+
+[Units: 2025 PPP € per paid labor hour (unpaid work excluded); log scale, each gridline doubles.]{.source .foot-note}
+
+::: notes
+- Logarithmic scale: each gridline doubles the previous one, so a straight line means a constant growth rate.
+- World hourly productivity rose from about €0.67 in 1800 to €15.83 in 2025: about 24-fold, or 1.4% a year.
+- Multiples from 1800 to 2025: US ×42 (1.7% a year), China ×31 (1.5%), UK ×20 (1.3%), India ×11.5 (1.1%).
+- The UK led the US through the 19th century. The lead switched back and forth from 1902 to 1939, the US pulled ahead decisively in the Second World War (1950: €14.8 vs €10.8), the two were close in 1980–2008, and the US has led since 2009.
+- China moved above India for good in 1993. In 2025 China is level with the World average, up from about a quarter of it in 2000.
+- In 1800 China and India were slightly below the World average; in 2025 India is at 45% of it.
+- COVID in 2020: UK −12%, US −4%.
+- Israel isn't shown: the source doesn't report it separately (it's inside "Other MENA").
+:::
+
+
+## Energy consumption in Europe (GJ/capita) {#kander-energy}
+
+::: figwrap
+![](img/kander-energy-europe-1500-2008.svg){fig-alt="Energy consumption per capita in Europe, gigajoules per person per year, 1500 to 2008: a rough trend of 23 to 31 GJ from 1500 to 1800, then sustained growth from about 1830 to 64 GJ in 1900 and 78 GJ in 1913, a collapse to 52 GJ in 1945, a postwar boom to 135 GJ in 1973 and a peak of about 146 GJ in 2005, ending at 139 GJ in 2008" style="height:530px"}
+:::
+
+[Source: Kander, Malanima and Warde (2014), Fig. 1.1; data digitized from the published chart.]{.source .foot-source}
+
+::: {.full-centre .fragment .hide-title .hide-hex}
+![](img/kander-energy-europe-1500-2008-revolutions.svg){fig-alt="The same series annotated with the pre-industrial period and the first, second and third industrial revolutions, and their energy technologies: coal and steam, electricity, the internal combustion engine and oil, and ICT"}
+:::
+
+
+## Swedish energy productivity, 1800–2000 {#se-energy-productivity}
+
+::: figwrap
+![](img/kander-sweden-energy-productivity-1800-2000.svg){fig-alt="Energy productivity of the Swedish economy, kronor of GDP at 1910-12 prices per gigajoule of energy, annually from 1800 to 2000, one line. It rises from 3.6 in 1800 to 7.9 in 1870 and 10.1 in 1913, jumps during the Second World War to a peak of 20.1 in 1946, falls back to 14.9 in 1970, then climbs to 26.0 in 2000, the highest value in the series." style="height:530px"}
+:::
+
+[Source: computed from Kander (2002), Table F.2 (energy productivity = 1 / energy intensity).]{.source .foot-source}
+
+[Energy includes firewood, muscle power, water and wind.]{.source .foot-note}
+
+::: notes
+- Energy productivity is GDP per unit of energy: the inverse of energy intensity. It rose from 3.6 to 26.0 kronor per gigajoule between 1800 and 2000, about 7-fold.
+- It more than doubled from 1800 to 1870 (×2.2): it had doubled by 1865 and quadrupled by 1921.
+- From 1870 to 1915 it rose a further 32%.
+- The world wars raised it: +14% in 1914–1919 and +35% in 1939–1945. The wartime peak, 20.1 in 1946, wasn't passed again until 1982.
+- After the war it fell about 10%, from 16.7 in 1945 to 14.9 in 1970, the lowest value after 1945.
+- From 1970 to 2000 it rose 74%, to the highest value in the series.
+- The one-year dip in 1868 comes from GDP, not energy: output fell about 10% while energy use was flat (the 1867–68 crop failures are the likely cause; check before saying so).
+- Energy here is total energy, including firewood, human and animal muscle power, water and wind, so early values aren't flattered by leaving out traditional energy.
+- Caution: electricity is counted "the Swedish way". Counted the European way, the 2000 value is 17.5, not 26.0; the two methods diverge from 1890.
+- Careful with percentages: a 50% fall in intensity is a 100% rise in productivity.
+:::
+
+## Energy productivity, 1965--2022 {#owid-energy-productivity}
+
+::: figwrap
+![](img/owid-energy-productivity-1965-2022.svg){fig-alt="Energy productivity, GDP per kilowatt-hour of energy in 2011 international dollars, 1965 to 2022, for the United Kingdom, Israel, India, the United States, China and the World (dashed, every ten years from 1970). India starts highest at about 1.02 dollars, falls to 0.77 in 1992 and ends at 1.10. The UK rises steadily from 0.37 to 1.40, the highest in 2022. Israel ends at 1.14, the US rises from 0.30 to 0.76, China falls to 0.36 in 1977 and ends at 0.67, and the World doubles from 0.40 in 1970 to 0.80 in 2020." style="height:530px"}
+:::
+
+[Source: Energy Institute, Statistical Review of World Energy (2026) and others, via Our World in Data, fetched 9 Dec 2026.]{.source .foot-source}
+
+[Energy productivity = 1 / energy intensity; PPP-adjusted.]{.source .foot-note}
+
+::: notes
+- Energy productivity is GDP per unit of energy, the inverse of OWID's energy intensity. Dollars are international dollars at 2011 prices, adjusted for differences in living costs.
+- The UK nearly quadrupled its energy productivity from 1965 to 2022 (×3.8, from $0.37 to $1.40 per kWh). It overtook Israel for good in 1997 and India for good in 2011.
+- The US rose ×2.6, from a low of $0.28 in 1970. In 2022 the UK produces 1.8 times as much GDP per kWh as the US.
+- The world doubled from 1970 to 2020 ($0.40 to $0.80). The world line has only one point per decade: the straight segments between the dots aren't annual data.
+- India started highest in 1965, 3.5 times the US, fell to a low in 1992 and has barely gained since: in 2022 it is only 7% above 1965, though still 1.4 times the US.
+- China fell to a low of $0.36 in 1977, dropped 20% during its heavy-industry boom of 2001–05, and has been below the US every year since 2003. In 2022 it is 85% above its 1977 low.
+- Israel overtook India in 2021, ending at $1.14 per kWh in 2022.
+:::
+
+## Productivity, Kaya Identity and Climate-Tech {#kaya-impact-pathways}
+
+::: {style="margin-top: -5em;"}
+KI identifies 2 impact pathways: 
+:::
+
+::: {style="text-align: center; color: #3E8A50; font-weight: bold; margin-top: 0em; "}
+\
+[Increase [energy productivity]{.underline} &nbsp;$Y/E$ !]{style="font-size: 1.5em;"} \
+\
+
+[Decrease [carbon intensity]{.underline} of energy &nbsp;$C/E$ !]{style="font-size: 1.5em;"}
+
+:::
+
+
+
+## Theme 3: Incentives matter! {#sec-theme3 .section-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+
+## How much will our firm abate at \$0 a tonne? {#c01}
+
+```{=html}
+<div class="stage" data-chart="macc" data-set="maccFirm" data-price="0" data-print="0"></div>
+```
+
+[Stylized numbers for teaching: a mid-sized manufacturer emitting 100 ktCO₂e a year (Scope 1 and 2). Costs net of energy savings.]{.source .foot-source}
+
+::: notes
+- A MACC like the one in Theme 1, but for one firm: a mid-sized manufacturer emitting 100 kt of CO2 a year, from burning gas for heat and steam (Scope 1) and from the electricity it buys (Scope 2). The carbon price is $0: nobody charges for emissions.
+- Reading left to right: efficiency measures inside the plant (lighting, compressed-air leaks, steam traps, motor drives, process control, heat recovery), then clean electricity (on-site solar, a renewable power contract), then electrifying vehicles and heat, then the expensive end: carbon capture and hydrogen for high-temperature furnace heat.
+- Only the six bars below zero are done: 35 kt a year, 35% of the firm's emissions, and they save it about $1.2 million a year.
+- And the energy-efficiency paradox from the behavioral-anomalies slide says that even some of these don't get done.
+- Theme 1 told us the *best* level of abatement A. What the firm actually *does* depends on what it is rewarded for. That is Theme 3.
+- Optional: drag the price up to show that a price moves the firm along the curve, then return to $0.
+:::
+
+## Show me the incentive {#c02}
+
+:::: quotation
+"Show me the incentive and I will show you the outcome."
+
+::: attrib
+--- Charlie Munger
+:::
+::::
+
+::: notes
+- Munger, Warren Buffett's long-time partner at Berkshire Hathaway, said this often about business. It is the whole of Theme 3 in one sentence.
+- Agents do what their *private* incentives reward. The rest of the theme asks what gets into those incentives, and what stays out.
+:::
+
+## Econ method: model agent's incentives {#c03}
+
+::: {.tbl .big}
+
+| Agent | A climate example |
+|:---|:---|
+| Household | a heat pump or a gas boiler? |
+| Firm | how much abatement $A$? |
+| Manager | a bonus tied to quarterly EBIT |
+| Regulator | the risk of regulatory capture |
+| Nation state | how ambitious an NDC? |
+| Multilateral body | consensus voting at the COP |
+
+:::
+
+::: notes
+- The same logic applies at every level, from a household to the COP.
+- Household: the boiler is cheaper to install, the heat pump cheaper to run. Which wins depends on prices, subsidies and who pays the bills (landlord or tenant).
+- Firm: our running example. How much A does it choose?
+- Manager: a bonus on quarterly EBIT rewards cutting abatement spending this quarter.
+- Regulator: regulators can end up serving the industry they regulate (capture).
+- Nation state: an NDC (nationally determined contribution) is a country's pledge under Paris; ambition costs at home, the benefits are global.
+- Multilateral body: consensus at the COP gives every country a veto, which pulls agreements toward the least ambitious.
+:::
+
+## The analyst's question {#c04}
+
+::: statement
+What does the incentive structure \
+\
+lead agents to do in this context?
+:::
+
+::: notes
+- This is the question to ask about any climate policy, market or business model, and the frame for the rest of the theme.
+- Not "what should they do?" but "what will they do, given what they are rewarded for?"
+:::
+
+## Two workhorse objectives {#c05}
+
+::: {.split .even}
+
+::: {.panel .actor-a}
+[Consumers maximize (expected) utility]{.ph}
+
+$$\max_x \; \mathbb{E}[u(x)]$$
+:::
+
+::: {.panel .actor-b}
+[Firms maximize (expected) profit]{.ph}
+
+$$\max_q \; \mathbb{E}[\pi(q)] = \mathbb{E}[R(q)] - C(q)$$
+:::
+
+:::
+
+Expected, because outcomes are uncertain: future energy prices, carbon prices, carbon budgets, realized demand, technology costs, ...
+
+::: notes
+- Two objectives do most of the work in economics: consumers maximize utility, firms maximize profit.
+- Under uncertainty they maximize the *expected* value: average over the outcomes, weighted by their probabilities.
+- The incentive question becomes: what enters u and pi? Whatever is left out of them, the agent ignores.
+:::
+
+## Our firm abates less than is best for society {#c06}
+
+::: {.split .center-v style="grid-template-columns: 470px 1fr;"}
+
+::: {.small}
+$S(A)$: energy saved \
+$D(A)$: damage avoided
+
+[Private]{.colhead}
+$S'(A^{p}) = TC'(A^{p})$
+
+[Social]{.colhead}
+$S'(A^{*}) + D'(A^{*}) = TC'(A^{*})$
+
+So $A^{p} < A^{*}$
+:::
+
+```{=html}
+<svg class="diagram" viewBox="40 20 870 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Marginal cost of abatement TC'(A) rising; private marginal benefit S'(A) falling crosses it at A-p; social marginal benefit S'(A)+D'(A) lies above and crosses it further right, at A-star">
+  <defs>
+    <marker id="arr-c06" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+  </defs>
+  <line x1="90" y1="430" x2="90" y2="40" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-c06)"/>
+  <line x1="90" y1="430" x2="860" y2="430" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-c06)"/>
+  <text x="80" y="60" font-size="24" fill="#263238" text-anchor="end">$</text>
+  <text x="860" y="470" font-size="22" fill="#4B5457" text-anchor="end">abatement, A</text>
+  <!-- marginal cost (Climate Teal) -->
+  <line x1="90" y1="410" x2="800" y2="90" stroke="#007F86" stroke-width="3.5"/>
+  <text x="808" y="92" font-size="24" font-weight="700" fill="#007F86">TC′(A)</text>
+  <!-- private marginal benefit (Reichman Blue) -->
+  <line x1="90" y1="180" x2="600" y2="430" stroke="#0F2D96" stroke-width="3.5"/>
+  <text x="520" y="372" font-size="24" font-weight="700" fill="#0F2D96">S′(A)</text>
+  <line x1="334.4" y1="299.8" x2="334.4" y2="430" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="334.4" y="458" font-size="24" fill="#263238" text-anchor="middle">Aᵖ</text>
+  <!-- click: social marginal benefit, the damage avoided added on (Transition Green) -->
+  <g class="fragment">
+    <line x1="90" y1="320" x2="840" y2="320" stroke="#3E8A50" stroke-width="2" stroke-dasharray="4 5"/>
+    <text x="840" y="310" font-size="20" fill="#3E8A50" text-anchor="end">D′(A): damage avoided</text>
+    <polyline points="90,70 600,320 840,320" fill="none" stroke="#3E8A50" stroke-width="3.5"/>
+    <text x="120" y="62" font-size="24" font-weight="700" fill="#3E8A50">S′(A) + D′(A)</text>
+    <line x1="451.4" y1="247.1" x2="451.4" y2="430" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="451.4" y="458" font-size="24" fill="#263238" text-anchor="middle">A*</text>
+  </g>
+</svg>
+```
+
+:::
+
+::: notes
+- Back to the firm from slides a07 to a10, with emissions E-bar and abatement A.
+- With no carbon price, the firm's private benefit from abating is just the energy it saves, S(A). It abates until the last tonne's saving equals its cost: S'(A^p) = TC'(A^p). Only the cheapest measures pass, so A^p is small.
+- Click: society also counts the damage each tonne avoids, D'(A), roughly the social cost of carbon. Adding it shifts the benefit curve up, and the best level is A*.
+- The firm leaves D' out because the damage falls on other people. So A^p < A*: the firm optimizes, but over *private* payoffs. The next slides ask what can bring part of D' into its calculation.
+- Stylized curves: straight lines, no numbers.
+:::
+
+## Three mechanisms pull social costs inside {#c07}
+
+```{=html}
+<svg class="diagram" viewBox="60 10 1080 490" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An inner circle of private costs and benefits inside an outer circle of social costs and benefits; three arrows pull part of the outer circle inward: laws, reputation, and preferences and norms">
+  <defs>
+    <marker id="arr-c07" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0F2D96"/></marker>
+  </defs>
+  <circle cx="300" cy="250" r="225" fill="#EEF1F9" stroke="#0F2D96" stroke-width="2"/>
+  <circle cx="300" cy="250" r="110" fill="#D6ECED" stroke="#007F86" stroke-width="2"/>
+  <text x="300" y="72" font-size="24" font-weight="700" fill="#0F2D96" text-anchor="middle">Social costs</text>
+  <text x="300" y="100" font-size="24" font-weight="700" fill="#0F2D96" text-anchor="middle">and benefits</text>
+  <text x="300" y="242" font-size="24" font-weight="700" fill="#007F86" text-anchor="middle">Private costs</text>
+  <text x="300" y="270" font-size="24" font-weight="700" fill="#007F86" text-anchor="middle">and benefits</text>
+  <g class="fragment">
+    <line x1="472" y1="129" x2="402" y2="178" stroke="#0F2D96" stroke-width="6" marker-end="url(#arr-c07)"/>
+    <circle cx="497" cy="111" r="18" fill="#0F2D96"/><text x="497" y="119" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="580" y="102" font-size="28" font-weight="700" fill="#263238">Laws</text>
+    <text x="580" y="134" font-size="23" fill="#4B5457">fines, liability, mandates, carbon prices</text>
+  </g>
+  <g class="fragment">
+    <line x1="515" y1="250" x2="425" y2="250" stroke="#0F2D96" stroke-width="6" marker-end="url(#arr-c07)"/>
+    <circle cx="545" cy="250" r="18" fill="#0F2D96"/><text x="545" y="258" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="580" y="241" font-size="28" font-weight="700" fill="#263238">Reputation (repeated interaction)</text>
+    <text x="580" y="273" font-size="23" fill="#4B5457">brands, green-bond investors, buyers' Scope 3 demands</text>
+  </g>
+  <g class="fragment">
+    <line x1="472" y1="371" x2="402" y2="322" stroke="#0F2D96" stroke-width="6" marker-end="url(#arr-c07)"/>
+    <circle cx="497" cy="389" r="18" fill="#0F2D96"/><text x="497" y="397" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="580" y="380" font-size="28" font-weight="700" fill="#263238">Other-regarding preferences, social norms</text>
+    <text x="580" y="412" font-size="23" fill="#4B5457">altruism, warm glow, inequity aversion</text>
+  </g>
+  <text class="fragment" x="580" y="478" font-size="24" font-style="italic" fill="#263238">Each closes part of the gap from Aᵖ to A*.</text>
+</svg>
+```
+
+::: notes
+- The inner circle is what the agent counts when it acts on this period's incentives alone: private costs and benefits. The outer ring is everything society counts.
+- Click 1, laws: the law brings some social costs inside, through fines, liability, mandates and carbon prices. A carbon price is the dashed line on the MACC.
+- Click 2, reputation: when a firm deals with the same customers, investors and employees again and again, it pays to care about part of the social cost. Brand value, green-bond investors, big buyers demanding Scope 3 cuts from suppliers. The failure mode is greenwashing: looking green without being green, which comes back with asymmetric information.
+- Click 3, preferences and norms: people care about others and about being seen to follow norms, so part of the social cost is already in the private calculation. Next slide.
+- Click 4: each mechanism closes part of the gap between A^p and A*. None closes all of it automatically.
+:::
+
+## Social preferences put others into utility {#c08}
+
+$$u_i = f(x_i) + \alpha_i \cdot (\text{others' welfare}) - \text{norm-violation cost}$$
+
+- **Altruism**: $\alpha_i > 0$, I value others' welfare
+- **Warm glow**: I enjoy the act of giving or abating itself
+- **Inequity aversion**: I dislike outcomes that are unfair
+- **Social norms**: breaking them costs me esteem, membership in a community, or sleep
+
+Laws are norms that have been formalized, written down, and are enforced.
+
+::: notes
+- x_i is agent i's own payoff. With alpha_i > 0 and a cost of breaking norms, the *private* calculation already contains part of the *social* one.
+- This is why some households install solar or pay for green electricity without a subsidy, and why some firms abate more than the law requires.
+- Its limits: alpha_i is small for most people, and it differs between people. It cannot carry the whole load.
+- The last line links back to arrow 1: laws are the norms a society has written down and enforces.
+:::
+
+## Quick poll {#c09}
+
+::: statement
+Which does most of the work in your sector today: laws, reputation, or norms?
+:::
+
+::: notes
+- Show of hands, one minute. Read out the three options: laws, reputation, preferences and norms.
+- Ask one or two people why. Expect regulated sectors (power, cement) to answer laws, and consumer brands to answer reputation.
+:::
+
+## Interdependent payoffs call for game theory {#c10}
+
+::: {.panel .actor-a style="margin-bottom: 0.8em;"}
+[Dominant strategy]{.ph}
+
+Best whatever the others do. A **Dominant-Strategy Equilibrium** is everyone playing one.
+:::
+
+::: {.panel .actor-b}
+[Nash equilibrium]{.ph}
+
+Each player chooses its 'best response' to the others'. In **Nash Equilibrium** no-one gains by changing on their own.
+:::
+
+::: notes
+- So far, one agent and its own payoffs. But a firm's payoff from abating depends on what its competitors do, and a country's on what other countries do.
+- A dominant strategy is the strongest prediction: you don't even need to guess what the others will do.
+- Nash equilibrium is weaker but always exists (in mixed strategies): nobody wants to change unilaterally. Every dominant-strategy equilibrium is a Nash equilibrium, not the other way round.
+:::
+
+## The abatement game is a prisoner's dilemma {#c11}
+
+```{=html}
+<div class="stage" data-chart="abatement-game"></div>
+```
+
+::: notes
+- Two firms, or two countries, each choose Abate or Pollute. Abating costs the abater 6; every unit of abatement gives *both* players 4. The benefit is shared, the cost is not.
+- Click "Firm 1's best replies": if Firm 2 abates, Firm 1 gets 2 from abating and 4 from polluting; if Firm 2 pollutes, -2 against 0. Pollute is better either way: dominant.
+- Click "Firm 2's best replies": the same by symmetry.
+- Click "equilibrium": both pollute and get 0, though both would get 2 if both abated. That is a prisoner's dilemma.
+- Now drag the carbon price t up. A polluter pays t. Above t = c - b = 2, abating becomes dominant and the equilibrium moves to (Abate, Abate). That is the laws arrow at work: the price changed the payoffs, not the firms.
+- The printed version shows t = 0 with all the marks on.
+:::
+
+## Repeated play can sustain cooperation {#c12}
+
+- Play the abatement game again and again, with no known last round
+- **Conditional strategies** such as tit-for-tat: abate while the other abates, pollute after it pollutes
+- Cooperation pays if the future matters enough: the reputation arrow again
+- So climate clubs and the Paris "ratchet" are designed as repeated games
+
+[More in a future Session.]{.small}
+
+::: notes
+- In a one-shot game, Pollute is dominant. When the game repeats with no known end, polluting today costs cooperation tomorrow.
+- Tit-for-tat: start by abating, then copy what the other did last round. Against it, polluting wins once and then loses every round after.
+- This only works if players value the future enough (patience, a low discount rate) and can see what the others did.
+- Climate clubs (Nordhaus) penalize non-members; the Paris ratchet asks for a new, more ambitious NDC every five years. Both rely on repetition. Session 3 covers this in depth.
+:::
+
+## Hidden information disrupts the mkt mechanism {#c13}
+
+::: {.split .even}
+
+::: {.panel .actor-a}
+[Adverse selection (hidden type)]{.ph}
+
+Buyers can't tell good carbon offsets from bad ones. Prices fall and good projects leave: a market for lemons.
+:::
+
+::: {.panel .actor-b}
+[Moral hazard (hidden action)]{.ph}
+
+A manager paid on quarterly EBIT under-invests in abatement. A project paid up front has little reason to deliver later.
+:::
+
+:::
+
+::: notes
+- Asymmetric information: one side knows more than the other.
+- Adverse selection is about who you are dealing with. In voluntary carbon markets the seller knows whether the project is additional and permanent, the buyer doesn't. Buyers pay only an average price, so high-quality projects can't cover their costs and leave (Akerlof's market for lemons). Session 3 looks at the evidence.
+- Moral hazard is about what they do after the deal. The manager's bonus doesn't reward abatement the board can't see. A project paid up front for being "additional" has little reason to keep delivering.
+- Greenwashing from the reputation arrow is the same problem: claims the audience can't check.
+:::
+
+## Information remedies restore incentives {#c14}
+
+- **Signalling**: certification (Gold Standard), SBTi-validated targets, *costly* messaging
+- **Screening**: uninformed party consults third-party information providers
+- **Mechanism design**: terms in contract menu are tuned so that agents *self-select*, revealing their private information by their choice of contract
+- **Monitoring**: measurement, reporting and verification (MRV), audits
+- **Contracts**: paid on verified outcomes, not promises
+
+[Information design is part of incentive design.]{.q}
+
+[More in Session 4.]{.small}
+
+[SBTi --- Science Based Targets initiative]{.source .foot-source}
+
+::: notes
+- Signalling: the informed side pays for a credible signal, such as a certification that only good projects can afford to pass.
+- Screening: the uninformed side designs a menu (e.g. payment on delivery against payment up front) so that sellers reveal their type by what they choose.
+- MRV makes hidden actions visible; paying on verified outcomes ties reward to what actually happens.
+- Each one changes what the informed side is rewarded for. Sessions 4 and 5 return to this with carbon markets.
+:::
+
+## People aren't textbook optimizers {#c15}
+
+Recall present bias, status-quo bias, ambiguity aversion, exponential growth bias. Also:
+
+- **Salience**: the upfront cost is visible, the running savings aren't
+- **Loss aversion**: a fee hurts more than a missed subsidy of the same size
+- **Crowding out**: a small payment can displace intrinsic motivation
+- **Managerial myopia**: next quarter counts more than the next decade
+
+[An incentive works only if it is perceived: framing, defaults, and timing matter.]{.q}
+
+::: notes
+- The first line points back to the behavioral-anomalies slide in Theme 1.
+- Salience: a heat pump's price tag is in front of you, the savings arrive as smaller bills over fifteen years.
+- Loss aversion: a $100 fee on a gas boiler moves people more than a $100 rebate on a heat pump, though the price gap is the same.
+- Crowding out: paying people a little for a civic act can make them do it less, because it turns a norm into a transaction.
+- Managerial myopia: pressure for quarterly results, a topic in behavioral finance.
+- So the design of an incentive matters, not just its size. This is where nudges come in: defaults, framing, timing.
+:::
+
+## Externalities drive a private–social wedge {#c16}
+
+```{=html}
+<svg class="diagram" viewBox="20 0 1170 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: with a negative externality, social marginal cost lies above private marginal cost, so the market output exceeds the social optimum, with a deadweight-loss triangle. Right: with a positive externality, social marginal benefit lies above private marginal benefit, so the market under-invests">
+  <defs>
+    <marker id="arr-c16" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+  </defs>
+  <!-- left panel: negative externality -->
+  <text x="90" y="26" font-size="24" font-weight="700" fill="#263238">Negative externality: pollution</text>
+  <line x1="90" y1="410" x2="90" y2="45" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-c16)"/>
+  <line x1="90" y1="410" x2="560" y2="410" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-c16)"/>
+  <text x="80" y="62" font-size="22" fill="#263238" text-anchor="end">$</text>
+  <text x="560" y="446" font-size="20" fill="#4B5457" text-anchor="end">output, q</text>
+  <polygon points="238.8,193.8 321.5,151.6 321.5,251.5" fill="#263238" fill-opacity="0.16"/>
+  <line x1="90" y1="90" x2="520" y2="390" stroke="#0F2D96" stroke-width="3.5"/>
+  <text x="528" y="394" font-size="22" font-weight="700" fill="#0F2D96">MB</text>
+  <line x1="90" y1="370" x2="520" y2="150" stroke="#007F86" stroke-width="3.5"/>
+  <text x="528" y="156" font-size="22" font-weight="700" fill="#007F86">MPC</text>
+  <line x1="90" y1="270" x2="520" y2="50" stroke="#007F86" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <text x="528" y="56" font-size="22" font-weight="700" fill="#007F86">MSC</text>
+  <text x="528" y="80" font-size="20" fill="#007F86">= MPC + MED</text>
+  <text x="330" y="202" font-size="20" font-weight="700" fill="#263238">DWL</text>
+  <line x1="238.8" y1="193.8" x2="238.8" y2="410" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="321.5" y1="251.5" x2="321.5" y2="410" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="238.8" y="436" font-size="22" fill="#263238" text-anchor="middle">q*</text>
+  <text x="321.5" y="436" font-size="22" fill="#263238" text-anchor="middle">qᵐ</text>
+  <!-- right panel: positive externality -->
+  <g class="fragment">
+    <text x="670" y="26" font-size="24" font-weight="700" fill="#263238">Positive externality: R&amp;D, learning</text>
+    <line x1="670" y1="410" x2="670" y2="45" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-c16)"/>
+    <line x1="670" y1="410" x2="1140" y2="410" stroke="#263238" stroke-width="1.5" marker-end="url(#arr-c16)"/>
+    <text x="660" y="62" font-size="22" fill="#263238" text-anchor="end">$</text>
+    <text x="1140" y="446" font-size="20" fill="#4B5457" text-anchor="end">R&amp;D or output, q</text>
+    <polygon points="851.9,263.1 851.9,163.1 934.6,205.4" fill="#263238" fill-opacity="0.16"/>
+    <line x1="670" y1="390" x2="1100" y2="90" stroke="#007F86" stroke-width="3.5"/>
+    <text x="1108" y="96" font-size="22" font-weight="700" fill="#007F86">MC</text>
+    <line x1="670" y1="170" x2="1100" y2="390" stroke="#0F2D96" stroke-width="3.5"/>
+    <text x="1108" y="396" font-size="22" font-weight="700" fill="#0F2D96">MPB</text>
+    <line x1="670" y1="70" x2="1100" y2="290" stroke="#0F2D96" stroke-width="3.5" stroke-dasharray="10 6"/>
+    <text x="700" y="58" font-size="22" font-weight="700" fill="#0F2D96">MSB = MPB + MEB</text>
+    <text x="845" y="218" font-size="20" font-weight="700" fill="#263238" text-anchor="end">DWL</text>
+    <line x1="851.9" y1="263.1" x2="851.9" y2="410" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <line x1="934.6" y1="205.4" x2="934.6" y2="410" stroke="#263238" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="851.9" y="436" font-size="22" fill="#263238" text-anchor="middle">qᵐ</text>
+    <text x="934.6" y="436" font-size="22" fill="#263238" text-anchor="middle">q*</text>
+  </g>
+</svg>
+```
+
+[Stylized curves. MED, MEB: marginal external damage, marginal external benefit; DWL: deadweight loss.]{.source .foot-source}
+
+::: notes
+- Left, the standard diagram. The polluter pays its private marginal cost, MPC, but society also bears the marginal external damage, MED, so the social marginal cost is MSC = MPC + MED.
+- The market goes to q^m, where MPC = MB. The social optimum is q*, where MSC = MB: lower output. The grey triangle is the deadweight loss: units whose cost to society exceeds their benefit.
+- Click: the mirror image for a positive externality. Knowledge spillovers from climate R&D, and learning-by-doing in solar and batteries, benefit others who don't pay. The social marginal benefit lies above the private one, so the market under-invests: q^m < q*.
+- Unlike laws, reputation and norms, nothing here fixes itself: the market has no reason to move toward q*.
+:::
+
+## Climate-tech faces a double externality {#c17}
+
+::: claims
+- **Environmental**: emissions are under-priced, so demand for abatement technology is too low
+- **Innovation**: inventors capture only part of the return to new knowledge and to learning-curve cost declines, so R&D is too low
+:::
+
+Both hit the Kaya pathways: raising $Y/E$ and lowering $C/E$.
+
+[Without corrective policy, externalities cut private incentives off from social ones.]{.q}
+
+::: notes
+- Climate-tech is hit twice, by both panels of the last slide.
+- One: as long as emissions are free, customers have little reason to pay for technology that cuts them.
+- Two: an inventor captures only part of what the invention is worth to society; competitors copy, and everybody benefits from the cost declines that early buyers pay for.
+- Link to Theme 2: the two Kaya pathways, higher energy productivity Y/E and lower carbon intensity C/E, are exactly where these two externalities bite. Without corrective policy, private incentives along both are too weak.
+- Unlike laws, reputation and norms, there is no automatic fix.
+:::
+
+## Incentives for Climate-Tech {#c18}
+
+
+::: statement
+Climate-Tech needs incentives.\
+--- for funding, for adoption.\
+What are they? Can you innovate on this? 
+:::
+
+::: notes
+- Open the question to the room for one or two minutes. If it needs prompting, use the three arrows and the double externality:
+  - Price the externality: carbon taxes, emissions trading, CBAM. These move climate-tech up the MACC.
+  - Pay for the spillover: R&D subsidies, prizes, advance market commitments, green public procurement, IRA-style production and investment credits.
+  - Fix information: credible MRV, standards, disclosure.
+  - Use reputation and norms: buyers' Scope 3 demands, green-premium markets.
+  - Design for behavior: defaults, salience, financing that removes the upfront cost.
+- Bridge to the rest of the course: pricing carbon is the main way economists turn social costs into private incentives. That is what carbon markets do.
+:::
+
+## End {#end-slide .outline-slide .dark-slide background-gradient="linear-gradient(180deg, #0F2D96 0%, #007F86 100%)"}
+

@@ -215,6 +215,74 @@ Several lines of fine print.
 
 The three text sizes are variables at the top of `theme/deck.scss`: `$text-body` (24 pt), `$text-small` (20 pt) and `$text-tiny` (11 pt). Changing one rescales every slide. That counts as a change to the deck look, so see section 8. Avoid one-off sizes such as `[text]{style="font-size: 1.3em"}`. They work, but they make slides inconsistent.
 
+### Quotation slides
+
+A slide that shows a quotation: the quote in bold 30 pt, indented from both sides like a block quotation, each sentence as its own paragraph with a blank line between, and the attribution right-aligned below. Example: *Why is productivity (and its growth) so important?* (`#b02`) in `1.1-three-themes`.
+
+The look isn't in the theme, so a deck that uses it needs this style block once, anywhere in its `index.qmd` (e.g. just before the first quotation slide). One block serves every quotation slide in the deck:
+
+````markdown
+```{=html}
+<style>
+.reveal .quotation { margin: 0 96px; }
+.reveal .quotation p { font-size: 40px; font-weight: 700; margin-bottom: 1.2em; }
+.reveal .quotation .attrib p { font-weight: 400; text-align: right; margin-bottom: 0; }
+</style>
+```
+````
+
+Then each quotation slide is:
+
+````markdown
+## Why is productivity (and its growth) so important? {#b02}
+
+::: {.quotation}
+"Productivity isn't everything, but in the long run, it's almost everything.
+
+A country's ability to improve its standard of living over time depends almost entirely on its ability to raise its output per worker."
+
+::: {.attrib}
+--- Paul Krugman
+:::
+:::
+````
+
+- Type straight quotes `"` and apostrophes `'`; the slides show them curly. `---` becomes an em dash.
+- Put the opening `"` only before the first sentence and the closing `"` only after the last.
+- To change the look, edit the numbers in the style block: `96px` is the indent on each side, `40px` the text size (30 pt), `1.2em` the gap between sentences.
+- Why a style block rather than `{style="font-size: …"}` on the div: the theme sets the size on every paragraph, so a size on the surrounding div has no effect.
+
+### Click-to-expand figure slides
+
+A figure slide where one click enlarges the figure to the full height of the slide and fades out the heading and source line. Example: `#mckinsey-macc-figure` in `1.1-three-themes`.
+
+Add the style block to the deck's header `<style>` (change `#mckinsey-macc-figure` to your slide's id; `170px` is where the figure's top sits before the click, `480px` its height, and `scale(1.5)` takes 480 px to 720 px):
+
+````markdown
+.reveal #mckinsey-macc-figure .mk-fig { position: absolute; top: 170px; left: 50%; height: 480px; margin: 0; opacity: 1; visibility: inherit; z-index: 20; transform: translateX(-50%); transform-origin: 50% 0; transition: transform 0.6s ease-in-out, opacity 0.5s; }
+.reveal #mckinsey-macc-figure .mk-fig p { margin: 0; }
+.reveal #mckinsey-macc-figure .mk-fig img { height: 480px; width: auto; max-width: none; max-height: none; display: block; margin: 0; }
+.reveal #mckinsey-macc-figure .mk-fig.visible { transform: translateX(-50%) translateY(-170px) scale(1.5); }
+.reveal #mckinsey-macc-figure .foot-source { transition: opacity 0.4s; }
+.reveal #mckinsey-macc-figure:has(.mk-fig.visible) > h2,
+.reveal #mckinsey-macc-figure:has(.mk-fig.visible) .foot-source { opacity: 0; }
+````
+
+Then the slide is:
+
+````markdown
+## McKinsey prepared the first MACC for a Swedish utility in 2007 {#mckinsey-macc-figure}
+
+::: {.mk-fig .fragment}
+![](img/mckinsey-macc.png){fig-alt="…"}
+:::
+
+[Source: …]{.source .foot-source}
+````
+
+- The printed deck shows every slide after all its clicks, so this slide prints with the enlarged figure. That's fine because the click only enlarges it.
+- If a further click would *replace* the figure (say, with a text), put that text on its own slide instead. Otherwise the printed deck loses the figure. That's why the McKinsey text is a separate slide, `#mckinsey-macc-quote`.
+
 ## 4. Render
 
 Render the deck first, then the website.
@@ -239,10 +307,11 @@ On the lecture's content page (e.g. `content/1.1-content.qmd`):
 <div class="slide-embed">
   <iframe src="../slides/01-carbon-pricing/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
 </div>
+<p><a class="slide-download" href="../slides/01-carbon-pricing/index.pdf" download><i class="bi bi-file-earmark-pdf"></i> Download as PDF</a></p>
 ```
 ````
 
-The `slide-embed` box keeps the embedded deck at 16:9.
+The `slide-embed` box keeps the embedded deck at 16:9. The **Download as PDF** button links to `index.pdf` in the deck folder: print the deck to PDF (**E**, see section 6), save it there as `index.pdf`, then render the website (`_quarto.yml` copies `slides/*/index.pdf` into the site). Every part page with slides already has the button. Until the deck has its own `index.pdf`, the button returns a 404. When you replace the placeholder `00-reference` deck, change the folder in both the iframe and the button.
 
 ## 6. Present and export
 

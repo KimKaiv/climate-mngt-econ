@@ -37,6 +37,7 @@ $hero-bottom: #00656B;
 
 // Schedule cards: hover outline in light teal (Climate Teal is too dark on #1B2328)
 a.session-link:hover, a.session-link:focus { color: #4FC3C9; border-color: #4FC3C9; }
+a.slide-download:hover, a.slide-download:focus { color: #4FC3C9; border-color: #4FC3C9; }
 a.session-link.is-assessed:hover, a.session-link.is-assessed:focus { color: #F2A65A; border-color: #F2A65A; }
 
 // Breadcrumbs above page titles: no grey bar (darkly gives .breadcrumb a background; cosmo doesn't)

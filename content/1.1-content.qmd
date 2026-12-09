@@ -10,7 +10,8 @@ Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
     - Derive from scarcity and constraints.
     - Develops into considerations of opportunity cost, the 'marginal' method favored in economic optimization and analysis, comparative advantage, and permeates economic analysis.
 - **Productivity and productivity growth matters!**
-    - Links with general betterment of human condition over time, to development economics, to sustainable economic growth, and importantly, is rooted in *investment* in the development and adoption of technological innovation --- which is center-stage in Climate-Tech.
+    - Links with general betterment of human condition over time, to development economics, to sustainable economic growth, and importantly, is rooted in *investment* in the development and adoption of efficiency-enhancing technological innovation --- which is center-stage in Climate-Tech.
+    - Links with the Porter hypothesis and the Kaya identity
 - **Incentives matter!**
     - Essential for understanding the behavior and decisions of economic agents (consumers, firms, managers, regulatory bodies, nation states, even multi-lateral organizations).
     - The central component of game theory and strategic interaction between firms in different market structures.
@@ -19,12 +20,11 @@ Part of [Session 1: Intro](session-1.qmd) · Friday 15 January 2027
 
 ## Slides
 
-<!-- Placeholder deck: replace 00-reference with this part's deck, e.g. slides/01.1-themes/ -->
-
-[Open the slides in a new tab](../slides/00-reference/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
+[Open the slides in a new tab](../slides/1.1-three-themes/index.html){target="_blank"}. In the slides, press **F** for full screen, **S** for speaker notes, and **E** for the print view (then print to PDF).
 
 ```{=html}
 <div class="slide-embed">
-  <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
+  <iframe src="../slides/1.1-three-themes/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
 </div>
+<p><a class="slide-download" href="../slides/1.1-three-themes/index.pdf" download><i class="bi bi-file-earmark-pdf"></i> Download as PDF</a></p>
 ```

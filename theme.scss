@@ -102,6 +102,19 @@ footer.footer.footer-in-main p { margin: 0; }
   margin: 1rem 0 2rem 0;
 }
 .slide-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+// "Download as PDF" button below the embed: same look as the Schedule card buttons
+.slide-embed + p { margin-top: 0; text-align: center; }   // 2rem gap (the embed's bottom margin), centred
+a.slide-download {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  font-size: 0.8889rem;                      // 16px
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border: 2px solid $climate-teal;
+  background: $climate-teal;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+a.slide-download:hover, a.slide-download:focus { background: transparent; color: $climate-teal; }
 
 // ---- Sidebar (Content and Resources pages) --------------------------------
 .sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text,

@@ -37,4 +37,5 @@ Part of [Session 3: VCMs](session-3.qmd) · Friday 29 January 2027
 <div class="slide-embed">
   <iframe src="../slides/00-reference/index.html" title="Lecture slides" loading="lazy" allowfullscreen></iframe>
 </div>
+<p><a class="slide-download" href="../slides/00-reference/index.pdf" download><i class="bi bi-file-earmark-pdf"></i> Download as PDF</a></p>
 ```

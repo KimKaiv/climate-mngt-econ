@@ -5,7 +5,7 @@ toc: false
 body-classes: content-page
 ---
 
-The course meets on six Fridays from January to February 2027. Each session has a **Content** page with an overview, the slides for each part of the session, and the readings, and an **Assignment** of reading or other task(s) to complete **before** class. Teal buttons are available now, and **amber** marks an assessed assignment, with its share of the final grade. Grey ones will be released as the course goes on.
+The course meets on six Fridays from January to February 2027. Each session has a **Content** page with an overview, the slides for each part of the session, the associated readings, and an **Assignment** of reading or other task(s) to complete **before** class. Teal buttons are available now, and **amber** marks an assessed assignment, with its share of the final grade. Grey ones will be released as the course goes on.
 
 <!-- Cards are generated from data/schedule.yml by R/schedule-cards.R.
      To release an item, set its `released: true` in the YAML and re-render. -->

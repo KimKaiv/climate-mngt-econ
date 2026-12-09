@@ -9,6 +9,12 @@ slides/*/index.html
 slides/*/index_files/
 slides/*/_shots/
 
+# Deck talk scripts (plan.md): private working notes, kept off GitHub
+slides/*/plan.md
+
+# PDF link-repair helper (run locally on a deck's printed PDF)
+slides/*/fix_quarto_links.py
+
 # RStudio and R
 .Rproj.user/
 .Rhistory
